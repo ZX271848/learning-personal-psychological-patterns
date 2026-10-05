@@ -1,0 +1,1268 @@
+{
+  "dataset": "pmdata-cohort",
+  "target": "mood",
+  "run": "multi-shared-mood-20261004-205707",
+  "cohort_settings": {
+    "PSY_MIN_LABEL_DAYS": "40",
+    "PSY_MIN_GROUP_DAYS": "4"
+  },
+  "threshold": null,
+  "population_gate": false,
+  "strict_greater_than": false,
+  "delivery": "own_direction",
+  "reference_sweep_key": "0.0|own_direction",
+  "reference_sweep_summary": {
+    "nested": {
+      "participants_total": 16,
+      "participants_answered": 13,
+      "positive": 6,
+      "negative": 6,
+      "zero_answered": 1,
+      "no_comparison": 3,
+      "pooled_wins_ties_losses": [
+        321,
+        1260,
+        282
+      ],
+      "macro_in_claim_accuracy": 0.5066205323536945,
+      "pooled_in_claim_accuracy": 0.5104669887278583,
+      "mean_excess_over_all": 0.006215897707136897,
+      "mean_excess_over_answered": 0.007650335639553104
+    },
+    "flat": {
+      "participants_total": 16,
+      "participants_answered": 13,
+      "positive": 6,
+      "negative": 6,
+      "zero_answered": 1,
+      "no_comparison": 3,
+      "pooled_wins_ties_losses": [
+        332,
+        1278,
+        281
+      ],
+      "macro_in_claim_accuracy": 0.5119955020161234,
+      "pooled_in_claim_accuracy": 0.5134849286092015,
+      "mean_excess_over_all": 0.007141516628445474,
+      "mean_excess_over_answered": 0.008789558927317507
+    }
+  },
+  "zero_probability_nodes_added": [],
+  "exclude_phenomenon": true,
+  "excluded_entered_phenomenon_nodes": [
+    "node_28df9f6241e4",
+    "node_783e2c516d66"
+  ],
+  "removed_phenomenon_deliveries": {
+    "node_28df9f6241e4": 1,
+    "node_783e2c516d66": 3
+  },
+  "before_exclusion_summary": {
+    "nested": {
+      "participants_total": 16,
+      "participants_answered": 13,
+      "positive": 6,
+      "negative": 6,
+      "zero_answered": 1,
+      "no_comparison": 3,
+      "pooled_wins_ties_losses": [
+        321,
+        1260,
+        282
+      ],
+      "macro_in_claim_accuracy": 0.5066205323536945,
+      "pooled_in_claim_accuracy": 0.5104669887278583,
+      "mean_excess_over_all": 0.006215897707136897,
+      "mean_excess_over_answered": 0.007650335639553104
+    },
+    "flat": {
+      "participants_total": 16,
+      "participants_answered": 13,
+      "positive": 6,
+      "negative": 6,
+      "zero_answered": 1,
+      "no_comparison": 3,
+      "pooled_wins_ties_losses": [
+        332,
+        1278,
+        281
+      ],
+      "macro_in_claim_accuracy": 0.5119955020161234,
+      "pooled_in_claim_accuracy": 0.5134849286092015,
+      "mean_excess_over_all": 0.007141516628445474,
+      "mean_excess_over_answered": 0.008789558927317507
+    }
+  },
+  "require_training_positive": true,
+  "training_evidence_definition": "Frozen fit cross_fitted.excess for this person and this card in its ancestor context.",
+  "training_gate_counts": {
+    "both_positive": 37,
+    "training_negative": 11,
+    "training_zero": 4,
+    "missing_training_evidence": 0
+  },
+  "training_gate_evidence": {
+    "node_088e94fbe4b8": {
+      "p02": {
+        "training_cross_fitted_excess": -0.03717948717948718,
+        "validation_excess": 0.1,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.18655913978494623,
+        "validation_excess": 0.23958333333333334,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_4291373176be": {
+      "p01": {
+        "training_cross_fitted_excess": -0.0006868131868131869,
+        "validation_excess": 0.05,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p02": {
+        "training_cross_fitted_excess": -0.03411764705882353,
+        "validation_excess": 0.15,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p04": {
+        "training_cross_fitted_excess": -0.01918859649122807,
+        "validation_excess": 0.17424242424242425,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.07692307692307693,
+        "validation_excess": 0.047619047619047616,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.11059322033898306,
+        "validation_excess": 0.19047619047619047,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.020421607378129116,
+        "validation_excess": 0.07051282051282051,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p15": {
+        "training_cross_fitted_excess": -0.03571428571428571,
+        "validation_excess": 0.1,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_5f9bfb46904c": {
+      "p01": {
+        "training_cross_fitted_excess": 0.05619047619047619,
+        "validation_excess": 0.022727272727272728,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.046153846153846156,
+        "validation_excess": 0.16558441558441558,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.06203007518796992,
+        "validation_excess": 0.24725274725274726,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p12": {
+        "training_cross_fitted_excess": 0.03955375253549696,
+        "validation_excess": 0.038461538461538464,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_a70644998f4f": {
+      "p01": {
+        "training_cross_fitted_excess": 0.006313131313131313,
+        "validation_excess": 0.05555555555555555,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.029411764705882353,
+        "validation_excess": 0.10714285714285714,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p03": {
+        "training_cross_fitted_excess": 0.0,
+        "validation_excess": 0.010416666666666666,
+        "delivered": false,
+        "reason": "training_zero"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.13333333333333333,
+        "validation_excess": 0.14492753623188406,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.0,
+        "validation_excess": 0.11428571428571428,
+        "delivered": false,
+        "reason": "training_zero"
+      }
+    },
+    "node_d78c2a46921b": {
+      "p02": {
+        "training_cross_fitted_excess": 0.0,
+        "validation_excess": 0.1,
+        "delivered": false,
+        "reason": "training_zero"
+      }
+    },
+    "node_081d277c29a4": {
+      "p01": {
+        "training_cross_fitted_excess": 0.051920341394025606,
+        "validation_excess": 0.029411764705882353,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": -0.045454545454545456,
+        "validation_excess": 0.1282051282051282,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.06744186046511629,
+        "validation_excess": 0.2784090909090909,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_28cb4012d143": {
+      "p01": {
+        "training_cross_fitted_excess": 0.04912023460410557,
+        "validation_excess": 0.03571428571428571,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": -0.008333333333333333,
+        "validation_excess": 0.03896103896103896,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p10": {
+        "training_cross_fitted_excess": -0.06486486486486487,
+        "validation_excess": 0.06944444444444445,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_2c0fa0d11ccd": {
+      "p01": {
+        "training_cross_fitted_excess": -0.018031189083820662,
+        "validation_excess": 0.05555555555555555,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p02": {
+        "training_cross_fitted_excess": -0.041666666666666664,
+        "validation_excess": 0.1875,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.03266666666666666,
+        "validation_excess": 0.1523809523809524,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.1197110423116615,
+        "validation_excess": 0.046153846153846156,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.09340659340659341,
+        "validation_excess": 0.09583333333333334,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.09014423076923077,
+        "validation_excess": 0.1419753086419753,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_3d4e6a9f1a4d": {
+      "p06": {
+        "training_cross_fitted_excess": 0.03225806451612903,
+        "validation_excess": 0.045454545454545456,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.12428571428571429,
+        "validation_excess": 0.05102040816326531,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_520b95c62206": {
+      "p01": {
+        "training_cross_fitted_excess": 0.04933110367892977,
+        "validation_excess": 0.03125,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": -0.013196480938416423,
+        "validation_excess": 0.05625,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_53d1d7c5b462": {
+      "p03": {
+        "training_cross_fitted_excess": 0.0,
+        "validation_excess": 0.125,
+        "delivered": false,
+        "reason": "training_zero"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.023809523809523808,
+        "validation_excess": 0.08333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p16": {
+        "training_cross_fitted_excess": 0.058823529411764705,
+        "validation_excess": 0.05555555555555555,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_59ac8a8de0d1": {
+      "p06": {
+        "training_cross_fitted_excess": 0.018808777429467086,
+        "validation_excess": 0.08333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.1016260162601626,
+        "validation_excess": 0.07857142857142857,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p16": {
+        "training_cross_fitted_excess": 0.03214285714285714,
+        "validation_excess": 0.05555555555555555,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_66f8217c2e69": {
+      "p01": {
+        "training_cross_fitted_excess": 0.041666666666666664,
+        "validation_excess": 0.08333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.03125,
+        "validation_excess": 0.1,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.011350059737156512,
+        "validation_excess": 0.025,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_82cd7d656436": {
+      "p06": {
+        "training_cross_fitted_excess": 0.1388888888888889,
+        "validation_excess": 0.05555555555555555,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_b91ec47abdb1": {
+      "p01": {
+        "training_cross_fitted_excess": 0.05471956224350205,
+        "validation_excess": 0.025,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.03956228956228956,
+        "validation_excess": 0.009259259259259259,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.05580357142857143,
+        "validation_excess": 0.17045454545454544,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_d8376d0f0fe7": {
+      "p09": {
+        "training_cross_fitted_excess": 0.11847826086956521,
+        "validation_excess": 0.13095238095238096,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_f9cc1d16e99d": {
+      "p04": {
+        "training_cross_fitted_excess": 0.0661764705882353,
+        "validation_excess": 0.10294117647058823,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.05659722222222222,
+        "validation_excess": 0.041666666666666664,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.09623015873015874,
+        "validation_excess": 0.02666666666666667,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    }
+  },
+  "before_training_gate_summary": {
+    "nested": {
+      "participants_total": 16,
+      "participants_answered": 13,
+      "positive": 6,
+      "negative": 6,
+      "zero_answered": 1,
+      "no_comparison": 3,
+      "pooled_wins_ties_losses": [
+        305,
+        1258,
+        264
+      ],
+      "macro_in_claim_accuracy": 0.5071393832093203,
+      "pooled_in_claim_accuracy": 0.5112205801860974,
+      "mean_excess_over_all": 0.0058999368648602665,
+      "mean_excess_over_answered": 0.0072614607567510975
+    },
+    "flat": {
+      "participants_total": 16,
+      "participants_answered": 13,
+      "positive": 6,
+      "negative": 6,
+      "zero_answered": 1,
+      "no_comparison": 3,
+      "pooled_wins_ties_losses": [
+        316,
+        1286,
+        266
+      ],
+      "macro_in_claim_accuracy": 0.5115511671104166,
+      "pooled_in_claim_accuracy": 0.5133832976445396,
+      "mean_excess_over_all": 0.006558461769074825,
+      "mean_excess_over_answered": 0.008071952946553631
+    }
+  },
+  "before_training_gate_per_participant": {
+    "p01": {
+      "flat": {
+        "days": 28,
+        "declared_pairs": 226,
+        "wins": 37,
+        "ties": 186,
+        "losses": 3,
+        "conflict_pairs": 127,
+        "all_pair_excess": 0.04497354497354497,
+        "in_claim_accuracy": 0.5752212389380531
+      },
+      "nested": {
+        "days": 28,
+        "declared_pairs": 215,
+        "wins": 40,
+        "ties": 175,
+        "losses": 0,
+        "conflict_pairs": 76,
+        "all_pair_excess": 0.05291005291005291,
+        "in_claim_accuracy": 0.5930232558139535
+      }
+    },
+    "p02": {
+      "flat": {
+        "days": 20,
+        "declared_pairs": 132,
+        "wins": 0,
+        "ties": 132,
+        "losses": 0,
+        "conflict_pairs": 47,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": 0.5
+      },
+      "nested": {
+        "days": 20,
+        "declared_pairs": 134,
+        "wins": 0,
+        "ties": 134,
+        "losses": 0,
+        "conflict_pairs": 42,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": 0.5
+      }
+    },
+    "p03": {
+      "flat": {
+        "days": 16,
+        "declared_pairs": 16,
+        "wins": 0,
+        "ties": 12,
+        "losses": 4,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.016666666666666666,
+        "in_claim_accuracy": 0.375
+      },
+      "nested": {
+        "days": 16,
+        "declared_pairs": 12,
+        "wins": 0,
+        "ties": 8,
+        "losses": 4,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.016666666666666666,
+        "in_claim_accuracy": 0.3333333333333333
+      }
+    },
+    "p04": {
+      "flat": {
+        "days": 29,
+        "declared_pairs": 297,
+        "wins": 44,
+        "ties": 177,
+        "losses": 76,
+        "conflict_pairs": 51,
+        "all_pair_excess": -0.03940886699507389,
+        "in_claim_accuracy": 0.44612794612794615
+      },
+      "nested": {
+        "days": 29,
+        "declared_pairs": 269,
+        "wins": 30,
+        "ties": 162,
+        "losses": 77,
+        "conflict_pairs": 24,
+        "all_pair_excess": -0.05788177339901478,
+        "in_claim_accuracy": 0.41263940520446096
+      }
+    },
+    "p05": {
+      "flat": {
+        "days": 27,
+        "declared_pairs": 177,
+        "wins": 47,
+        "ties": 94,
+        "losses": 36,
+        "conflict_pairs": 15,
+        "all_pair_excess": 0.01566951566951567,
+        "in_claim_accuracy": 0.5310734463276836
+      },
+      "nested": {
+        "days": 27,
+        "declared_pairs": 177,
+        "wins": 47,
+        "ties": 94,
+        "losses": 36,
+        "conflict_pairs": 15,
+        "all_pair_excess": 0.01566951566951567,
+        "in_claim_accuracy": 0.5310734463276836
+      }
+    },
+    "p06": {
+      "flat": {
+        "days": 30,
+        "declared_pairs": 277,
+        "wins": 25,
+        "ties": 252,
+        "losses": 0,
+        "conflict_pairs": 80,
+        "all_pair_excess": 0.028735632183908046,
+        "in_claim_accuracy": 0.5451263537906137
+      },
+      "nested": {
+        "days": 30,
+        "declared_pairs": 277,
+        "wins": 25,
+        "ties": 252,
+        "losses": 0,
+        "conflict_pairs": 80,
+        "all_pair_excess": 0.028735632183908046,
+        "in_claim_accuracy": 0.5451263537906137
+      }
+    },
+    "p07": {
+      "flat": {
+        "days": 27,
+        "declared_pairs": 241,
+        "wins": 33,
+        "ties": 154,
+        "losses": 54,
+        "conflict_pairs": 16,
+        "all_pair_excess": -0.029914529914529916,
+        "in_claim_accuracy": 0.45643153526970953
+      },
+      "nested": {
+        "days": 27,
+        "declared_pairs": 241,
+        "wins": 33,
+        "ties": 154,
+        "losses": 54,
+        "conflict_pairs": 16,
+        "all_pair_excess": -0.029914529914529916,
+        "in_claim_accuracy": 0.45643153526970953
+      }
+    },
+    "p08": {
+      "flat": {
+        "days": 21,
+        "declared_pairs": 90,
+        "wins": 14,
+        "ties": 60,
+        "losses": 16,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.004761904761904762,
+        "in_claim_accuracy": 0.4888888888888889
+      },
+      "nested": {
+        "days": 21,
+        "declared_pairs": 90,
+        "wins": 14,
+        "ties": 60,
+        "losses": 16,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.004761904761904762,
+        "in_claim_accuracy": 0.4888888888888889
+      }
+    },
+    "p09": {
+      "flat": {
+        "days": 21,
+        "declared_pairs": 138,
+        "wins": 34,
+        "ties": 87,
+        "losses": 17,
+        "conflict_pairs": 21,
+        "all_pair_excess": 0.04047619047619048,
+        "in_claim_accuracy": 0.5615942028985508
+      },
+      "nested": {
+        "days": 21,
+        "declared_pairs": 138,
+        "wins": 34,
+        "ties": 87,
+        "losses": 17,
+        "conflict_pairs": 21,
+        "all_pair_excess": 0.04047619047619048,
+        "in_claim_accuracy": 0.5615942028985508
+      }
+    },
+    "p10": {
+      "flat": {
+        "days": 19,
+        "declared_pairs": 120,
+        "wins": 29,
+        "ties": 53,
+        "losses": 38,
+        "conflict_pairs": 13,
+        "all_pair_excess": -0.02631578947368421,
+        "in_claim_accuracy": 0.4625
+      },
+      "nested": {
+        "days": 19,
+        "declared_pairs": 120,
+        "wins": 29,
+        "ties": 53,
+        "losses": 38,
+        "conflict_pairs": 13,
+        "all_pair_excess": -0.02631578947368421,
+        "in_claim_accuracy": 0.4625
+      }
+    },
+    "p11": {
+      "flat": {
+        "days": 22,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      },
+      "nested": {
+        "days": 22,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      }
+    },
+    "p12": {
+      "flat": {
+        "days": 17,
+        "declared_pairs": 27,
+        "wins": 6,
+        "ties": 21,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.022058823529411766,
+        "in_claim_accuracy": 0.6111111111111112
+      },
+      "nested": {
+        "days": 17,
+        "declared_pairs": 27,
+        "wins": 6,
+        "ties": 21,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.022058823529411766,
+        "in_claim_accuracy": 0.6111111111111112
+      }
+    },
+    "p13": {
+      "flat": {
+        "days": 14,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      },
+      "nested": {
+        "days": 14,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      }
+    },
+    "p14": {
+      "flat": {
+        "days": 25,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      },
+      "nested": {
+        "days": 25,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      }
+    },
+    "p15": {
+      "flat": {
+        "days": 19,
+        "declared_pairs": 93,
+        "wins": 39,
+        "ties": 44,
+        "losses": 10,
+        "conflict_pairs": 28,
+        "all_pair_excess": 0.0847953216374269,
+        "in_claim_accuracy": 0.6559139784946236
+      },
+      "nested": {
+        "days": 19,
+        "declared_pairs": 93,
+        "wins": 39,
+        "ties": 44,
+        "losses": 10,
+        "conflict_pairs": 28,
+        "all_pair_excess": 0.0847953216374269,
+        "in_claim_accuracy": 0.6559139784946236
+      }
+    },
+    "p16": {
+      "flat": {
+        "days": 17,
+        "declared_pairs": 34,
+        "wins": 8,
+        "ties": 14,
+        "losses": 12,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.014705882352941176,
+        "in_claim_accuracy": 0.4411764705882353
+      },
+      "nested": {
+        "days": 17,
+        "declared_pairs": 34,
+        "wins": 8,
+        "ties": 14,
+        "losses": 12,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.014705882352941176,
+        "in_claim_accuracy": 0.4411764705882353
+      }
+    }
+  },
+  "eligibility": "Retain the existing person/day evidence requirements; deliver only if both individual cross-fitted training and validation excess are positive.",
+  "cards_entered": 17,
+  "cards_with_deliveries": 16,
+  "entered_node_ids": [
+    "node_088e94fbe4b8",
+    "node_4291373176be",
+    "node_5f9bfb46904c",
+    "node_a70644998f4f",
+    "node_d78c2a46921b",
+    "node_081d277c29a4",
+    "node_28cb4012d143",
+    "node_2c0fa0d11ccd",
+    "node_3d4e6a9f1a4d",
+    "node_520b95c62206",
+    "node_53d1d7c5b462",
+    "node_59ac8a8de0d1",
+    "node_66f8217c2e69",
+    "node_82cd7d656436",
+    "node_b91ec47abdb1",
+    "node_d8376d0f0fe7",
+    "node_f9cc1d16e99d"
+  ],
+  "summary": {
+    "nested": {
+      "participants_total": 16,
+      "participants_answered": 12,
+      "positive": 5,
+      "negative": 6,
+      "zero_answered": 1,
+      "no_comparison": 4,
+      "pooled_wins_ties_losses": [
+        212,
+        1109,
+        226
+      ],
+      "macro_in_claim_accuracy": 0.4999277356656806,
+      "pooled_in_claim_accuracy": 0.49547511312217196,
+      "mean_excess_over_all": -0.004828745750165361,
+      "mean_excess_over_answered": -0.006438327666887148
+    },
+    "flat": {
+      "participants_total": 16,
+      "participants_answered": 12,
+      "positive": 5,
+      "negative": 6,
+      "zero_answered": 1,
+      "no_comparison": 4,
+      "pooled_wins_ties_losses": [
+        235,
+        1157,
+        235
+      ],
+      "macro_in_claim_accuracy": 0.5036339566653338,
+      "pooled_in_claim_accuracy": 0.5,
+      "mean_excess_over_all": -0.0037853686292020332,
+      "mean_excess_over_answered": -0.005047158172269378
+    }
+  },
+  "per_participant": {
+    "p01": {
+      "flat": {
+        "days": 28,
+        "declared_pairs": 236,
+        "wins": 37,
+        "ties": 196,
+        "losses": 3,
+        "conflict_pairs": 117,
+        "all_pair_excess": 0.04497354497354497,
+        "in_claim_accuracy": 0.5720338983050848
+      },
+      "nested": {
+        "days": 28,
+        "declared_pairs": 234,
+        "wins": 40,
+        "ties": 194,
+        "losses": 0,
+        "conflict_pairs": 67,
+        "all_pair_excess": 0.05291005291005291,
+        "in_claim_accuracy": 0.5854700854700855
+      }
+    },
+    "p02": {
+      "flat": {
+        "days": 20,
+        "declared_pairs": 96,
+        "wins": 0,
+        "ties": 96,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": 0.5
+      },
+      "nested": {
+        "days": 20,
+        "declared_pairs": 96,
+        "wins": 0,
+        "ties": 96,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": 0.5
+      }
+    },
+    "p03": {
+      "flat": {
+        "days": 16,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      },
+      "nested": {
+        "days": 16,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      }
+    },
+    "p04": {
+      "flat": {
+        "days": 29,
+        "declared_pairs": 286,
+        "wins": 46,
+        "ties": 179,
+        "losses": 61,
+        "conflict_pairs": 20,
+        "all_pair_excess": -0.01847290640394089,
+        "in_claim_accuracy": 0.4737762237762238
+      },
+      "nested": {
+        "days": 29,
+        "declared_pairs": 208,
+        "wins": 20,
+        "ties": 133,
+        "losses": 55,
+        "conflict_pairs": 14,
+        "all_pair_excess": -0.04310344827586207,
+        "in_claim_accuracy": 0.41586538461538464
+      }
+    },
+    "p05": {
+      "flat": {
+        "days": 27,
+        "declared_pairs": 26,
+        "wins": 9,
+        "ties": 16,
+        "losses": 1,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.011396011396011397,
+        "in_claim_accuracy": 0.6538461538461539
+      },
+      "nested": {
+        "days": 27,
+        "declared_pairs": 26,
+        "wins": 9,
+        "ties": 16,
+        "losses": 1,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.011396011396011397,
+        "in_claim_accuracy": 0.6538461538461539
+      }
+    },
+    "p06": {
+      "flat": {
+        "days": 30,
+        "declared_pairs": 277,
+        "wins": 25,
+        "ties": 252,
+        "losses": 0,
+        "conflict_pairs": 80,
+        "all_pair_excess": 0.028735632183908046,
+        "in_claim_accuracy": 0.5451263537906137
+      },
+      "nested": {
+        "days": 30,
+        "declared_pairs": 277,
+        "wins": 25,
+        "ties": 252,
+        "losses": 0,
+        "conflict_pairs": 80,
+        "all_pair_excess": 0.028735632183908046,
+        "in_claim_accuracy": 0.5451263537906137
+      }
+    },
+    "p07": {
+      "flat": {
+        "days": 27,
+        "declared_pairs": 241,
+        "wins": 33,
+        "ties": 154,
+        "losses": 54,
+        "conflict_pairs": 16,
+        "all_pair_excess": -0.029914529914529916,
+        "in_claim_accuracy": 0.45643153526970953
+      },
+      "nested": {
+        "days": 27,
+        "declared_pairs": 241,
+        "wins": 33,
+        "ties": 154,
+        "losses": 54,
+        "conflict_pairs": 16,
+        "all_pair_excess": -0.029914529914529916,
+        "in_claim_accuracy": 0.45643153526970953
+      }
+    },
+    "p08": {
+      "flat": {
+        "days": 21,
+        "declared_pairs": 90,
+        "wins": 14,
+        "ties": 60,
+        "losses": 16,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.004761904761904762,
+        "in_claim_accuracy": 0.4888888888888889
+      },
+      "nested": {
+        "days": 21,
+        "declared_pairs": 90,
+        "wins": 14,
+        "ties": 60,
+        "losses": 16,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.004761904761904762,
+        "in_claim_accuracy": 0.4888888888888889
+      }
+    },
+    "p09": {
+      "flat": {
+        "days": 21,
+        "declared_pairs": 138,
+        "wins": 34,
+        "ties": 87,
+        "losses": 17,
+        "conflict_pairs": 21,
+        "all_pair_excess": 0.04047619047619048,
+        "in_claim_accuracy": 0.5615942028985508
+      },
+      "nested": {
+        "days": 21,
+        "declared_pairs": 138,
+        "wins": 34,
+        "ties": 87,
+        "losses": 17,
+        "conflict_pairs": 21,
+        "all_pair_excess": 0.04047619047619048,
+        "in_claim_accuracy": 0.5615942028985508
+      }
+    },
+    "p10": {
+      "flat": {
+        "days": 19,
+        "declared_pairs": 106,
+        "wins": 13,
+        "ties": 46,
+        "losses": 47,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.09941520467836257,
+        "in_claim_accuracy": 0.33962264150943394
+      },
+      "nested": {
+        "days": 19,
+        "declared_pairs": 106,
+        "wins": 13,
+        "ties": 46,
+        "losses": 47,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.09941520467836257,
+        "in_claim_accuracy": 0.33962264150943394
+      }
+    },
+    "p11": {
+      "flat": {
+        "days": 22,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      },
+      "nested": {
+        "days": 22,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      }
+    },
+    "p12": {
+      "flat": {
+        "days": 17,
+        "declared_pairs": 27,
+        "wins": 6,
+        "ties": 21,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.022058823529411766,
+        "in_claim_accuracy": 0.6111111111111112
+      },
+      "nested": {
+        "days": 17,
+        "declared_pairs": 27,
+        "wins": 6,
+        "ties": 21,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.022058823529411766,
+        "in_claim_accuracy": 0.6111111111111112
+      }
+    },
+    "p13": {
+      "flat": {
+        "days": 14,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      },
+      "nested": {
+        "days": 14,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      }
+    },
+    "p14": {
+      "flat": {
+        "days": 25,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      },
+      "nested": {
+        "days": 25,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      }
+    },
+    "p15": {
+      "flat": {
+        "days": 19,
+        "declared_pairs": 70,
+        "wins": 10,
+        "ties": 36,
+        "losses": 24,
+        "conflict_pairs": 6,
+        "all_pair_excess": -0.04093567251461988,
+        "in_claim_accuracy": 0.4
+      },
+      "nested": {
+        "days": 19,
+        "declared_pairs": 70,
+        "wins": 10,
+        "ties": 36,
+        "losses": 24,
+        "conflict_pairs": 6,
+        "all_pair_excess": -0.04093567251461988,
+        "in_claim_accuracy": 0.4
+      }
+    },
+    "p16": {
+      "flat": {
+        "days": 17,
+        "declared_pairs": 34,
+        "wins": 8,
+        "ties": 14,
+        "losses": 12,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.014705882352941176,
+        "in_claim_accuracy": 0.4411764705882353
+      },
+      "nested": {
+        "days": 17,
+        "declared_pairs": 34,
+        "wins": 8,
+        "ties": 14,
+        "losses": 12,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.014705882352941176,
+        "in_claim_accuracy": 0.4411764705882353
+      }
+    }
+  },
+  "source_hashes": {
+    "/home/zimu/psy/pmdata-cohort/runs/multi-shared-mood-20261004-205707/evaluation.json": "659d236137408270c946569d44bdd26d430cbfe7d61ad18026a4009e3859d5ef",
+    "/home/zimu/psy/pmdata-cohort/runs/multi-shared-mood-20261004-205707/judged-validation-fitted.json": "6c0b0c22818a3fe7268945bde1fb1e06784cb4a5b23e777d20dad3684487f386",
+    "/home/zimu/psy/pmdata-cohort/runs/multi-shared-mood-20261004-205707/env/tree.json": "253bba20b2ce396a3fd815ac56e5ad3d6b92ae2c92e797d29930751ce5e7b87c",
+    "/home/zimu/psy/pmdata-cohort/runs/multi-shared-mood-20261004-205707/env/measurements.json": "9e6838ff37868700e4c1a6c98275a0bdc2df396d209420b0162248cd0282607c",
+    "/home/zimu/psy/pmdata-cohort/runs/multi-shared-mood-20261004-205707/env/fits.json": "288aef27ac43da29eeb73cf268d2690bca582a7e7872a1bdd03fc2127d727626"
+  },
+  "checks": {
+    "matches_saved_threshold_sweep": true,
+    "original_artifacts_unchanged": true,
+    "cached_measurements_only": true,
+    "new_fits": 0,
+    "new_model_calls": 0
+  }
+}

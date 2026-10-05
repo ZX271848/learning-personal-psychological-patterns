@@ -1,0 +1,233 @@
+== fitted cuts, entry threshold 0.5
+  fbe4b8 depth 1 | not entered | delivered 0/7 | validation mean -0.003 P(mu>0) 0.435 sigma 0.04 P(new>0) 0.475 | Days with little light activity (under 150 min) carry worse 
+         test: delivered None (n 0) | not delivered 0.029 (n 3) | everyone with condition -0.0 (n 6)
+  3176be depth 1 | entered     | delivered 7/9 | validation mean 0.038 P(mu>0) 0.925 sigma 0.04 P(new>0) 0.812 | Days with long sedentary time (over 660 min) carry worse moo
+         test: delivered 0.013 (n 6) | not delivered 0.018 (n 2) | everyone with condition 0.004 (n 10)
+  46904c depth 1 | entered     | delivered 4/8 | validation mean 0.011 P(mu>0) 0.645 sigma 0.02 P(new>0) 0.62 | Days with few steps (under 8500) carry worse mood
+         test: delivered -0.003 (n 3) | not delivered 0.032 (n 3) | everyone with condition 0.026 (n 8)
+  998f4f depth 1 | entered     | delivered 5/8 | validation mean 0.017 P(mu>0) 0.737 sigma 0.03 P(new>0) 0.681 | Nights of six hours of sleep or less carry worse mood
+         test: delivered 0.043 (n 3) | not delivered -0.013 (n 2) | everyone with condition 0.04 (n 6)
+  726496 depth 1 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with more than one sleep event carry worse mood
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  46921b depth 1 | not entered | delivered 0/6 | validation mean -0.012 P(mu>0) 0.339 sigma 0.03 P(new>0) 0.407 | After a day of little light activity (under 160 min yesterda
+         test: delivered None (n 0) | not delivered 0.039 (n 2) | everyone with condition 0.077 (n 6)
+  7c29a4 depth 2 | entered     | delivered 3/5 | validation mean 0.048 P(mu>0) 0.837 sigma 0.05 P(new>0) 0.769 | High-step days with little light-activity time (under 235 mi
+         test: delivered 0.032 (n 2) | not delivered -0.071 (n 2) | everyone with condition 0.003 (n 7)
+  0f3788 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A fragmented principal sleep (low device sleep efficiency) o
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d3ecca depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A day with at least ~2550 steps in its busiest hour carries 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  b40893 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | More awake minutes during the principal sleep on a long sede
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  784b74 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A long sedentary day in which little of the tracked day is l
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.019 (n 5)
+  a9a4a2 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A previous day high in sedentary minutes precedes worse mood
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.044 (n 6)
+  f86302 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Three days with almost no moderate-intensity activity preced
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8fc7df depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with lower sleep efficiency than the person's own us
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  0c5890 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with a larger share of time in bed spent awake than 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  12d143 depth 2 | not entered | delivered 0/8 | validation mean -0.002 P(mu>0) 0.382 sigma 0.01 P(new>0) 0.44 | Days with a large vigorous-activity bout (over 45 min), even
+         test: delivered None (n 0) | not delivered 0.069 (n 7) | everyone with condition 0.054 (n 8)
+  6241e4 depth 2 | not entered | delivered 0/5 | validation mean 0.0 P(mu>0) 0.434 sigma 0.01 P(new>0) 0.473 | More vigorous minutes than the person's own recent norm on a
+         test: delivered None (n 0) | not delivered 0.018 (n 5) | everyone with condition 0.035 (n 8)
+  fc022d depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night less consolidated than the person's own recent
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ae5ac0 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | On a short night, a day with more very active minutes than u
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  de3db8 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Fewer light-activity minutes on a low-step day carry worse m
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d11ccd depth 2 | entered     | delivered 6/9 | validation mean 0.021 P(mu>0) 0.83 sigma 0.02 P(new>0) 0.747 | High-step days with a lot of sedentary time (over ~10.5 h) c
+         test: delivered -0.103 (n 4) | not delivered 0.0 (n 2) | everyone with condition -0.072 (n 7)
+  9f1a4d depth 2 | not entered | delivered 0/6 | validation mean -0.017 P(mu>0) 0.33 sigma 0.05 P(new>0) 0.428 | Days less morning-concentrated in steps than the person's ow
+         test: delivered None (n 0) | not delivered -0.034 (n 5) | everyone with condition -0.034 (n 5)
+  40ca73 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On a short night, a day with more steps than usual carries w
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  df24f2 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A previous day with almost no moderate-intensity activity pr
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  a190d4 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Among short nights, one at least an hour below the person's 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c62206 depth 2 | not entered | delivered 0/6 | validation mean -0.003 P(mu>0) 0.411 sigma 0.02 P(new>0) 0.463 | High-step days whose vigorous share of active minutes is abo
+         test: delivered None (n 0) | not delivered 0.052 (n 4) | everyone with condition 0.032 (n 5)
+  c5b462 depth 2 | entered     | delivered 3/7 | validation mean 0.032 P(mu>0) 0.769 sigma 0.04 P(new>0) 0.729 | Nights spent longer in bed than the cohort's typical night
+         test: delivered 0.032 (n 2) | not delivered 0.073 (n 3) | everyone with condition 0.043 (n 6)
+  e0ffde depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | On a low-light-activity day, stepping fewer steps than one's
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8de0d1 depth 2 | entered     | delivered 3/5 | validation mean 0.043 P(mu>0) 0.824 sigma 0.03 P(new>0) 0.778 | Nights longer than the cohort's typical night
+         test: delivered 0.0 (n 2) | not delivered 0.062 (n 2) | everyone with condition -0.009 (n 8)
+  7c2e69 depth 2 | not entered | delivered 0/8 | validation mean -0.002 P(mu>0) 0.451 sigma 0.03 P(new>0) 0.486 | Days whose quietest hour is below the person's own previous 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  61c3be depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Movement confined to few hours of a low-step day carries wor
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8308d3 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A high-step day that follows a low-mobility day (under 8500 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.041 (n 6)
+  645269 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Irregular sleep timing across the past week
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  516d66 depth 2 | not entered | delivered 0/9 | validation mean -0.013 P(mu>0) 0.314 sigma 0.04 P(new>0) 0.414 | Steps above the person's own 7-day average mark the worse-mo
+         test: delivered None (n 0) | not delivered -0.021 (n 8) | everyone with condition -0.021 (n 8)
+  550123 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Days in which light movement is a small share of the recorde
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  656436 depth 2 | not entered | delivered 0/6 | validation mean -0.003 P(mu>0) 0.458 sigma 0.03 P(new>0) 0.503 | Days with fewer movement minutes than the person's own previ
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  6a0c90 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | On an inactive day, a more active previous day goes with bet
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.051 (n 5)
+  8b0393 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with a smaller deep-sleep share than the person's ow
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  48446c depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | On inactive days, sleeping less than one's own usual carries
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  1f49cf depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A day with fewer steps than the person's own usual day goes 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f03986 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | On inactive days, a less continuous night than one's own usu
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e7f013 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Inactive days that fall on a weekend carry better mood than 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  0287b7 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On a day after an active day, more light activity today goes
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7abdb1 depth 2 | entered     | delivered 3/5 | validation mean 0.021 P(mu>0) 0.68 sigma 0.03 P(new>0) 0.659 | A previous day with less everyday movement than the cohort-t
+         test: delivered -0.027 (n 2) | not delivered 0.007 (n 1) | everyone with condition 0.036 (n 5)
+  742a1c depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A fragmented short night carries worse mood than a consolida
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  58c048 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with more awake time than the person's own usual nig
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  fb84db depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Within already-low-step days, the still-lower days carry wor
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.017 (n 5)
+  0f0fe7 depth 2 | not entered | delivered 0/5 | validation mean -0.008 P(mu>0) 0.36 sigma 0.03 P(new>0) 0.425 | On a long sedentary day, moving less in light activity than 
+         test: delivered None (n 0) | not delivered 0.015 (n 5) | everyone with condition 0.032 (n 7)
+  f389b6 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A day with fewer light-activity minutes than the person's ow
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4dfa16 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | A larger vigorous share of the day's active minutes marks th
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.013 (n 5)
+  5c15b6 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Days whose total recorded sleep exceeds about seven hours ca
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  16e99d depth 2 | not entered | delivered 0/6 | validation mean -0.004 P(mu>0) 0.448 sigma 0.05 P(new>0) 0.497 | Days more sedentary than the person's own previous week carr
+         test: delivered None (n 0) | not delivered -0.016 (n 6) | everyone with condition -0.016 (n 6)
+  705db3 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Days sitting three or more minutes per minute of light movem
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  test nested: {'participants_answered': 12, 'participants_total': 16, 'positive': 5, 'negative': 6, 'mean_excess_over_answered': 0.0002, 'mean_excess_over_all': 0.0001, 'pooled_wins_ties_losses': [230, 950, 210], 'in_claim_accuracy': 0.507}
+  test flat: {'participants_answered': 12, 'participants_total': 16, 'positive': 5, 'negative': 6, 'mean_excess_over_answered': 0.0003, 'mean_excess_over_all': 0.0002, 'pooled_wins_ties_losses': [245, 987, 224], 'in_claim_accuracy': 0.507}
+== fixed cuts, entry threshold 0.5
+  fbe4b8 depth 1 | not entered | delivered 0/7 | validation mean -0.003 P(mu>0) 0.435 sigma 0.04 P(new>0) 0.475 | Days with little light activity (under 150 min) carry worse 
+         test: delivered None (n 0) | not delivered 0.029 (n 3) | everyone with condition -0.0 (n 6)
+  3176be depth 1 | entered     | delivered 7/9 | validation mean 0.038 P(mu>0) 0.925 sigma 0.04 P(new>0) 0.812 | Days with long sedentary time (over 660 min) carry worse moo
+         test: delivered 0.013 (n 6) | not delivered 0.018 (n 2) | everyone with condition 0.004 (n 10)
+  46904c depth 1 | entered     | delivered 4/8 | validation mean 0.011 P(mu>0) 0.645 sigma 0.02 P(new>0) 0.62 | Days with few steps (under 8500) carry worse mood
+         test: delivered -0.003 (n 3) | not delivered 0.032 (n 3) | everyone with condition 0.026 (n 8)
+  998f4f depth 1 | entered     | delivered 5/8 | validation mean 0.017 P(mu>0) 0.737 sigma 0.03 P(new>0) 0.681 | Nights of six hours of sleep or less carry worse mood
+         test: delivered 0.043 (n 3) | not delivered -0.013 (n 2) | everyone with condition 0.04 (n 6)
+  726496 depth 1 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with more than one sleep event carry worse mood
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  46921b depth 1 | not entered | delivered 0/6 | validation mean -0.012 P(mu>0) 0.339 sigma 0.03 P(new>0) 0.407 | After a day of little light activity (under 160 min yesterda
+         test: delivered None (n 0) | not delivered 0.039 (n 2) | everyone with condition 0.077 (n 6)
+  7c29a4 depth 2 | entered     | delivered 3/5 | validation mean 0.048 P(mu>0) 0.837 sigma 0.05 P(new>0) 0.769 | High-step days with little light-activity time (under 235 mi
+         test: delivered 0.032 (n 2) | not delivered -0.071 (n 2) | everyone with condition 0.003 (n 7)
+  0f3788 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A fragmented principal sleep (low device sleep efficiency) o
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d3ecca depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A day with at least ~2550 steps in its busiest hour carries 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  b40893 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | More awake minutes during the principal sleep on a long sede
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  784b74 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A long sedentary day in which little of the tracked day is l
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.019 (n 5)
+  a9a4a2 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A previous day high in sedentary minutes precedes worse mood
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.044 (n 6)
+  f86302 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Three days with almost no moderate-intensity activity preced
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8fc7df depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with lower sleep efficiency than the person's own us
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  0c5890 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with a larger share of time in bed spent awake than 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  12d143 depth 2 | not entered | delivered 0/8 | validation mean -0.002 P(mu>0) 0.382 sigma 0.01 P(new>0) 0.44 | Days with a large vigorous-activity bout (over 45 min), even
+         test: delivered None (n 0) | not delivered 0.069 (n 7) | everyone with condition 0.054 (n 8)
+  6241e4 depth 2 | not entered | delivered 0/5 | validation mean 0.0 P(mu>0) 0.434 sigma 0.01 P(new>0) 0.473 | More vigorous minutes than the person's own recent norm on a
+         test: delivered None (n 0) | not delivered 0.018 (n 5) | everyone with condition 0.035 (n 8)
+  fc022d depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night less consolidated than the person's own recent
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ae5ac0 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | On a short night, a day with more very active minutes than u
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  de3db8 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Fewer light-activity minutes on a low-step day carry worse m
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d11ccd depth 2 | entered     | delivered 6/9 | validation mean 0.021 P(mu>0) 0.83 sigma 0.02 P(new>0) 0.747 | High-step days with a lot of sedentary time (over ~10.5 h) c
+         test: delivered -0.103 (n 4) | not delivered 0.0 (n 2) | everyone with condition -0.072 (n 7)
+  9f1a4d depth 2 | not entered | delivered 0/6 | validation mean -0.017 P(mu>0) 0.33 sigma 0.05 P(new>0) 0.428 | Days less morning-concentrated in steps than the person's ow
+         test: delivered None (n 0) | not delivered -0.034 (n 5) | everyone with condition -0.034 (n 5)
+  40ca73 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On a short night, a day with more steps than usual carries w
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  df24f2 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A previous day with almost no moderate-intensity activity pr
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  a190d4 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Among short nights, one at least an hour below the person's 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c62206 depth 2 | not entered | delivered 0/6 | validation mean -0.003 P(mu>0) 0.411 sigma 0.02 P(new>0) 0.463 | High-step days whose vigorous share of active minutes is abo
+         test: delivered None (n 0) | not delivered 0.052 (n 4) | everyone with condition 0.032 (n 5)
+  c5b462 depth 2 | entered     | delivered 3/7 | validation mean 0.032 P(mu>0) 0.769 sigma 0.04 P(new>0) 0.729 | Nights spent longer in bed than the cohort's typical night
+         test: delivered 0.032 (n 2) | not delivered 0.073 (n 3) | everyone with condition 0.043 (n 6)
+  e0ffde depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | On a low-light-activity day, stepping fewer steps than one's
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8de0d1 depth 2 | entered     | delivered 3/5 | validation mean 0.043 P(mu>0) 0.824 sigma 0.03 P(new>0) 0.778 | Nights longer than the cohort's typical night
+         test: delivered 0.0 (n 2) | not delivered 0.062 (n 2) | everyone with condition -0.009 (n 8)
+  7c2e69 depth 2 | not entered | delivered 0/8 | validation mean -0.002 P(mu>0) 0.451 sigma 0.03 P(new>0) 0.486 | Days whose quietest hour is below the person's own previous 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  61c3be depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Movement confined to few hours of a low-step day carries wor
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8308d3 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A high-step day that follows a low-mobility day (under 8500 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.041 (n 6)
+  645269 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Irregular sleep timing across the past week
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  516d66 depth 2 | not entered | delivered 0/9 | validation mean -0.013 P(mu>0) 0.314 sigma 0.04 P(new>0) 0.414 | Steps above the person's own 7-day average mark the worse-mo
+         test: delivered None (n 0) | not delivered -0.021 (n 8) | everyone with condition -0.021 (n 8)
+  550123 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Days in which light movement is a small share of the recorde
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  656436 depth 2 | not entered | delivered 0/6 | validation mean -0.003 P(mu>0) 0.458 sigma 0.03 P(new>0) 0.503 | Days with fewer movement minutes than the person's own previ
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  6a0c90 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | On an inactive day, a more active previous day goes with bet
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.051 (n 5)
+  8b0393 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with a smaller deep-sleep share than the person's ow
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  48446c depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | On inactive days, sleeping less than one's own usual carries
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  1f49cf depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A day with fewer steps than the person's own usual day goes 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f03986 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | On inactive days, a less continuous night than one's own usu
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e7f013 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Inactive days that fall on a weekend carry better mood than 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  0287b7 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On a day after an active day, more light activity today goes
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7abdb1 depth 2 | entered     | delivered 3/5 | validation mean 0.021 P(mu>0) 0.68 sigma 0.03 P(new>0) 0.659 | A previous day with less everyday movement than the cohort-t
+         test: delivered -0.027 (n 2) | not delivered 0.007 (n 1) | everyone with condition 0.036 (n 5)
+  742a1c depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A fragmented short night carries worse mood than a consolida
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  58c048 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with more awake time than the person's own usual nig
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  fb84db depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Within already-low-step days, the still-lower days carry wor
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.017 (n 5)
+  0f0fe7 depth 2 | not entered | delivered 0/5 | validation mean -0.008 P(mu>0) 0.36 sigma 0.03 P(new>0) 0.425 | On a long sedentary day, moving less in light activity than 
+         test: delivered None (n 0) | not delivered 0.015 (n 5) | everyone with condition 0.032 (n 7)
+  f389b6 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A day with fewer light-activity minutes than the person's ow
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4dfa16 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | A larger vigorous share of the day's active minutes marks th
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.013 (n 5)
+  5c15b6 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Days whose total recorded sleep exceeds about seven hours ca
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  16e99d depth 2 | not entered | delivered 0/6 | validation mean -0.004 P(mu>0) 0.448 sigma 0.05 P(new>0) 0.497 | Days more sedentary than the person's own previous week carr
+         test: delivered None (n 0) | not delivered -0.016 (n 6) | everyone with condition -0.016 (n 6)
+  705db3 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Days sitting three or more minutes per minute of light movem
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  test nested: {'participants_answered': 12, 'participants_total': 16, 'positive': 5, 'negative': 6, 'mean_excess_over_answered': 0.0002, 'mean_excess_over_all': 0.0001, 'pooled_wins_ties_losses': [230, 950, 210], 'in_claim_accuracy': 0.507}
+  test flat: {'participants_answered': 12, 'participants_total': 16, 'positive': 5, 'negative': 6, 'mean_excess_over_answered': 0.0003, 'mean_excess_over_all': 0.0002, 'pooled_wins_ties_losses': [245, 987, 224], 'in_claim_accuracy': 0.507}
+== sweep (fitted cuts, nested reading on test)
+   T |      delivery | cards | answered | mean excess | pos/neg |            W/T/L |   acc | per entered card: delivered mean (n) vs not (n)
+ 0.0 | own_direction |    19 |       13 |     +0.0077 |   6/6   | [321, 1260, 282] | 0.510 | fbe4b8: +0.044 (2) vs +0.000 (1); 3176be: +0.013 (6) vs +0.018 (2); 46904c: -0.003 (3) vs +0.032 (3); 998f4f: +0.043 (3) vs -0.013 (2); 46921b: +0.000 (1) vs +0.078 (1); 7c29a4: +0.032 (2) vs -0.071 (2); 12d143: +0.081 (3) vs +0.059 (4); 6241e4: +0.036 (1) vs +0.014 (4); d11ccd: -0.103 (4) vs +0.000 (2); 9f1a4d: +0.014 (2) vs -0.066 (3); c62206: +0.081 (2) vs +0.024 (2); c5b462: +0.032 (2) vs +0.073 (3); 8de0d1: +0.000 (2) vs +0.062 (2); 7c2e69: None (0) vs None (0); 516d66: +0.079 (3) vs -0.082 (5); 656436: None (0) vs None (0); 7abdb1: -0.027 (2) vs +0.007 (1); 0f0fe7: +0.069 (1) vs +0.001 (4); 16e99d: -0.073 (3) vs +0.040 (3)
+ 0.0 |      everyone |    19 |       16 |     +0.0013 |   7/7   | [265, 1394, 246] | 0.505 | fbe4b8: +0.029 (3) vs None (0); 3176be: +0.014 (8) vs None (0); 46904c: +0.014 (6) vs None (0); 998f4f: +0.021 (5) vs None (0); 46921b: +0.039 (2) vs None (0); 7c29a4: -0.020 (4) vs None (0); 12d143: +0.069 (7) vs None (0); 6241e4: +0.018 (5) vs None (0); d11ccd: -0.069 (6) vs None (0); 9f1a4d: -0.034 (5) vs None (0); c62206: +0.052 (4) vs None (0); c5b462: +0.057 (5) vs None (0); 8de0d1: +0.031 (4) vs None (0); 7c2e69: None (0) vs None (0); 516d66: -0.021 (8) vs None (0); 656436: None (0) vs None (0); 7abdb1: -0.015 (3) vs None (0); 0f0fe7: +0.015 (5) vs None (0); 16e99d: -0.016 (6) vs None (0)
+ 0.5 | own_direction |     8 |       12 |     +0.0002 |   5/6   |  [230, 950, 210] | 0.507 | 3176be: +0.013 (6) vs +0.018 (2); 46904c: -0.003 (3) vs +0.032 (3); 998f4f: +0.043 (3) vs -0.013 (2); 7c29a4: +0.032 (2) vs -0.071 (2); d11ccd: -0.103 (4) vs +0.000 (2); c5b462: +0.032 (2) vs +0.073 (3); 8de0d1: +0.000 (2) vs +0.062 (2); 7abdb1: -0.027 (2) vs +0.007 (1)
+ 0.5 |      everyone |     8 |       15 |     +0.0018 |   8/5   | [271, 1409, 217] | 0.514 | 3176be: +0.014 (8) vs None (0); 46904c: +0.014 (6) vs None (0); 998f4f: +0.021 (5) vs None (0); 7c29a4: -0.020 (4) vs None (0); d11ccd: -0.069 (6) vs None (0); c5b462: +0.057 (5) vs None (0); 8de0d1: +0.031 (4) vs None (0); 7abdb1: -0.015 (3) vs None (0)
+ 0.6 | own_direction |     8 |       12 |     +0.0002 |   5/6   |  [230, 950, 210] | 0.507 | 3176be: +0.013 (6) vs +0.018 (2); 46904c: -0.003 (3) vs +0.032 (3); 998f4f: +0.043 (3) vs -0.013 (2); 7c29a4: +0.032 (2) vs -0.071 (2); d11ccd: -0.103 (4) vs +0.000 (2); c5b462: +0.032 (2) vs +0.073 (3); 8de0d1: +0.000 (2) vs +0.062 (2); 7abdb1: -0.027 (2) vs +0.007 (1)
+ 0.6 |      everyone |     8 |       15 |     +0.0018 |   8/5   | [271, 1409, 217] | 0.514 | 3176be: +0.014 (8) vs None (0); 46904c: +0.014 (6) vs None (0); 998f4f: +0.021 (5) vs None (0); 7c29a4: -0.020 (4) vs None (0); d11ccd: -0.069 (6) vs None (0); c5b462: +0.057 (5) vs None (0); 8de0d1: +0.031 (4) vs None (0); 7abdb1: -0.015 (3) vs None (0)
+ 0.7 | own_direction |     6 |       10 |     +0.0011 |   4/5   |  [210, 852, 192] | 0.507 | 3176be: +0.013 (6) vs +0.018 (2); 998f4f: +0.043 (3) vs -0.013 (2); 7c29a4: +0.032 (2) vs -0.071 (2); d11ccd: -0.103 (4) vs +0.000 (2); c5b462: +0.032 (2) vs +0.073 (3); 8de0d1: +0.000 (2) vs +0.062 (2)
+ 0.7 |      everyone |     6 |       14 |     +0.0019 |   7/5   | [258, 1300, 205] | 0.515 | 3176be: +0.014 (8) vs None (0); 998f4f: +0.021 (5) vs None (0); 7c29a4: -0.020 (4) vs None (0); d11ccd: -0.069 (6) vs None (0); c5b462: +0.057 (5) vs None (0); 8de0d1: +0.031 (4) vs None (0)
+ 0.8 | own_direction |     4 |        9 |     -0.0030 |   4/4   |  [146, 670, 163] | 0.491 | 3176be: +0.013 (6) vs +0.018 (2); 7c29a4: +0.032 (2) vs -0.071 (2); d11ccd: -0.103 (4) vs +0.000 (2); 8de0d1: +0.000 (2) vs +0.062 (2)
+ 0.8 |      everyone |     4 |       12 |     -0.0049 |   6/4   | [174, 1007, 182] | 0.497 | 3176be: +0.014 (8) vs None (0); 7c29a4: -0.020 (4) vs None (0); d11ccd: -0.069 (6) vs None (0); 8de0d1: +0.031 (4) vs None (0)
+ 0.9 | own_direction |     1 |        7 |     +0.0046 |   3/3   |  [121, 504, 130] | 0.494 | 3176be: +0.013 (6) vs +0.018 (2)
+ 0.9 |      everyone |     1 |        9 |     +0.0055 |   4/3   |  [129, 708, 130] | 0.499 | 3176be: +0.014 (8) vs None (0)
+exit 0 seconds 78

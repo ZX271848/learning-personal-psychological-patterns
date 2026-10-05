@@ -1,0 +1,4769 @@
+{
+ "enter_threshold": 0.5,
+ "judged": {
+  "fitted": {
+   "partition": "validation",
+   "variant": "fitted",
+   "enter_threshold": 0.5,
+   "nodes": {
+    "node_088e94fbe4b8": {
+     "participants": 7,
+     "mean_effect": -0.003,
+     "mean_effect_sd": 0.037,
+     "p_positive": 0.435,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.475,
+     "share_positive_sign": "2/7",
+     "unit": "day",
+     "participants_with_evidence": 7,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days with little light activity (under 150 min) carry worse mood",
+     "depth": 1
+    },
+    "node_4291373176be": {
+     "participants": 9,
+     "mean_effect": 0.038,
+     "mean_effect_sd": 0.03,
+     "p_positive": 0.925,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.812,
+     "share_positive_sign": "7/9",
+     "unit": "day",
+     "participants_with_evidence": 9,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 7,
+     "title": "Days with long sedentary time (over 660 min) carry worse mood",
+     "depth": 1
+    },
+    "node_5f9bfb46904c": {
+     "participants": 8,
+     "mean_effect": 0.011,
+     "mean_effect_sd": 0.022,
+     "p_positive": 0.645,
+     "heterogeneity_sd": 0.02,
+     "p_new_participant_positive": 0.62,
+     "share_positive_sign": "4/8",
+     "unit": "day",
+     "participants_with_evidence": 8,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 4,
+     "title": "Days with few steps (under 8500) carry worse mood",
+     "depth": 1
+    },
+    "node_a70644998f4f": {
+     "participants": 8,
+     "mean_effect": 0.017,
+     "mean_effect_sd": 0.025,
+     "p_positive": 0.737,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.681,
+     "share_positive_sign": "5/8",
+     "unit": "day",
+     "participants_with_evidence": 8,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 5,
+     "title": "Nights of six hours of sleep or less carry worse mood",
+     "depth": 1
+    },
+    "node_ca44fa726496": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days with more than one sleep event carry worse mood",
+     "depth": 1
+    },
+    "node_d78c2a46921b": {
+     "participants": 6,
+     "mean_effect": -0.012,
+     "mean_effect_sd": 0.036,
+     "p_positive": 0.339,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.407,
+     "share_positive_sign": "1/6",
+     "unit": "day",
+     "participants_with_evidence": 6,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "After a day of little light activity (under 160 min yesterday) mood is worse",
+     "depth": 1
+    },
+    "node_081d277c29a4": {
+     "participants": 5,
+     "mean_effect": 0.048,
+     "mean_effect_sd": 0.049,
+     "p_positive": 0.837,
+     "heterogeneity_sd": 0.05,
+     "p_new_participant_positive": 0.769,
+     "share_positive_sign": "3/5",
+     "unit": "day",
+     "participants_with_evidence": 5,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 3,
+     "title": "High-step days with little light-activity time (under 235 min) carry worse mood",
+     "depth": 2
+    },
+    "node_0a014d0f3788": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A fragmented principal sleep (low device sleep efficiency) on a long sedentary day carries worse mood",
+     "depth": 2
+    },
+    "node_0bc083d3ecca": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A day with at least ~2550 steps in its busiest hour carries worse mood among days rich in light activity",
+     "depth": 2
+    },
+    "node_0d10c9b40893": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "More awake minutes during the principal sleep on a long sedentary day carries worse mood",
+     "depth": 2
+    },
+    "node_20bff5784b74": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A long sedentary day in which little of the tracked day is light activity carries worse mood",
+     "depth": 2
+    },
+    "node_2586faa9a4a2": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A previous day high in sedentary minutes precedes worse mood",
+     "depth": 2
+    },
+    "node_269170f86302": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Three days with almost no moderate-intensity activity precede worse mood",
+     "depth": 2
+    },
+    "node_2845908fc7df": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A night with lower sleep efficiency than the person's own usual night goes with worse mood today",
+     "depth": 2
+    },
+    "node_2883a30c5890": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A night with a larger share of time in bed spent awake than the person's own usual night goes with worse mood today",
+     "depth": 2
+    },
+    "node_28cb4012d143": {
+     "participants": 8,
+     "mean_effect": -0.002,
+     "mean_effect_sd": 0.016,
+     "p_positive": 0.382,
+     "heterogeneity_sd": 0.01,
+     "p_new_participant_positive": 0.44,
+     "share_positive_sign": "3/8",
+     "unit": "day",
+     "participants_with_evidence": 8,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days with a large vigorous-activity bout (over 45 min), even when total steps are high, carry worse mood",
+     "depth": 2
+    },
+    "node_28df9f6241e4": {
+     "participants": 5,
+     "mean_effect": 0.0,
+     "mean_effect_sd": 0.019,
+     "p_positive": 0.434,
+     "heterogeneity_sd": 0.01,
+     "p_new_participant_positive": 0.473,
+     "share_positive_sign": "1/5",
+     "unit": "day",
+     "participants_with_evidence": 5,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "More vigorous minutes than the person's own recent norm on a long sedentary day carries worse mood (direction not accounted for)",
+     "depth": 2
+    },
+    "node_29f735fc022d": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A short night less consolidated than the person's own recent nights carries worse mood",
+     "depth": 2
+    },
+    "node_29fb34ae5ac0": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On a short night, a day with more very active minutes than usual carries worse mood",
+     "depth": 2
+    },
+    "node_2b355cde3db8": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Fewer light-activity minutes on a low-step day carry worse mood",
+     "depth": 2
+    },
+    "node_2c0fa0d11ccd": {
+     "participants": 9,
+     "mean_effect": 0.021,
+     "mean_effect_sd": 0.023,
+     "p_positive": 0.83,
+     "heterogeneity_sd": 0.02,
+     "p_new_participant_positive": 0.747,
+     "share_positive_sign": "6/9",
+     "unit": "day",
+     "participants_with_evidence": 9,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 6,
+     "title": "High-step days with a lot of sedentary time (over ~10.5 h) carry worse mood",
+     "depth": 2
+    },
+    "node_3d4e6a9f1a4d": {
+     "participants": 6,
+     "mean_effect": -0.017,
+     "mean_effect_sd": 0.042,
+     "p_positive": 0.33,
+     "heterogeneity_sd": 0.05,
+     "p_new_participant_positive": 0.428,
+     "share_positive_sign": "2/6",
+     "unit": "day",
+     "participants_with_evidence": 6,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days less morning-concentrated in steps than the person's own week carry worse mood",
+     "depth": 2
+    },
+    "node_3dccb040ca73": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On a short night, a day with more steps than usual carries worse mood",
+     "depth": 2
+    },
+    "node_430417df24f2": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A previous day with almost no moderate-intensity activity precedes worse mood",
+     "depth": 2
+    },
+    "node_4d4de5a190d4": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Among short nights, one at least an hour below the person's own recent average carries worse mood",
+     "depth": 2
+    },
+    "node_520b95c62206": {
+     "participants": 6,
+     "mean_effect": -0.003,
+     "mean_effect_sd": 0.026,
+     "p_positive": 0.411,
+     "heterogeneity_sd": 0.02,
+     "p_new_participant_positive": 0.463,
+     "share_positive_sign": "2/6",
+     "unit": "day",
+     "participants_with_evidence": 6,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "High-step days whose vigorous share of active minutes is above the cohort's typical level (over 0.13) carry worse mood",
+     "depth": 2
+    },
+    "node_53d1d7c5b462": {
+     "participants": 7,
+     "mean_effect": 0.032,
+     "mean_effect_sd": 0.043,
+     "p_positive": 0.769,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.729,
+     "share_positive_sign": "3/7",
+     "unit": "day",
+     "participants_with_evidence": 7,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 3,
+     "title": "Nights spent longer in bed than the cohort's typical night",
+     "depth": 2
+    },
+    "node_56ab51e0ffde": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On a low-light-activity day, stepping fewer steps than one's own usual still goes with worse mood",
+     "depth": 2
+    },
+    "node_59ac8a8de0d1": {
+     "participants": 5,
+     "mean_effect": 0.043,
+     "mean_effect_sd": 0.046,
+     "p_positive": 0.824,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.778,
+     "share_positive_sign": "3/5",
+     "unit": "day",
+     "participants_with_evidence": 5,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 3,
+     "title": "Nights longer than the cohort's typical night",
+     "depth": 2
+    },
+    "node_66f8217c2e69": {
+     "participants": 8,
+     "mean_effect": -0.002,
+     "mean_effect_sd": 0.037,
+     "p_positive": 0.451,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.486,
+     "share_positive_sign": "3/8",
+     "unit": "day",
+     "participants_with_evidence": 8,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days whose quietest hour is below the person's own previous week carry worse mood",
+     "depth": 2
+    },
+    "node_69aad461c3be": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Movement confined to few hours of a low-step day carries worse mood",
+     "depth": 2
+    },
+    "node_71b0418308d3": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A high-step day that follows a low-mobility day (under 8500 steps yesterday) carries worse mood",
+     "depth": 2
+    },
+    "node_736c29645269": {
+     "unit": "day",
+     "participants_with_evidence": 4,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Irregular sleep timing across the past week",
+     "depth": 2
+    },
+    "node_783e2c516d66": {
+     "participants": 9,
+     "mean_effect": -0.013,
+     "mean_effect_sd": 0.031,
+     "p_positive": 0.314,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.414,
+     "share_positive_sign": "3/9",
+     "unit": "day",
+     "participants_with_evidence": 9,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Steps above the person's own 7-day average mark the worse-mood days among days rich in light activity",
+     "depth": 2
+    },
+    "node_80f4fd550123": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days in which light movement is a small share of the recorded activity day carry worse mood",
+     "depth": 2
+    },
+    "node_82cd7d656436": {
+     "participants": 6,
+     "mean_effect": -0.003,
+     "mean_effect_sd": 0.032,
+     "p_positive": 0.458,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.503,
+     "share_positive_sign": "1/6",
+     "unit": "day",
+     "participants_with_evidence": 6,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days with fewer movement minutes than the person's own previous week carry worse mood",
+     "depth": 2
+    },
+    "node_8a8a966a0c90": {
+     "unit": "day",
+     "participants_with_evidence": 4,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On an inactive day, a more active previous day goes with better mood",
+     "depth": 2
+    },
+    "node_908b198b0393": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A night with a smaller deep-sleep share than the person's own usual night goes with worse mood today",
+     "depth": 2
+    },
+    "node_93e2e548446c": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On inactive days, sleeping less than one's own usual carries worse mood",
+     "depth": 2
+    },
+    "node_990b981f49cf": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A day with fewer steps than the person's own usual day goes with worse mood",
+     "depth": 2
+    },
+    "node_9b9e13f03986": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On inactive days, a less continuous night than one's own usual carries worse mood",
+     "depth": 2
+    },
+    "node_9dd5d3e7f013": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Inactive days that fall on a weekend carry better mood than inactive weekdays",
+     "depth": 2
+    },
+    "node_a87db40287b7": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On a day after an active day, more light activity today goes with better mood",
+     "depth": 2
+    },
+    "node_b91ec47abdb1": {
+     "participants": 5,
+     "mean_effect": 0.021,
+     "mean_effect_sd": 0.042,
+     "p_positive": 0.68,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.659,
+     "share_positive_sign": "3/5",
+     "unit": "day",
+     "participants_with_evidence": 5,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 3,
+     "title": "A previous day with less everyday movement than the cohort-typical day marks the worse-mood days among days rich in light activity",
+     "depth": 2
+    },
+    "node_ce44b9742a1c": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A fragmented short night carries worse mood than a consolidated short night",
+     "depth": 2
+    },
+    "node_ce870858c048": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A night with more awake time than the person's own usual night goes with worse mood today",
+     "depth": 2
+    },
+    "node_d5e59bfb84db": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Within already-low-step days, the still-lower days carry worse mood",
+     "depth": 2
+    },
+    "node_d8376d0f0fe7": {
+     "participants": 5,
+     "mean_effect": -0.008,
+     "mean_effect_sd": 0.033,
+     "p_positive": 0.36,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.425,
+     "share_positive_sign": "1/5",
+     "unit": "day",
+     "participants_with_evidence": 5,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "On a long sedentary day, moving less in light activity than the person's own recent days carries worse mood",
+     "depth": 2
+    },
+    "node_ea2741f389b6": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A day with fewer light-activity minutes than the person's own usual day goes with worse mood",
+     "depth": 2
+    },
+    "node_eea1dc4dfa16": {
+     "unit": "day",
+     "participants_with_evidence": 4,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A larger vigorous share of the day's active minutes marks the worse-mood days among days rich in light activity",
+     "depth": 2
+    },
+    "node_f561925c15b6": {
+     "unit": "day",
+     "participants_with_evidence": 4,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days whose total recorded sleep exceeds about seven hours carry worse mood",
+     "depth": 2
+    },
+    "node_f9cc1d16e99d": {
+     "participants": 6,
+     "mean_effect": -0.004,
+     "mean_effect_sd": 0.036,
+     "p_positive": 0.448,
+     "heterogeneity_sd": 0.05,
+     "p_new_participant_positive": 0.497,
+     "share_positive_sign": "3/6",
+     "unit": "day",
+     "participants_with_evidence": 6,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days more sedentary than the person's own previous week carry worse mood",
+     "depth": 2
+    },
+    "node_fc790f705db3": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days sitting three or more minutes per minute of light movement carry worse mood",
+     "depth": 2
+    }
+   }
+  },
+  "fixed": {
+   "partition": "validation",
+   "variant": "fixed",
+   "enter_threshold": 0.5,
+   "nodes": {
+    "node_088e94fbe4b8": {
+     "participants": 7,
+     "mean_effect": -0.003,
+     "mean_effect_sd": 0.037,
+     "p_positive": 0.435,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.475,
+     "share_positive_sign": "2/7",
+     "unit": "day",
+     "participants_with_evidence": 7,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days with little light activity (under 150 min) carry worse mood",
+     "depth": 1
+    },
+    "node_4291373176be": {
+     "participants": 9,
+     "mean_effect": 0.038,
+     "mean_effect_sd": 0.03,
+     "p_positive": 0.925,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.812,
+     "share_positive_sign": "7/9",
+     "unit": "day",
+     "participants_with_evidence": 9,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 7,
+     "title": "Days with long sedentary time (over 660 min) carry worse mood",
+     "depth": 1
+    },
+    "node_5f9bfb46904c": {
+     "participants": 8,
+     "mean_effect": 0.011,
+     "mean_effect_sd": 0.022,
+     "p_positive": 0.645,
+     "heterogeneity_sd": 0.02,
+     "p_new_participant_positive": 0.62,
+     "share_positive_sign": "4/8",
+     "unit": "day",
+     "participants_with_evidence": 8,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 4,
+     "title": "Days with few steps (under 8500) carry worse mood",
+     "depth": 1
+    },
+    "node_a70644998f4f": {
+     "participants": 8,
+     "mean_effect": 0.017,
+     "mean_effect_sd": 0.025,
+     "p_positive": 0.737,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.681,
+     "share_positive_sign": "5/8",
+     "unit": "day",
+     "participants_with_evidence": 8,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 5,
+     "title": "Nights of six hours of sleep or less carry worse mood",
+     "depth": 1
+    },
+    "node_ca44fa726496": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days with more than one sleep event carry worse mood",
+     "depth": 1
+    },
+    "node_d78c2a46921b": {
+     "participants": 6,
+     "mean_effect": -0.012,
+     "mean_effect_sd": 0.036,
+     "p_positive": 0.339,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.407,
+     "share_positive_sign": "1/6",
+     "unit": "day",
+     "participants_with_evidence": 6,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "After a day of little light activity (under 160 min yesterday) mood is worse",
+     "depth": 1
+    },
+    "node_081d277c29a4": {
+     "participants": 5,
+     "mean_effect": 0.048,
+     "mean_effect_sd": 0.049,
+     "p_positive": 0.837,
+     "heterogeneity_sd": 0.05,
+     "p_new_participant_positive": 0.769,
+     "share_positive_sign": "3/5",
+     "unit": "day",
+     "participants_with_evidence": 5,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 3,
+     "title": "High-step days with little light-activity time (under 235 min) carry worse mood",
+     "depth": 2
+    },
+    "node_0a014d0f3788": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A fragmented principal sleep (low device sleep efficiency) on a long sedentary day carries worse mood",
+     "depth": 2
+    },
+    "node_0bc083d3ecca": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A day with at least ~2550 steps in its busiest hour carries worse mood among days rich in light activity",
+     "depth": 2
+    },
+    "node_0d10c9b40893": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "More awake minutes during the principal sleep on a long sedentary day carries worse mood",
+     "depth": 2
+    },
+    "node_20bff5784b74": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A long sedentary day in which little of the tracked day is light activity carries worse mood",
+     "depth": 2
+    },
+    "node_2586faa9a4a2": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A previous day high in sedentary minutes precedes worse mood",
+     "depth": 2
+    },
+    "node_269170f86302": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Three days with almost no moderate-intensity activity precede worse mood",
+     "depth": 2
+    },
+    "node_2845908fc7df": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A night with lower sleep efficiency than the person's own usual night goes with worse mood today",
+     "depth": 2
+    },
+    "node_2883a30c5890": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A night with a larger share of time in bed spent awake than the person's own usual night goes with worse mood today",
+     "depth": 2
+    },
+    "node_28cb4012d143": {
+     "participants": 8,
+     "mean_effect": -0.002,
+     "mean_effect_sd": 0.016,
+     "p_positive": 0.382,
+     "heterogeneity_sd": 0.01,
+     "p_new_participant_positive": 0.44,
+     "share_positive_sign": "3/8",
+     "unit": "day",
+     "participants_with_evidence": 8,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days with a large vigorous-activity bout (over 45 min), even when total steps are high, carry worse mood",
+     "depth": 2
+    },
+    "node_28df9f6241e4": {
+     "participants": 5,
+     "mean_effect": 0.0,
+     "mean_effect_sd": 0.019,
+     "p_positive": 0.434,
+     "heterogeneity_sd": 0.01,
+     "p_new_participant_positive": 0.473,
+     "share_positive_sign": "1/5",
+     "unit": "day",
+     "participants_with_evidence": 5,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "More vigorous minutes than the person's own recent norm on a long sedentary day carries worse mood (direction not accounted for)",
+     "depth": 2
+    },
+    "node_29f735fc022d": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A short night less consolidated than the person's own recent nights carries worse mood",
+     "depth": 2
+    },
+    "node_29fb34ae5ac0": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On a short night, a day with more very active minutes than usual carries worse mood",
+     "depth": 2
+    },
+    "node_2b355cde3db8": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Fewer light-activity minutes on a low-step day carry worse mood",
+     "depth": 2
+    },
+    "node_2c0fa0d11ccd": {
+     "participants": 9,
+     "mean_effect": 0.021,
+     "mean_effect_sd": 0.023,
+     "p_positive": 0.83,
+     "heterogeneity_sd": 0.02,
+     "p_new_participant_positive": 0.747,
+     "share_positive_sign": "6/9",
+     "unit": "day",
+     "participants_with_evidence": 9,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 6,
+     "title": "High-step days with a lot of sedentary time (over ~10.5 h) carry worse mood",
+     "depth": 2
+    },
+    "node_3d4e6a9f1a4d": {
+     "participants": 6,
+     "mean_effect": -0.017,
+     "mean_effect_sd": 0.042,
+     "p_positive": 0.33,
+     "heterogeneity_sd": 0.05,
+     "p_new_participant_positive": 0.428,
+     "share_positive_sign": "2/6",
+     "unit": "day",
+     "participants_with_evidence": 6,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days less morning-concentrated in steps than the person's own week carry worse mood",
+     "depth": 2
+    },
+    "node_3dccb040ca73": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On a short night, a day with more steps than usual carries worse mood",
+     "depth": 2
+    },
+    "node_430417df24f2": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A previous day with almost no moderate-intensity activity precedes worse mood",
+     "depth": 2
+    },
+    "node_4d4de5a190d4": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Among short nights, one at least an hour below the person's own recent average carries worse mood",
+     "depth": 2
+    },
+    "node_520b95c62206": {
+     "participants": 6,
+     "mean_effect": -0.003,
+     "mean_effect_sd": 0.026,
+     "p_positive": 0.411,
+     "heterogeneity_sd": 0.02,
+     "p_new_participant_positive": 0.463,
+     "share_positive_sign": "2/6",
+     "unit": "day",
+     "participants_with_evidence": 6,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "High-step days whose vigorous share of active minutes is above the cohort's typical level (over 0.13) carry worse mood",
+     "depth": 2
+    },
+    "node_53d1d7c5b462": {
+     "participants": 7,
+     "mean_effect": 0.032,
+     "mean_effect_sd": 0.043,
+     "p_positive": 0.769,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.729,
+     "share_positive_sign": "3/7",
+     "unit": "day",
+     "participants_with_evidence": 7,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 3,
+     "title": "Nights spent longer in bed than the cohort's typical night",
+     "depth": 2
+    },
+    "node_56ab51e0ffde": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On a low-light-activity day, stepping fewer steps than one's own usual still goes with worse mood",
+     "depth": 2
+    },
+    "node_59ac8a8de0d1": {
+     "participants": 5,
+     "mean_effect": 0.043,
+     "mean_effect_sd": 0.046,
+     "p_positive": 0.824,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.778,
+     "share_positive_sign": "3/5",
+     "unit": "day",
+     "participants_with_evidence": 5,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 3,
+     "title": "Nights longer than the cohort's typical night",
+     "depth": 2
+    },
+    "node_66f8217c2e69": {
+     "participants": 8,
+     "mean_effect": -0.002,
+     "mean_effect_sd": 0.037,
+     "p_positive": 0.451,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.486,
+     "share_positive_sign": "3/8",
+     "unit": "day",
+     "participants_with_evidence": 8,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days whose quietest hour is below the person's own previous week carry worse mood",
+     "depth": 2
+    },
+    "node_69aad461c3be": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Movement confined to few hours of a low-step day carries worse mood",
+     "depth": 2
+    },
+    "node_71b0418308d3": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A high-step day that follows a low-mobility day (under 8500 steps yesterday) carries worse mood",
+     "depth": 2
+    },
+    "node_736c29645269": {
+     "unit": "day",
+     "participants_with_evidence": 4,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Irregular sleep timing across the past week",
+     "depth": 2
+    },
+    "node_783e2c516d66": {
+     "participants": 9,
+     "mean_effect": -0.013,
+     "mean_effect_sd": 0.031,
+     "p_positive": 0.314,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.414,
+     "share_positive_sign": "3/9",
+     "unit": "day",
+     "participants_with_evidence": 9,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Steps above the person's own 7-day average mark the worse-mood days among days rich in light activity",
+     "depth": 2
+    },
+    "node_80f4fd550123": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days in which light movement is a small share of the recorded activity day carry worse mood",
+     "depth": 2
+    },
+    "node_82cd7d656436": {
+     "participants": 6,
+     "mean_effect": -0.003,
+     "mean_effect_sd": 0.032,
+     "p_positive": 0.458,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.503,
+     "share_positive_sign": "1/6",
+     "unit": "day",
+     "participants_with_evidence": 6,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days with fewer movement minutes than the person's own previous week carry worse mood",
+     "depth": 2
+    },
+    "node_8a8a966a0c90": {
+     "unit": "day",
+     "participants_with_evidence": 4,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On an inactive day, a more active previous day goes with better mood",
+     "depth": 2
+    },
+    "node_908b198b0393": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A night with a smaller deep-sleep share than the person's own usual night goes with worse mood today",
+     "depth": 2
+    },
+    "node_93e2e548446c": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On inactive days, sleeping less than one's own usual carries worse mood",
+     "depth": 2
+    },
+    "node_990b981f49cf": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A day with fewer steps than the person's own usual day goes with worse mood",
+     "depth": 2
+    },
+    "node_9b9e13f03986": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On inactive days, a less continuous night than one's own usual carries worse mood",
+     "depth": 2
+    },
+    "node_9dd5d3e7f013": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Inactive days that fall on a weekend carry better mood than inactive weekdays",
+     "depth": 2
+    },
+    "node_a87db40287b7": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On a day after an active day, more light activity today goes with better mood",
+     "depth": 2
+    },
+    "node_b91ec47abdb1": {
+     "participants": 5,
+     "mean_effect": 0.021,
+     "mean_effect_sd": 0.042,
+     "p_positive": 0.68,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.659,
+     "share_positive_sign": "3/5",
+     "unit": "day",
+     "participants_with_evidence": 5,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 3,
+     "title": "A previous day with less everyday movement than the cohort-typical day marks the worse-mood days among days rich in light activity",
+     "depth": 2
+    },
+    "node_ce44b9742a1c": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A fragmented short night carries worse mood than a consolidated short night",
+     "depth": 2
+    },
+    "node_ce870858c048": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A night with more awake time than the person's own usual night goes with worse mood today",
+     "depth": 2
+    },
+    "node_d5e59bfb84db": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Within already-low-step days, the still-lower days carry worse mood",
+     "depth": 2
+    },
+    "node_d8376d0f0fe7": {
+     "participants": 5,
+     "mean_effect": -0.008,
+     "mean_effect_sd": 0.033,
+     "p_positive": 0.36,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.425,
+     "share_positive_sign": "1/5",
+     "unit": "day",
+     "participants_with_evidence": 5,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "On a long sedentary day, moving less in light activity than the person's own recent days carries worse mood",
+     "depth": 2
+    },
+    "node_ea2741f389b6": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A day with fewer light-activity minutes than the person's own usual day goes with worse mood",
+     "depth": 2
+    },
+    "node_eea1dc4dfa16": {
+     "unit": "day",
+     "participants_with_evidence": 4,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A larger vigorous share of the day's active minutes marks the worse-mood days among days rich in light activity",
+     "depth": 2
+    },
+    "node_f561925c15b6": {
+     "unit": "day",
+     "participants_with_evidence": 4,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days whose total recorded sleep exceeds about seven hours carry worse mood",
+     "depth": 2
+    },
+    "node_f9cc1d16e99d": {
+     "participants": 6,
+     "mean_effect": -0.004,
+     "mean_effect_sd": 0.036,
+     "p_positive": 0.448,
+     "heterogeneity_sd": 0.05,
+     "p_new_participant_positive": 0.497,
+     "share_positive_sign": "3/6",
+     "unit": "day",
+     "participants_with_evidence": 6,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days more sedentary than the person's own previous week carry worse mood",
+     "depth": 2
+    },
+    "node_fc790f705db3": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days sitting three or more minutes per minute of light movement carry worse mood",
+     "depth": 2
+    }
+   }
+  }
+ },
+ "test": {
+  "fitted": {
+   "summary": {
+    "nested": {
+     "participants_answered": 12,
+     "participants_total": 16,
+     "positive": 5,
+     "negative": 6,
+     "mean_excess_over_answered": 0.0002,
+     "mean_excess_over_all": 0.0001,
+     "pooled_wins_ties_losses": [
+      230,
+      950,
+      210
+     ],
+     "in_claim_accuracy": 0.507
+    },
+    "flat": {
+     "participants_answered": 12,
+     "participants_total": 16,
+     "positive": 5,
+     "negative": 6,
+     "mean_excess_over_answered": 0.0003,
+     "mean_excess_over_all": 0.0002,
+     "pooled_wins_ties_losses": [
+      245,
+      987,
+      224
+     ],
+     "in_claim_accuracy": 0.507
+    }
+   },
+   "per_node": {
+    "node_088e94fbe4b8": {
+     "title": "Days with little light activity (under 150 min) carry worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.029,
+     "n_not_delivered_tested": 3,
+     "test_excess_all_with_condition": -0.0,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": [
+      [
+       0.24,
+       0.087
+      ],
+      [
+       0.1,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "node_4291373176be": {
+     "title": "Days with long sedentary time (over 660 min) carry worse mood",
+     "label": "entered",
+     "delivered_to": 7,
+     "test_excess_delivered_mean": 0.013,
+     "n_delivered_tested": 6,
+     "test_excess_not_delivered_mean": 0.018,
+     "n_not_delivered_tested": 2,
+     "test_excess_all_with_condition": 0.004,
+     "n_with_condition_tested": 10,
+     "validation_vs_test": [
+      [
+       0.19,
+       -0.083
+      ],
+      [
+       0.174,
+       -0.071
+      ],
+      [
+       0.15,
+       0.0
+      ],
+      [
+       0.1,
+       0.308
+      ],
+      [
+       0.071,
+       -0.119
+      ],
+      [
+       0.05,
+       0.043
+      ],
+      [
+       0.0,
+       0.036
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "node_5f9bfb46904c": {
+     "title": "Days with few steps (under 8500) carry worse mood",
+     "label": "entered",
+     "delivered_to": 4,
+     "test_excess_delivered_mean": -0.003,
+     "n_delivered_tested": 3,
+     "test_excess_not_delivered_mean": 0.032,
+     "n_not_delivered_tested": 3,
+     "test_excess_all_with_condition": 0.026,
+     "n_with_condition_tested": 8,
+     "validation_vs_test": [
+      [
+       0.247,
+       -0.062
+      ],
+      [
+       0.166,
+       0.036
+      ],
+      [
+       0.023,
+       0.016
+      ],
+      [
+       0.0,
+       0.05
+      ],
+      [
+       0.0,
+       0.045
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "node_a70644998f4f": {
+     "title": "Nights of six hours of sleep or less carry worse mood",
+     "label": "entered",
+     "delivered_to": 5,
+     "test_excess_delivered_mean": 0.043,
+     "n_delivered_tested": 3,
+     "test_excess_not_delivered_mean": -0.013,
+     "n_not_delivered_tested": 2,
+     "test_excess_all_with_condition": 0.04,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": [
+      [
+       0.114,
+       0.057
+      ],
+      [
+       0.107,
+       0.0
+      ],
+      [
+       0.056,
+       0.071
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -0.026,
+       -0.025
+      ]
+     ]
+    },
+    "node_ca44fa726496": {
+     "title": "Days with more than one sleep event carry worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_d78c2a46921b": {
+     "title": "After a day of little light activity (under 160 min yesterday) mood is worse",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.039,
+     "n_not_delivered_tested": 2,
+     "test_excess_all_with_condition": 0.077,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": [
+      [
+       0.1,
+       0.0
+      ],
+      [
+       -0.093,
+       0.078
+      ]
+     ]
+    },
+    "node_081d277c29a4": {
+     "title": "High-step days with little light-activity time (under 235 min) carry worse mood",
+     "label": "entered",
+     "delivered_to": 3,
+     "test_excess_delivered_mean": 0.032,
+     "n_delivered_tested": 2,
+     "test_excess_not_delivered_mean": -0.071,
+     "n_not_delivered_tested": 2,
+     "test_excess_all_with_condition": 0.003,
+     "n_with_condition_tested": 7,
+     "validation_vs_test": [
+      [
+       0.278,
+       0.014
+      ],
+      [
+       0.029,
+       0.05
+      ],
+      [
+       -0.01,
+       -0.212
+      ],
+      [
+       -0.118,
+       0.069
+      ]
+     ]
+    },
+    "node_0a014d0f3788": {
+     "title": "A fragmented principal sleep (low device sleep efficiency) on a long sedentary day carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_0bc083d3ecca": {
+     "title": "A day with at least ~2550 steps in its busiest hour carries worse mood among days rich in light activity",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_0d10c9b40893": {
+     "title": "More awake minutes during the principal sleep on a long sedentary day carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_20bff5784b74": {
+     "title": "A long sedentary day in which little of the tracked day is light activity carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": 0.019,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": []
+    },
+    "node_2586faa9a4a2": {
+     "title": "A previous day high in sedentary minutes precedes worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": -0.044,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": []
+    },
+    "node_269170f86302": {
+     "title": "Three days with almost no moderate-intensity activity precede worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_2845908fc7df": {
+     "title": "A night with lower sleep efficiency than the person's own usual night goes with worse mood today",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_2883a30c5890": {
+     "title": "A night with a larger share of time in bed spent awake than the person's own usual night goes with worse mood today",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_28cb4012d143": {
+     "title": "Days with a large vigorous-activity bout (over 45 min), even when total steps are high, carry worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.069,
+     "n_not_delivered_tested": 7,
+     "test_excess_all_with_condition": 0.054,
+     "n_with_condition_tested": 8,
+     "validation_vs_test": [
+      [
+       0.069,
+       0.222
+      ],
+      [
+       0.039,
+       -0.042
+      ],
+      [
+       0.036,
+       0.062
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -0.071,
+       0.2
+      ],
+      [
+       -0.324,
+       0.037
+      ]
+     ]
+    },
+    "node_28df9f6241e4": {
+     "title": "More vigorous minutes than the person's own recent norm on a long sedentary day carries worse mood (direction not accounted for)",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.018,
+     "n_not_delivered_tested": 5,
+     "test_excess_all_with_condition": 0.035,
+     "n_with_condition_tested": 8,
+     "validation_vs_test": [
+      [
+       0.075,
+       0.036
+      ],
+      [
+       0.0,
+       0.02
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -0.062,
+       0.036
+      ]
+     ]
+    },
+    "node_29f735fc022d": {
+     "title": "A short night less consolidated than the person's own recent nights carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_29fb34ae5ac0": {
+     "title": "On a short night, a day with more very active minutes than usual carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_2b355cde3db8": {
+     "title": "Fewer light-activity minutes on a low-step day carry worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_2c0fa0d11ccd": {
+     "title": "High-step days with a lot of sedentary time (over ~10.5 h) carry worse mood",
+     "label": "entered",
+     "delivered_to": 6,
+     "test_excess_delivered_mean": -0.103,
+     "n_delivered_tested": 4,
+     "test_excess_not_delivered_mean": 0.0,
+     "n_not_delivered_tested": 2,
+     "test_excess_all_with_condition": -0.072,
+     "n_with_condition_tested": 7,
+     "validation_vs_test": [
+      [
+       0.188,
+       0.0
+      ],
+      [
+       0.152,
+       -0.111
+      ],
+      [
+       0.142,
+       -0.194
+      ],
+      [
+       0.096,
+       -0.106
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "node_3d4e6a9f1a4d": {
+     "title": "Days less morning-concentrated in steps than the person's own week carry worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": -0.034,
+     "n_not_delivered_tested": 5,
+     "test_excess_all_with_condition": -0.034,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": [
+      [
+       0.051,
+       -0.011
+      ],
+      [
+       0.045,
+       0.038
+      ],
+      [
+       -0.054,
+       -0.01
+      ],
+      [
+       -0.095,
+       -0.048
+      ],
+      [
+       -0.333,
+       -0.139
+      ]
+     ]
+    },
+    "node_3dccb040ca73": {
+     "title": "On a short night, a day with more steps than usual carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_430417df24f2": {
+     "title": "A previous day with almost no moderate-intensity activity precedes worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_4d4de5a190d4": {
+     "title": "Among short nights, one at least an hour below the person's own recent average carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_520b95c62206": {
+     "title": "High-step days whose vigorous share of active minutes is above the cohort's typical level (over 0.13) carry worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.052,
+     "n_not_delivered_tested": 4,
+     "test_excess_all_with_condition": 0.032,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": [
+      [
+       0.056,
+       0.111
+      ],
+      [
+       0.031,
+       0.05
+      ],
+      [
+       0.0,
+       0.048
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "node_53d1d7c5b462": {
+     "title": "Nights spent longer in bed than the cohort's typical night",
+     "label": "entered",
+     "delivered_to": 3,
+     "test_excess_delivered_mean": 0.032,
+     "n_delivered_tested": 2,
+     "test_excess_not_delivered_mean": 0.073,
+     "n_not_delivered_tested": 3,
+     "test_excess_all_with_condition": 0.043,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": [
+      [
+       0.083,
+       0.1
+      ],
+      [
+       0.056,
+       -0.036
+      ],
+      [
+       0.0,
+       0.194
+      ],
+      [
+       -0.009,
+       0.025
+      ],
+      [
+       -0.144,
+       0.0
+      ]
+     ]
+    },
+    "node_56ab51e0ffde": {
+     "title": "On a low-light-activity day, stepping fewer steps than one's own usual still goes with worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_59ac8a8de0d1": {
+     "title": "Nights longer than the cohort's typical night",
+     "label": "entered",
+     "delivered_to": 3,
+     "test_excess_delivered_mean": 0.0,
+     "n_delivered_tested": 2,
+     "test_excess_not_delivered_mean": 0.062,
+     "n_not_delivered_tested": 2,
+     "test_excess_all_with_condition": -0.009,
+     "n_with_condition_tested": 8,
+     "validation_vs_test": [
+      [
+       0.083,
+       0.083
+      ],
+      [
+       0.056,
+       -0.083
+      ],
+      [
+       -0.009,
+       -0.005
+      ],
+      [
+       -0.045,
+       0.129
+      ]
+     ]
+    },
+    "node_66f8217c2e69": {
+     "title": "Days whose quietest hour is below the person's own previous week carry worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_69aad461c3be": {
+     "title": "Movement confined to few hours of a low-step day carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_71b0418308d3": {
+     "title": "A high-step day that follows a low-mobility day (under 8500 steps yesterday) carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": 0.041,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": []
+    },
+    "node_736c29645269": {
+     "title": "Irregular sleep timing across the past week",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_783e2c516d66": {
+     "title": "Steps above the person's own 7-day average mark the worse-mood days among days rich in light activity",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": -0.021,
+     "n_not_delivered_tested": 8,
+     "test_excess_all_with_condition": -0.021,
+     "n_with_condition_tested": 8,
+     "validation_vs_test": [
+      [
+       0.159,
+       -0.029
+      ],
+      [
+       0.044,
+       0.227
+      ],
+      [
+       0.036,
+       0.04
+      ],
+      [
+       -0.028,
+       0.0
+      ],
+      [
+       -0.068,
+       0.042
+      ],
+      [
+       -0.111,
+       -0.038
+      ],
+      [
+       -0.207,
+       -0.095
+      ],
+      [
+       -0.223,
+       -0.317
+      ]
+     ]
+    },
+    "node_80f4fd550123": {
+     "title": "Days in which light movement is a small share of the recorded activity day carry worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_82cd7d656436": {
+     "title": "Days with fewer movement minutes than the person's own previous week carry worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_8a8a966a0c90": {
+     "title": "On an inactive day, a more active previous day goes with better mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": 0.051,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": []
+    },
+    "node_908b198b0393": {
+     "title": "A night with a smaller deep-sleep share than the person's own usual night goes with worse mood today",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_93e2e548446c": {
+     "title": "On inactive days, sleeping less than one's own usual carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_990b981f49cf": {
+     "title": "A day with fewer steps than the person's own usual day goes with worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_9b9e13f03986": {
+     "title": "On inactive days, a less continuous night than one's own usual carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_9dd5d3e7f013": {
+     "title": "Inactive days that fall on a weekend carry better mood than inactive weekdays",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_a87db40287b7": {
+     "title": "On a day after an active day, more light activity today goes with better mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_b91ec47abdb1": {
+     "title": "A previous day with less everyday movement than the cohort-typical day marks the worse-mood days among days rich in light activity",
+     "label": "entered",
+     "delivered_to": 3,
+     "test_excess_delivered_mean": -0.027,
+     "n_delivered_tested": 2,
+     "test_excess_not_delivered_mean": 0.007,
+     "n_not_delivered_tested": 1,
+     "test_excess_all_with_condition": 0.036,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": [
+      [
+       0.17,
+       -0.125
+      ],
+      [
+       0.025,
+       0.071
+      ],
+      [
+       -0.027,
+       0.007
+      ]
+     ]
+    },
+    "node_ce44b9742a1c": {
+     "title": "A fragmented short night carries worse mood than a consolidated short night",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_ce870858c048": {
+     "title": "A night with more awake time than the person's own usual night goes with worse mood today",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_d5e59bfb84db": {
+     "title": "Within already-low-step days, the still-lower days carry worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": 0.017,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": []
+    },
+    "node_d8376d0f0fe7": {
+     "title": "On a long sedentary day, moving less in light activity than the person's own recent days carries worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.015,
+     "n_not_delivered_tested": 5,
+     "test_excess_all_with_condition": 0.032,
+     "n_with_condition_tested": 7,
+     "validation_vs_test": [
+      [
+       0.131,
+       0.069
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       -0.099
+      ],
+      [
+       -0.017,
+       0.115
+      ],
+      [
+       -0.236,
+       -0.012
+      ]
+     ]
+    },
+    "node_ea2741f389b6": {
+     "title": "A day with fewer light-activity minutes than the person's own usual day goes with worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_eea1dc4dfa16": {
+     "title": "A larger vigorous share of the day's active minutes marks the worse-mood days among days rich in light activity",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": 0.013,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": []
+    },
+    "node_f561925c15b6": {
+     "title": "Days whose total recorded sleep exceeds about seven hours carry worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_f9cc1d16e99d": {
+     "title": "Days more sedentary than the person's own previous week carry worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": -0.016,
+     "n_not_delivered_tested": 6,
+     "test_excess_all_with_condition": -0.016,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": [
+      [
+       0.103,
+       -0.168
+      ],
+      [
+       0.042,
+       0.045
+      ],
+      [
+       0.027,
+       -0.095
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -0.045,
+       0.01
+      ],
+      [
+       -0.25,
+       0.109
+      ]
+     ]
+    },
+    "node_fc790f705db3": {
+     "title": "Days sitting three or more minutes per minute of light movement carry worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    }
+   },
+   "per_participant": {
+    "p01": {
+     "flat": {
+      "days": 28,
+      "declared_pairs": 235,
+      "wins": 35,
+      "ties": 197,
+      "losses": 3,
+      "conflict_pairs": 107,
+      "all_pair_excess": 0.042328042328042326,
+      "in_claim_accuracy": 0.5680851063829787
+     },
+     "nested": {
+      "days": 28,
+      "declared_pairs": 227,
+      "wins": 38,
+      "ties": 189,
+      "losses": 0,
+      "conflict_pairs": 66,
+      "all_pair_excess": 0.05026455026455026,
+      "in_claim_accuracy": 0.5837004405286343
+     }
+    },
+    "p02": {
+     "flat": {
+      "days": 20,
+      "declared_pairs": 136,
+      "wins": 0,
+      "ties": 136,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": 0.5
+     },
+     "nested": {
+      "days": 20,
+      "declared_pairs": 136,
+      "wins": 0,
+      "ties": 136,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": 0.5
+     }
+    },
+    "p03": {
+     "flat": {
+      "days": 16,
+      "declared_pairs": 16,
+      "wins": 0,
+      "ties": 12,
+      "losses": 4,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.016666666666666666,
+      "in_claim_accuracy": 0.375
+     },
+     "nested": {
+      "days": 16,
+      "declared_pairs": 12,
+      "wins": 0,
+      "ties": 8,
+      "losses": 4,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.016666666666666666,
+      "in_claim_accuracy": 0.3333333333333333
+     }
+    },
+    "p04": {
+     "flat": {
+      "days": 29,
+      "declared_pairs": 284,
+      "wins": 51,
+      "ties": 171,
+      "losses": 62,
+      "conflict_pairs": 39,
+      "all_pair_excess": -0.013546798029556651,
+      "in_claim_accuracy": 0.48063380281690143
+     },
+     "nested": {
+      "days": 29,
+      "declared_pairs": 230,
+      "wins": 33,
+      "ties": 146,
+      "losses": 51,
+      "conflict_pairs": 12,
+      "all_pair_excess": -0.022167487684729065,
+      "in_claim_accuracy": 0.4608695652173913
+     }
+    },
+    "p05": {
+     "flat": {
+      "days": 27,
+      "declared_pairs": 156,
+      "wins": 45,
+      "ties": 86,
+      "losses": 25,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.02849002849002849,
+      "in_claim_accuracy": 0.5641025641025641
+     },
+     "nested": {
+      "days": 27,
+      "declared_pairs": 156,
+      "wins": 45,
+      "ties": 86,
+      "losses": 25,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.02849002849002849,
+      "in_claim_accuracy": 0.5641025641025641
+     }
+    },
+    "p06": {
+     "flat": {
+      "days": 30,
+      "declared_pairs": 89,
+      "wins": 15,
+      "ties": 74,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.017241379310344827,
+      "in_claim_accuracy": 0.5842696629213483
+     },
+     "nested": {
+      "days": 30,
+      "declared_pairs": 89,
+      "wins": 15,
+      "ties": 74,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.017241379310344827,
+      "in_claim_accuracy": 0.5842696629213483
+     }
+    },
+    "p07": {
+     "flat": {
+      "days": 27,
+      "declared_pairs": 216,
+      "wins": 29,
+      "ties": 138,
+      "losses": 49,
+      "conflict_pairs": 12,
+      "all_pair_excess": -0.02849002849002849,
+      "in_claim_accuracy": 0.4537037037037037
+     },
+     "nested": {
+      "days": 27,
+      "declared_pairs": 216,
+      "wins": 29,
+      "ties": 138,
+      "losses": 49,
+      "conflict_pairs": 12,
+      "all_pair_excess": -0.02849002849002849,
+      "in_claim_accuracy": 0.4537037037037037
+     }
+    },
+    "p08": {
+     "flat": {
+      "days": 21,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 21,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "p09": {
+     "flat": {
+      "days": 21,
+      "declared_pairs": 64,
+      "wins": 4,
+      "ties": 48,
+      "losses": 12,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.01904761904761905,
+      "in_claim_accuracy": 0.4375
+     },
+     "nested": {
+      "days": 21,
+      "declared_pairs": 64,
+      "wins": 4,
+      "ties": 48,
+      "losses": 12,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.01904761904761905,
+      "in_claim_accuracy": 0.4375
+     }
+    },
+    "p10": {
+     "flat": {
+      "days": 19,
+      "declared_pairs": 106,
+      "wins": 13,
+      "ties": 46,
+      "losses": 47,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.09941520467836257,
+      "in_claim_accuracy": 0.33962264150943394
+     },
+     "nested": {
+      "days": 19,
+      "declared_pairs": 106,
+      "wins": 13,
+      "ties": 46,
+      "losses": 47,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.09941520467836257,
+      "in_claim_accuracy": 0.33962264150943394
+     }
+    },
+    "p11": {
+     "flat": {
+      "days": 22,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 22,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "p12": {
+     "flat": {
+      "days": 17,
+      "declared_pairs": 27,
+      "wins": 6,
+      "ties": 21,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.022058823529411766,
+      "in_claim_accuracy": 0.6111111111111112
+     },
+     "nested": {
+      "days": 17,
+      "declared_pairs": 27,
+      "wins": 6,
+      "ties": 21,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.022058823529411766,
+      "in_claim_accuracy": 0.6111111111111112
+     }
+    },
+    "p13": {
+     "flat": {
+      "days": 14,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 14,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "p14": {
+     "flat": {
+      "days": 25,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 25,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "p15": {
+     "flat": {
+      "days": 19,
+      "declared_pairs": 93,
+      "wins": 39,
+      "ties": 44,
+      "losses": 10,
+      "conflict_pairs": 28,
+      "all_pair_excess": 0.0847953216374269,
+      "in_claim_accuracy": 0.6559139784946236
+     },
+     "nested": {
+      "days": 19,
+      "declared_pairs": 93,
+      "wins": 39,
+      "ties": 44,
+      "losses": 10,
+      "conflict_pairs": 28,
+      "all_pair_excess": 0.0847953216374269,
+      "in_claim_accuracy": 0.6559139784946236
+     }
+    },
+    "p16": {
+     "flat": {
+      "days": 17,
+      "declared_pairs": 34,
+      "wins": 8,
+      "ties": 14,
+      "losses": 12,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.014705882352941176,
+      "in_claim_accuracy": 0.4411764705882353
+     },
+     "nested": {
+      "days": 17,
+      "declared_pairs": 34,
+      "wins": 8,
+      "ties": 14,
+      "losses": 12,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.014705882352941176,
+      "in_claim_accuracy": 0.4411764705882353
+     }
+    }
+   }
+  },
+  "fixed": {
+   "summary": {
+    "nested": {
+     "participants_answered": 12,
+     "participants_total": 16,
+     "positive": 5,
+     "negative": 6,
+     "mean_excess_over_answered": 0.0002,
+     "mean_excess_over_all": 0.0001,
+     "pooled_wins_ties_losses": [
+      230,
+      950,
+      210
+     ],
+     "in_claim_accuracy": 0.507
+    },
+    "flat": {
+     "participants_answered": 12,
+     "participants_total": 16,
+     "positive": 5,
+     "negative": 6,
+     "mean_excess_over_answered": 0.0003,
+     "mean_excess_over_all": 0.0002,
+     "pooled_wins_ties_losses": [
+      245,
+      987,
+      224
+     ],
+     "in_claim_accuracy": 0.507
+    }
+   },
+   "per_node": {
+    "node_088e94fbe4b8": {
+     "title": "Days with little light activity (under 150 min) carry worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.029,
+     "n_not_delivered_tested": 3,
+     "test_excess_all_with_condition": -0.0,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": [
+      [
+       0.24,
+       0.087
+      ],
+      [
+       0.1,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "node_4291373176be": {
+     "title": "Days with long sedentary time (over 660 min) carry worse mood",
+     "label": "entered",
+     "delivered_to": 7,
+     "test_excess_delivered_mean": 0.013,
+     "n_delivered_tested": 6,
+     "test_excess_not_delivered_mean": 0.018,
+     "n_not_delivered_tested": 2,
+     "test_excess_all_with_condition": 0.004,
+     "n_with_condition_tested": 10,
+     "validation_vs_test": [
+      [
+       0.19,
+       -0.083
+      ],
+      [
+       0.174,
+       -0.071
+      ],
+      [
+       0.15,
+       0.0
+      ],
+      [
+       0.1,
+       0.308
+      ],
+      [
+       0.071,
+       -0.119
+      ],
+      [
+       0.05,
+       0.043
+      ],
+      [
+       0.0,
+       0.036
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "node_5f9bfb46904c": {
+     "title": "Days with few steps (under 8500) carry worse mood",
+     "label": "entered",
+     "delivered_to": 4,
+     "test_excess_delivered_mean": -0.003,
+     "n_delivered_tested": 3,
+     "test_excess_not_delivered_mean": 0.032,
+     "n_not_delivered_tested": 3,
+     "test_excess_all_with_condition": 0.026,
+     "n_with_condition_tested": 8,
+     "validation_vs_test": [
+      [
+       0.247,
+       -0.062
+      ],
+      [
+       0.166,
+       0.036
+      ],
+      [
+       0.023,
+       0.016
+      ],
+      [
+       0.0,
+       0.05
+      ],
+      [
+       0.0,
+       0.045
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "node_a70644998f4f": {
+     "title": "Nights of six hours of sleep or less carry worse mood",
+     "label": "entered",
+     "delivered_to": 5,
+     "test_excess_delivered_mean": 0.043,
+     "n_delivered_tested": 3,
+     "test_excess_not_delivered_mean": -0.013,
+     "n_not_delivered_tested": 2,
+     "test_excess_all_with_condition": 0.04,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": [
+      [
+       0.114,
+       0.057
+      ],
+      [
+       0.107,
+       0.0
+      ],
+      [
+       0.056,
+       0.071
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -0.026,
+       -0.025
+      ]
+     ]
+    },
+    "node_ca44fa726496": {
+     "title": "Days with more than one sleep event carry worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_d78c2a46921b": {
+     "title": "After a day of little light activity (under 160 min yesterday) mood is worse",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.039,
+     "n_not_delivered_tested": 2,
+     "test_excess_all_with_condition": 0.077,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": [
+      [
+       0.1,
+       0.0
+      ],
+      [
+       -0.093,
+       0.078
+      ]
+     ]
+    },
+    "node_081d277c29a4": {
+     "title": "High-step days with little light-activity time (under 235 min) carry worse mood",
+     "label": "entered",
+     "delivered_to": 3,
+     "test_excess_delivered_mean": 0.032,
+     "n_delivered_tested": 2,
+     "test_excess_not_delivered_mean": -0.071,
+     "n_not_delivered_tested": 2,
+     "test_excess_all_with_condition": 0.003,
+     "n_with_condition_tested": 7,
+     "validation_vs_test": [
+      [
+       0.278,
+       0.014
+      ],
+      [
+       0.029,
+       0.05
+      ],
+      [
+       -0.01,
+       -0.212
+      ],
+      [
+       -0.118,
+       0.069
+      ]
+     ]
+    },
+    "node_0a014d0f3788": {
+     "title": "A fragmented principal sleep (low device sleep efficiency) on a long sedentary day carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_0bc083d3ecca": {
+     "title": "A day with at least ~2550 steps in its busiest hour carries worse mood among days rich in light activity",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_0d10c9b40893": {
+     "title": "More awake minutes during the principal sleep on a long sedentary day carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_20bff5784b74": {
+     "title": "A long sedentary day in which little of the tracked day is light activity carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": 0.019,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": []
+    },
+    "node_2586faa9a4a2": {
+     "title": "A previous day high in sedentary minutes precedes worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": -0.044,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": []
+    },
+    "node_269170f86302": {
+     "title": "Three days with almost no moderate-intensity activity precede worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_2845908fc7df": {
+     "title": "A night with lower sleep efficiency than the person's own usual night goes with worse mood today",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_2883a30c5890": {
+     "title": "A night with a larger share of time in bed spent awake than the person's own usual night goes with worse mood today",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_28cb4012d143": {
+     "title": "Days with a large vigorous-activity bout (over 45 min), even when total steps are high, carry worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.069,
+     "n_not_delivered_tested": 7,
+     "test_excess_all_with_condition": 0.054,
+     "n_with_condition_tested": 8,
+     "validation_vs_test": [
+      [
+       0.069,
+       0.222
+      ],
+      [
+       0.039,
+       -0.042
+      ],
+      [
+       0.036,
+       0.062
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -0.071,
+       0.2
+      ],
+      [
+       -0.324,
+       0.037
+      ]
+     ]
+    },
+    "node_28df9f6241e4": {
+     "title": "More vigorous minutes than the person's own recent norm on a long sedentary day carries worse mood (direction not accounted for)",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.018,
+     "n_not_delivered_tested": 5,
+     "test_excess_all_with_condition": 0.035,
+     "n_with_condition_tested": 8,
+     "validation_vs_test": [
+      [
+       0.075,
+       0.036
+      ],
+      [
+       0.0,
+       0.02
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -0.062,
+       0.036
+      ]
+     ]
+    },
+    "node_29f735fc022d": {
+     "title": "A short night less consolidated than the person's own recent nights carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_29fb34ae5ac0": {
+     "title": "On a short night, a day with more very active minutes than usual carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_2b355cde3db8": {
+     "title": "Fewer light-activity minutes on a low-step day carry worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_2c0fa0d11ccd": {
+     "title": "High-step days with a lot of sedentary time (over ~10.5 h) carry worse mood",
+     "label": "entered",
+     "delivered_to": 6,
+     "test_excess_delivered_mean": -0.103,
+     "n_delivered_tested": 4,
+     "test_excess_not_delivered_mean": 0.0,
+     "n_not_delivered_tested": 2,
+     "test_excess_all_with_condition": -0.072,
+     "n_with_condition_tested": 7,
+     "validation_vs_test": [
+      [
+       0.188,
+       0.0
+      ],
+      [
+       0.152,
+       -0.111
+      ],
+      [
+       0.142,
+       -0.194
+      ],
+      [
+       0.096,
+       -0.106
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "node_3d4e6a9f1a4d": {
+     "title": "Days less morning-concentrated in steps than the person's own week carry worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": -0.034,
+     "n_not_delivered_tested": 5,
+     "test_excess_all_with_condition": -0.034,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": [
+      [
+       0.051,
+       -0.011
+      ],
+      [
+       0.045,
+       0.038
+      ],
+      [
+       -0.054,
+       -0.01
+      ],
+      [
+       -0.095,
+       -0.048
+      ],
+      [
+       -0.333,
+       -0.139
+      ]
+     ]
+    },
+    "node_3dccb040ca73": {
+     "title": "On a short night, a day with more steps than usual carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_430417df24f2": {
+     "title": "A previous day with almost no moderate-intensity activity precedes worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_4d4de5a190d4": {
+     "title": "Among short nights, one at least an hour below the person's own recent average carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_520b95c62206": {
+     "title": "High-step days whose vigorous share of active minutes is above the cohort's typical level (over 0.13) carry worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.052,
+     "n_not_delivered_tested": 4,
+     "test_excess_all_with_condition": 0.032,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": [
+      [
+       0.056,
+       0.111
+      ],
+      [
+       0.031,
+       0.05
+      ],
+      [
+       0.0,
+       0.048
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "node_53d1d7c5b462": {
+     "title": "Nights spent longer in bed than the cohort's typical night",
+     "label": "entered",
+     "delivered_to": 3,
+     "test_excess_delivered_mean": 0.032,
+     "n_delivered_tested": 2,
+     "test_excess_not_delivered_mean": 0.073,
+     "n_not_delivered_tested": 3,
+     "test_excess_all_with_condition": 0.043,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": [
+      [
+       0.083,
+       0.1
+      ],
+      [
+       0.056,
+       -0.036
+      ],
+      [
+       0.0,
+       0.194
+      ],
+      [
+       -0.009,
+       0.025
+      ],
+      [
+       -0.144,
+       0.0
+      ]
+     ]
+    },
+    "node_56ab51e0ffde": {
+     "title": "On a low-light-activity day, stepping fewer steps than one's own usual still goes with worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_59ac8a8de0d1": {
+     "title": "Nights longer than the cohort's typical night",
+     "label": "entered",
+     "delivered_to": 3,
+     "test_excess_delivered_mean": 0.0,
+     "n_delivered_tested": 2,
+     "test_excess_not_delivered_mean": 0.062,
+     "n_not_delivered_tested": 2,
+     "test_excess_all_with_condition": -0.009,
+     "n_with_condition_tested": 8,
+     "validation_vs_test": [
+      [
+       0.083,
+       0.083
+      ],
+      [
+       0.056,
+       -0.083
+      ],
+      [
+       -0.009,
+       -0.005
+      ],
+      [
+       -0.045,
+       0.129
+      ]
+     ]
+    },
+    "node_66f8217c2e69": {
+     "title": "Days whose quietest hour is below the person's own previous week carry worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_69aad461c3be": {
+     "title": "Movement confined to few hours of a low-step day carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_71b0418308d3": {
+     "title": "A high-step day that follows a low-mobility day (under 8500 steps yesterday) carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": 0.041,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": []
+    },
+    "node_736c29645269": {
+     "title": "Irregular sleep timing across the past week",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_783e2c516d66": {
+     "title": "Steps above the person's own 7-day average mark the worse-mood days among days rich in light activity",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": -0.021,
+     "n_not_delivered_tested": 8,
+     "test_excess_all_with_condition": -0.021,
+     "n_with_condition_tested": 8,
+     "validation_vs_test": [
+      [
+       0.159,
+       -0.029
+      ],
+      [
+       0.044,
+       0.227
+      ],
+      [
+       0.036,
+       0.04
+      ],
+      [
+       -0.028,
+       0.0
+      ],
+      [
+       -0.068,
+       0.042
+      ],
+      [
+       -0.111,
+       -0.038
+      ],
+      [
+       -0.207,
+       -0.095
+      ],
+      [
+       -0.223,
+       -0.317
+      ]
+     ]
+    },
+    "node_80f4fd550123": {
+     "title": "Days in which light movement is a small share of the recorded activity day carry worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_82cd7d656436": {
+     "title": "Days with fewer movement minutes than the person's own previous week carry worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_8a8a966a0c90": {
+     "title": "On an inactive day, a more active previous day goes with better mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": 0.051,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": []
+    },
+    "node_908b198b0393": {
+     "title": "A night with a smaller deep-sleep share than the person's own usual night goes with worse mood today",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_93e2e548446c": {
+     "title": "On inactive days, sleeping less than one's own usual carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_990b981f49cf": {
+     "title": "A day with fewer steps than the person's own usual day goes with worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_9b9e13f03986": {
+     "title": "On inactive days, a less continuous night than one's own usual carries worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_9dd5d3e7f013": {
+     "title": "Inactive days that fall on a weekend carry better mood than inactive weekdays",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_a87db40287b7": {
+     "title": "On a day after an active day, more light activity today goes with better mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_b91ec47abdb1": {
+     "title": "A previous day with less everyday movement than the cohort-typical day marks the worse-mood days among days rich in light activity",
+     "label": "entered",
+     "delivered_to": 3,
+     "test_excess_delivered_mean": -0.027,
+     "n_delivered_tested": 2,
+     "test_excess_not_delivered_mean": 0.007,
+     "n_not_delivered_tested": 1,
+     "test_excess_all_with_condition": 0.036,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": [
+      [
+       0.17,
+       -0.125
+      ],
+      [
+       0.025,
+       0.071
+      ],
+      [
+       -0.027,
+       0.007
+      ]
+     ]
+    },
+    "node_ce44b9742a1c": {
+     "title": "A fragmented short night carries worse mood than a consolidated short night",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_ce870858c048": {
+     "title": "A night with more awake time than the person's own usual night goes with worse mood today",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_d5e59bfb84db": {
+     "title": "Within already-low-step days, the still-lower days carry worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": 0.017,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": []
+    },
+    "node_d8376d0f0fe7": {
+     "title": "On a long sedentary day, moving less in light activity than the person's own recent days carries worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.015,
+     "n_not_delivered_tested": 5,
+     "test_excess_all_with_condition": 0.032,
+     "n_with_condition_tested": 7,
+     "validation_vs_test": [
+      [
+       0.131,
+       0.069
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       -0.099
+      ],
+      [
+       -0.017,
+       0.115
+      ],
+      [
+       -0.236,
+       -0.012
+      ]
+     ]
+    },
+    "node_ea2741f389b6": {
+     "title": "A day with fewer light-activity minutes than the person's own usual day goes with worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_eea1dc4dfa16": {
+     "title": "A larger vigorous share of the day's active minutes marks the worse-mood days among days rich in light activity",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": 0.013,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": []
+    },
+    "node_f561925c15b6": {
+     "title": "Days whose total recorded sleep exceeds about seven hours carry worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_f9cc1d16e99d": {
+     "title": "Days more sedentary than the person's own previous week carry worse mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": -0.016,
+     "n_not_delivered_tested": 6,
+     "test_excess_all_with_condition": -0.016,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": [
+      [
+       0.103,
+       -0.168
+      ],
+      [
+       0.042,
+       0.045
+      ],
+      [
+       0.027,
+       -0.095
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -0.045,
+       0.01
+      ],
+      [
+       -0.25,
+       0.109
+      ]
+     ]
+    },
+    "node_fc790f705db3": {
+     "title": "Days sitting three or more minutes per minute of light movement carry worse mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    }
+   },
+   "per_participant": {
+    "p01": {
+     "flat": {
+      "days": 28,
+      "declared_pairs": 235,
+      "wins": 35,
+      "ties": 197,
+      "losses": 3,
+      "conflict_pairs": 107,
+      "all_pair_excess": 0.042328042328042326,
+      "in_claim_accuracy": 0.5680851063829787
+     },
+     "nested": {
+      "days": 28,
+      "declared_pairs": 227,
+      "wins": 38,
+      "ties": 189,
+      "losses": 0,
+      "conflict_pairs": 66,
+      "all_pair_excess": 0.05026455026455026,
+      "in_claim_accuracy": 0.5837004405286343
+     }
+    },
+    "p02": {
+     "flat": {
+      "days": 20,
+      "declared_pairs": 136,
+      "wins": 0,
+      "ties": 136,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": 0.5
+     },
+     "nested": {
+      "days": 20,
+      "declared_pairs": 136,
+      "wins": 0,
+      "ties": 136,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": 0.5
+     }
+    },
+    "p03": {
+     "flat": {
+      "days": 16,
+      "declared_pairs": 16,
+      "wins": 0,
+      "ties": 12,
+      "losses": 4,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.016666666666666666,
+      "in_claim_accuracy": 0.375
+     },
+     "nested": {
+      "days": 16,
+      "declared_pairs": 12,
+      "wins": 0,
+      "ties": 8,
+      "losses": 4,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.016666666666666666,
+      "in_claim_accuracy": 0.3333333333333333
+     }
+    },
+    "p04": {
+     "flat": {
+      "days": 29,
+      "declared_pairs": 284,
+      "wins": 51,
+      "ties": 171,
+      "losses": 62,
+      "conflict_pairs": 39,
+      "all_pair_excess": -0.013546798029556651,
+      "in_claim_accuracy": 0.48063380281690143
+     },
+     "nested": {
+      "days": 29,
+      "declared_pairs": 230,
+      "wins": 33,
+      "ties": 146,
+      "losses": 51,
+      "conflict_pairs": 12,
+      "all_pair_excess": -0.022167487684729065,
+      "in_claim_accuracy": 0.4608695652173913
+     }
+    },
+    "p05": {
+     "flat": {
+      "days": 27,
+      "declared_pairs": 156,
+      "wins": 45,
+      "ties": 86,
+      "losses": 25,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.02849002849002849,
+      "in_claim_accuracy": 0.5641025641025641
+     },
+     "nested": {
+      "days": 27,
+      "declared_pairs": 156,
+      "wins": 45,
+      "ties": 86,
+      "losses": 25,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.02849002849002849,
+      "in_claim_accuracy": 0.5641025641025641
+     }
+    },
+    "p06": {
+     "flat": {
+      "days": 30,
+      "declared_pairs": 89,
+      "wins": 15,
+      "ties": 74,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.017241379310344827,
+      "in_claim_accuracy": 0.5842696629213483
+     },
+     "nested": {
+      "days": 30,
+      "declared_pairs": 89,
+      "wins": 15,
+      "ties": 74,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.017241379310344827,
+      "in_claim_accuracy": 0.5842696629213483
+     }
+    },
+    "p07": {
+     "flat": {
+      "days": 27,
+      "declared_pairs": 216,
+      "wins": 29,
+      "ties": 138,
+      "losses": 49,
+      "conflict_pairs": 12,
+      "all_pair_excess": -0.02849002849002849,
+      "in_claim_accuracy": 0.4537037037037037
+     },
+     "nested": {
+      "days": 27,
+      "declared_pairs": 216,
+      "wins": 29,
+      "ties": 138,
+      "losses": 49,
+      "conflict_pairs": 12,
+      "all_pair_excess": -0.02849002849002849,
+      "in_claim_accuracy": 0.4537037037037037
+     }
+    },
+    "p08": {
+     "flat": {
+      "days": 21,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 21,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "p09": {
+     "flat": {
+      "days": 21,
+      "declared_pairs": 64,
+      "wins": 4,
+      "ties": 48,
+      "losses": 12,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.01904761904761905,
+      "in_claim_accuracy": 0.4375
+     },
+     "nested": {
+      "days": 21,
+      "declared_pairs": 64,
+      "wins": 4,
+      "ties": 48,
+      "losses": 12,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.01904761904761905,
+      "in_claim_accuracy": 0.4375
+     }
+    },
+    "p10": {
+     "flat": {
+      "days": 19,
+      "declared_pairs": 106,
+      "wins": 13,
+      "ties": 46,
+      "losses": 47,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.09941520467836257,
+      "in_claim_accuracy": 0.33962264150943394
+     },
+     "nested": {
+      "days": 19,
+      "declared_pairs": 106,
+      "wins": 13,
+      "ties": 46,
+      "losses": 47,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.09941520467836257,
+      "in_claim_accuracy": 0.33962264150943394
+     }
+    },
+    "p11": {
+     "flat": {
+      "days": 22,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 22,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "p12": {
+     "flat": {
+      "days": 17,
+      "declared_pairs": 27,
+      "wins": 6,
+      "ties": 21,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.022058823529411766,
+      "in_claim_accuracy": 0.6111111111111112
+     },
+     "nested": {
+      "days": 17,
+      "declared_pairs": 27,
+      "wins": 6,
+      "ties": 21,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.022058823529411766,
+      "in_claim_accuracy": 0.6111111111111112
+     }
+    },
+    "p13": {
+     "flat": {
+      "days": 14,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 14,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "p14": {
+     "flat": {
+      "days": 25,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 25,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "p15": {
+     "flat": {
+      "days": 19,
+      "declared_pairs": 93,
+      "wins": 39,
+      "ties": 44,
+      "losses": 10,
+      "conflict_pairs": 28,
+      "all_pair_excess": 0.0847953216374269,
+      "in_claim_accuracy": 0.6559139784946236
+     },
+     "nested": {
+      "days": 19,
+      "declared_pairs": 93,
+      "wins": 39,
+      "ties": 44,
+      "losses": 10,
+      "conflict_pairs": 28,
+      "all_pair_excess": 0.0847953216374269,
+      "in_claim_accuracy": 0.6559139784946236
+     }
+    },
+    "p16": {
+     "flat": {
+      "days": 17,
+      "declared_pairs": 34,
+      "wins": 8,
+      "ties": 14,
+      "losses": 12,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.014705882352941176,
+      "in_claim_accuracy": 0.4411764705882353
+     },
+     "nested": {
+      "days": 17,
+      "declared_pairs": 34,
+      "wins": 8,
+      "ties": 14,
+      "losses": 12,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.014705882352941176,
+      "in_claim_accuracy": 0.4411764705882353
+     }
+    }
+   }
+  }
+ },
+ "sweep": {
+  "0.0|own_direction": {
+   "threshold": 0.0,
+   "delivery": "own_direction",
+   "cards_entered": 19,
+   "participants_answered": 13,
+   "positive": 6,
+   "negative": 6,
+   "mean_excess_over_answered": 0.0077,
+   "pooled_wins_ties_losses": [
+    321,
+    1260,
+    282
+   ],
+   "in_claim_accuracy": 0.51,
+   "per_node": {
+    "node_088e94fbe4b8": [
+     0.044,
+     2,
+     0.0,
+     1
+    ],
+    "node_4291373176be": [
+     0.013,
+     6,
+     0.018,
+     2
+    ],
+    "node_5f9bfb46904c": [
+     -0.003,
+     3,
+     0.032,
+     3
+    ],
+    "node_a70644998f4f": [
+     0.043,
+     3,
+     -0.013,
+     2
+    ],
+    "node_d78c2a46921b": [
+     0.0,
+     1,
+     0.078,
+     1
+    ],
+    "node_081d277c29a4": [
+     0.032,
+     2,
+     -0.071,
+     2
+    ],
+    "node_28cb4012d143": [
+     0.081,
+     3,
+     0.059,
+     4
+    ],
+    "node_28df9f6241e4": [
+     0.036,
+     1,
+     0.014,
+     4
+    ],
+    "node_2c0fa0d11ccd": [
+     -0.103,
+     4,
+     0.0,
+     2
+    ],
+    "node_3d4e6a9f1a4d": [
+     0.014,
+     2,
+     -0.066,
+     3
+    ],
+    "node_520b95c62206": [
+     0.081,
+     2,
+     0.024,
+     2
+    ],
+    "node_53d1d7c5b462": [
+     0.032,
+     2,
+     0.073,
+     3
+    ],
+    "node_59ac8a8de0d1": [
+     0.0,
+     2,
+     0.062,
+     2
+    ],
+    "node_66f8217c2e69": [
+     null,
+     0,
+     null,
+     0
+    ],
+    "node_783e2c516d66": [
+     0.079,
+     3,
+     -0.082,
+     5
+    ],
+    "node_82cd7d656436": [
+     null,
+     0,
+     null,
+     0
+    ],
+    "node_b91ec47abdb1": [
+     -0.027,
+     2,
+     0.007,
+     1
+    ],
+    "node_d8376d0f0fe7": [
+     0.069,
+     1,
+     0.001,
+     4
+    ],
+    "node_f9cc1d16e99d": [
+     -0.073,
+     3,
+     0.04,
+     3
+    ]
+   }
+  },
+  "0.0|everyone": {
+   "threshold": 0.0,
+   "delivery": "everyone",
+   "cards_entered": 19,
+   "participants_answered": 16,
+   "positive": 7,
+   "negative": 7,
+   "mean_excess_over_answered": 0.0013,
+   "pooled_wins_ties_losses": [
+    265,
+    1394,
+    246
+   ],
+   "in_claim_accuracy": 0.505,
+   "per_node": {
+    "node_088e94fbe4b8": [
+     0.029,
+     3,
+     null,
+     0
+    ],
+    "node_4291373176be": [
+     0.014,
+     8,
+     null,
+     0
+    ],
+    "node_5f9bfb46904c": [
+     0.014,
+     6,
+     null,
+     0
+    ],
+    "node_a70644998f4f": [
+     0.021,
+     5,
+     null,
+     0
+    ],
+    "node_d78c2a46921b": [
+     0.039,
+     2,
+     null,
+     0
+    ],
+    "node_081d277c29a4": [
+     -0.02,
+     4,
+     null,
+     0
+    ],
+    "node_28cb4012d143": [
+     0.069,
+     7,
+     null,
+     0
+    ],
+    "node_28df9f6241e4": [
+     0.018,
+     5,
+     null,
+     0
+    ],
+    "node_2c0fa0d11ccd": [
+     -0.069,
+     6,
+     null,
+     0
+    ],
+    "node_3d4e6a9f1a4d": [
+     -0.034,
+     5,
+     null,
+     0
+    ],
+    "node_520b95c62206": [
+     0.052,
+     4,
+     null,
+     0
+    ],
+    "node_53d1d7c5b462": [
+     0.057,
+     5,
+     null,
+     0
+    ],
+    "node_59ac8a8de0d1": [
+     0.031,
+     4,
+     null,
+     0
+    ],
+    "node_66f8217c2e69": [
+     null,
+     0,
+     null,
+     0
+    ],
+    "node_783e2c516d66": [
+     -0.021,
+     8,
+     null,
+     0
+    ],
+    "node_82cd7d656436": [
+     null,
+     0,
+     null,
+     0
+    ],
+    "node_b91ec47abdb1": [
+     -0.015,
+     3,
+     null,
+     0
+    ],
+    "node_d8376d0f0fe7": [
+     0.015,
+     5,
+     null,
+     0
+    ],
+    "node_f9cc1d16e99d": [
+     -0.016,
+     6,
+     null,
+     0
+    ]
+   }
+  },
+  "0.5|own_direction": {
+   "threshold": 0.5,
+   "delivery": "own_direction",
+   "cards_entered": 8,
+   "participants_answered": 12,
+   "positive": 5,
+   "negative": 6,
+   "mean_excess_over_answered": 0.0002,
+   "pooled_wins_ties_losses": [
+    230,
+    950,
+    210
+   ],
+   "in_claim_accuracy": 0.507,
+   "per_node": {
+    "node_4291373176be": [
+     0.013,
+     6,
+     0.018,
+     2
+    ],
+    "node_5f9bfb46904c": [
+     -0.003,
+     3,
+     0.032,
+     3
+    ],
+    "node_a70644998f4f": [
+     0.043,
+     3,
+     -0.013,
+     2
+    ],
+    "node_081d277c29a4": [
+     0.032,
+     2,
+     -0.071,
+     2
+    ],
+    "node_2c0fa0d11ccd": [
+     -0.103,
+     4,
+     0.0,
+     2
+    ],
+    "node_53d1d7c5b462": [
+     0.032,
+     2,
+     0.073,
+     3
+    ],
+    "node_59ac8a8de0d1": [
+     0.0,
+     2,
+     0.062,
+     2
+    ],
+    "node_b91ec47abdb1": [
+     -0.027,
+     2,
+     0.007,
+     1
+    ]
+   }
+  },
+  "0.5|everyone": {
+   "threshold": 0.5,
+   "delivery": "everyone",
+   "cards_entered": 8,
+   "participants_answered": 15,
+   "positive": 8,
+   "negative": 5,
+   "mean_excess_over_answered": 0.0018,
+   "pooled_wins_ties_losses": [
+    271,
+    1409,
+    217
+   ],
+   "in_claim_accuracy": 0.514,
+   "per_node": {
+    "node_4291373176be": [
+     0.014,
+     8,
+     null,
+     0
+    ],
+    "node_5f9bfb46904c": [
+     0.014,
+     6,
+     null,
+     0
+    ],
+    "node_a70644998f4f": [
+     0.021,
+     5,
+     null,
+     0
+    ],
+    "node_081d277c29a4": [
+     -0.02,
+     4,
+     null,
+     0
+    ],
+    "node_2c0fa0d11ccd": [
+     -0.069,
+     6,
+     null,
+     0
+    ],
+    "node_53d1d7c5b462": [
+     0.057,
+     5,
+     null,
+     0
+    ],
+    "node_59ac8a8de0d1": [
+     0.031,
+     4,
+     null,
+     0
+    ],
+    "node_b91ec47abdb1": [
+     -0.015,
+     3,
+     null,
+     0
+    ]
+   }
+  },
+  "0.6|own_direction": {
+   "threshold": 0.6,
+   "delivery": "own_direction",
+   "cards_entered": 8,
+   "participants_answered": 12,
+   "positive": 5,
+   "negative": 6,
+   "mean_excess_over_answered": 0.0002,
+   "pooled_wins_ties_losses": [
+    230,
+    950,
+    210
+   ],
+   "in_claim_accuracy": 0.507,
+   "per_node": {
+    "node_4291373176be": [
+     0.013,
+     6,
+     0.018,
+     2
+    ],
+    "node_5f9bfb46904c": [
+     -0.003,
+     3,
+     0.032,
+     3
+    ],
+    "node_a70644998f4f": [
+     0.043,
+     3,
+     -0.013,
+     2
+    ],
+    "node_081d277c29a4": [
+     0.032,
+     2,
+     -0.071,
+     2
+    ],
+    "node_2c0fa0d11ccd": [
+     -0.103,
+     4,
+     0.0,
+     2
+    ],
+    "node_53d1d7c5b462": [
+     0.032,
+     2,
+     0.073,
+     3
+    ],
+    "node_59ac8a8de0d1": [
+     0.0,
+     2,
+     0.062,
+     2
+    ],
+    "node_b91ec47abdb1": [
+     -0.027,
+     2,
+     0.007,
+     1
+    ]
+   }
+  },
+  "0.6|everyone": {
+   "threshold": 0.6,
+   "delivery": "everyone",
+   "cards_entered": 8,
+   "participants_answered": 15,
+   "positive": 8,
+   "negative": 5,
+   "mean_excess_over_answered": 0.0018,
+   "pooled_wins_ties_losses": [
+    271,
+    1409,
+    217
+   ],
+   "in_claim_accuracy": 0.514,
+   "per_node": {
+    "node_4291373176be": [
+     0.014,
+     8,
+     null,
+     0
+    ],
+    "node_5f9bfb46904c": [
+     0.014,
+     6,
+     null,
+     0
+    ],
+    "node_a70644998f4f": [
+     0.021,
+     5,
+     null,
+     0
+    ],
+    "node_081d277c29a4": [
+     -0.02,
+     4,
+     null,
+     0
+    ],
+    "node_2c0fa0d11ccd": [
+     -0.069,
+     6,
+     null,
+     0
+    ],
+    "node_53d1d7c5b462": [
+     0.057,
+     5,
+     null,
+     0
+    ],
+    "node_59ac8a8de0d1": [
+     0.031,
+     4,
+     null,
+     0
+    ],
+    "node_b91ec47abdb1": [
+     -0.015,
+     3,
+     null,
+     0
+    ]
+   }
+  },
+  "0.7|own_direction": {
+   "threshold": 0.7,
+   "delivery": "own_direction",
+   "cards_entered": 6,
+   "participants_answered": 10,
+   "positive": 4,
+   "negative": 5,
+   "mean_excess_over_answered": 0.0011,
+   "pooled_wins_ties_losses": [
+    210,
+    852,
+    192
+   ],
+   "in_claim_accuracy": 0.507,
+   "per_node": {
+    "node_4291373176be": [
+     0.013,
+     6,
+     0.018,
+     2
+    ],
+    "node_a70644998f4f": [
+     0.043,
+     3,
+     -0.013,
+     2
+    ],
+    "node_081d277c29a4": [
+     0.032,
+     2,
+     -0.071,
+     2
+    ],
+    "node_2c0fa0d11ccd": [
+     -0.103,
+     4,
+     0.0,
+     2
+    ],
+    "node_53d1d7c5b462": [
+     0.032,
+     2,
+     0.073,
+     3
+    ],
+    "node_59ac8a8de0d1": [
+     0.0,
+     2,
+     0.062,
+     2
+    ]
+   }
+  },
+  "0.7|everyone": {
+   "threshold": 0.7,
+   "delivery": "everyone",
+   "cards_entered": 6,
+   "participants_answered": 14,
+   "positive": 7,
+   "negative": 5,
+   "mean_excess_over_answered": 0.0019,
+   "pooled_wins_ties_losses": [
+    258,
+    1300,
+    205
+   ],
+   "in_claim_accuracy": 0.515,
+   "per_node": {
+    "node_4291373176be": [
+     0.014,
+     8,
+     null,
+     0
+    ],
+    "node_a70644998f4f": [
+     0.021,
+     5,
+     null,
+     0
+    ],
+    "node_081d277c29a4": [
+     -0.02,
+     4,
+     null,
+     0
+    ],
+    "node_2c0fa0d11ccd": [
+     -0.069,
+     6,
+     null,
+     0
+    ],
+    "node_53d1d7c5b462": [
+     0.057,
+     5,
+     null,
+     0
+    ],
+    "node_59ac8a8de0d1": [
+     0.031,
+     4,
+     null,
+     0
+    ]
+   }
+  },
+  "0.8|own_direction": {
+   "threshold": 0.8,
+   "delivery": "own_direction",
+   "cards_entered": 4,
+   "participants_answered": 9,
+   "positive": 4,
+   "negative": 4,
+   "mean_excess_over_answered": -0.003,
+   "pooled_wins_ties_losses": [
+    146,
+    670,
+    163
+   ],
+   "in_claim_accuracy": 0.491,
+   "per_node": {
+    "node_4291373176be": [
+     0.013,
+     6,
+     0.018,
+     2
+    ],
+    "node_081d277c29a4": [
+     0.032,
+     2,
+     -0.071,
+     2
+    ],
+    "node_2c0fa0d11ccd": [
+     -0.103,
+     4,
+     0.0,
+     2
+    ],
+    "node_59ac8a8de0d1": [
+     0.0,
+     2,
+     0.062,
+     2
+    ]
+   }
+  },
+  "0.8|everyone": {
+   "threshold": 0.8,
+   "delivery": "everyone",
+   "cards_entered": 4,
+   "participants_answered": 12,
+   "positive": 6,
+   "negative": 4,
+   "mean_excess_over_answered": -0.0049,
+   "pooled_wins_ties_losses": [
+    174,
+    1007,
+    182
+   ],
+   "in_claim_accuracy": 0.497,
+   "per_node": {
+    "node_4291373176be": [
+     0.014,
+     8,
+     null,
+     0
+    ],
+    "node_081d277c29a4": [
+     -0.02,
+     4,
+     null,
+     0
+    ],
+    "node_2c0fa0d11ccd": [
+     -0.069,
+     6,
+     null,
+     0
+    ],
+    "node_59ac8a8de0d1": [
+     0.031,
+     4,
+     null,
+     0
+    ]
+   }
+  },
+  "0.9|own_direction": {
+   "threshold": 0.9,
+   "delivery": "own_direction",
+   "cards_entered": 1,
+   "participants_answered": 7,
+   "positive": 3,
+   "negative": 3,
+   "mean_excess_over_answered": 0.0046,
+   "pooled_wins_ties_losses": [
+    121,
+    504,
+    130
+   ],
+   "in_claim_accuracy": 0.494,
+   "per_node": {
+    "node_4291373176be": [
+     0.013,
+     6,
+     0.018,
+     2
+    ]
+   }
+  },
+  "0.9|everyone": {
+   "threshold": 0.9,
+   "delivery": "everyone",
+   "cards_entered": 1,
+   "participants_answered": 9,
+   "positive": 4,
+   "negative": 3,
+   "mean_excess_over_answered": 0.0055,
+   "pooled_wins_ties_losses": [
+    129,
+    708,
+    130
+   ],
+   "in_claim_accuracy": 0.499,
+   "per_node": {
+    "node_4291373176be": [
+     0.014,
+     8,
+     null,
+     0
+    ]
+   }
+  }
+ }
+}

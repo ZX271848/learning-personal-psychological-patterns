@@ -1,0 +1,10 @@
+|--- daily_daily_temperature_variation <= -2.8096
+|   |--- daily_minutes_in_default_zone_1 <= 109.5000
+|   |   |--- value: [1.5411]
+|   |--- daily_minutes_in_default_zone_1 >  109.5000
+|   |   |--- value: [1.2137]
+|--- daily_daily_temperature_variation >  -2.8096
+|   |--- daily_very_active_minutes <= 125.5000
+|   |   |--- value: [1.5948]
+|   |--- daily_very_active_minutes >  125.5000
+|   |   |--- value: [1.1301]

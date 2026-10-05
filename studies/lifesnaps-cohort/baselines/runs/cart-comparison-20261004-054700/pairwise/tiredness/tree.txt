@@ -1,0 +1,38 @@
+Raw classifier: class 1 = A better. Final prediction combines both orders.
+|--- A_minus_B.missing_daily_nightly_temperature <= -0.5000
+|   |--- A.daily_lightly_active_minutes <= 169.5000
+|   |   |--- weights: [1.3769, 0.2267] class: 0
+|   |--- A.daily_lightly_active_minutes >  169.5000
+|   |   |--- weights: [1.0633, 0.6425] class: 0
+|--- A_minus_B.missing_daily_nightly_temperature >  -0.5000
+|   |--- A_minus_B.missing_daily_nightly_temperature <= 0.5000
+|   |   |--- B.daily_sleep_rem_ratio <= 1.2646
+|   |   |   |--- A.daily_sleep_rem_ratio <= 1.2646
+|   |   |   |   |--- A_minus_B.coverage_hours_temperature <= 0.5000
+|   |   |   |   |   |--- B.personal_z_heart_sd_hourly_means <= 0.4213
+|   |   |   |   |   |   |--- weights: [6.0144, 4.5646] class: 0
+|   |   |   |   |   |--- B.personal_z_heart_sd_hourly_means >  0.4213
+|   |   |   |   |   |   |--- weights: [1.8356, 2.4701] class: 1
+|   |   |   |   |--- A_minus_B.coverage_hours_temperature >  0.5000
+|   |   |   |   |   |--- B.personal_z_daily_sleep_rem_ratio <= -0.3974
+|   |   |   |   |   |   |--- weights: [0.7361, 0.6526] class: 0
+|   |   |   |   |   |--- B.personal_z_daily_sleep_rem_ratio >  -0.3974
+|   |   |   |   |   |   |--- weights: [0.4810, 1.3798] class: 1
+|   |   |   |--- A.daily_sleep_rem_ratio >  1.2646
+|   |   |   |   |--- A.personal_z_daily_bpm <= -0.4112
+|   |   |   |   |   |--- weights: [0.3025, 1.2685] class: 1
+|   |   |   |   |--- A.personal_z_daily_bpm >  -0.4112
+|   |   |   |   |   |--- weights: [0.9134, 1.1693] class: 1
+|   |   |--- B.daily_sleep_rem_ratio >  1.2646
+|   |   |   |--- B.personal_z_daily_bpm <= 0.3834
+|   |   |   |   |--- B.personal_z_daily_minutes_below_default_zone_1 <= 0.4564
+|   |   |   |   |   |--- weights: [1.2361, 0.1887] class: 0
+|   |   |   |   |--- B.personal_z_daily_minutes_below_default_zone_1 >  0.4564
+|   |   |   |   |   |--- weights: [1.0819, 0.7366] class: 0
+|   |   |   |--- B.personal_z_daily_bpm >  0.3834
+|   |   |   |   |--- weights: [0.5895, 0.7605] class: 1
+|   |--- A_minus_B.missing_daily_nightly_temperature >  0.5000
+|   |   |--- B.daily_lightly_active_minutes <= 169.5000
+|   |   |   |--- weights: [0.2267, 1.3769] class: 1
+|   |   |--- B.daily_lightly_active_minutes >  169.5000
+|   |   |   |--- weights: [0.6425, 1.0633] class: 1

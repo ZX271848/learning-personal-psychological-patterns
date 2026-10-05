@@ -1,0 +1,2363 @@
+{
+  "selection": {
+    "configuration": {
+      "lambda_global": 10.0
+    },
+    "margin": null,
+    "validation": {
+      "macro_mse": 0.37779176289929783
+    }
+  },
+  "frozen_sha256": "5f214fb0fe249a3341f597de7f1cc550a79c59dc90803df658debc66ee65e719",
+  "test": {
+    "summary": {
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 9,
+      "negative": 6,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5296765270611119,
+      "pooled_in_claim_accuracy": 0.5296162760751996,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.02972389348778868,
+      "pooled_wins_ties_losses": [
+        965,
+        2183,
+        735
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 0.40748230423147314,
+      "macro_mae": 0.4592662684161537
+    },
+    "per_participant": {
+      "p01": {
+        "days": 28,
+        "possible_pairs": 378,
+        "declared_pairs": 378,
+        "wins": 51,
+        "ties": 218,
+        "losses": 109,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.07671957671957672,
+        "in_claim_accuracy": 0.42328042328042326,
+        "mae": 0.3382540151504251,
+        "mse": 0.24757906964348395
+      },
+      "p02": {
+        "days": 20,
+        "possible_pairs": 190,
+        "declared_pairs": 190,
+        "wins": 0,
+        "ties": 190,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": 0.5,
+        "mae": 0.11736433112688452,
+        "mse": 0.05520409129533623
+      },
+      "p03": {
+        "days": 16,
+        "possible_pairs": 120,
+        "declared_pairs": 120,
+        "wins": 13,
+        "ties": 92,
+        "losses": 15,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.008333333333333333,
+        "in_claim_accuracy": 0.49166666666666664,
+        "mae": 0.21423565359703436,
+        "mse": 0.10989597024094577
+      },
+      "p04": {
+        "days": 29,
+        "possible_pairs": 406,
+        "declared_pairs": 406,
+        "wins": 63,
+        "ties": 263,
+        "losses": 80,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.020935960591133004,
+        "in_claim_accuracy": 0.479064039408867,
+        "mae": 0.2841171200312862,
+        "mse": 0.28450619229203233
+      },
+      "p05": {
+        "days": 27,
+        "possible_pairs": 351,
+        "declared_pairs": 351,
+        "wins": 98,
+        "ties": 172,
+        "losses": 81,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.024216524216524215,
+        "in_claim_accuracy": 0.5242165242165242,
+        "mae": 0.4648293086152293,
+        "mse": 0.41551288787983603
+      },
+      "p06": {
+        "days": 30,
+        "possible_pairs": 435,
+        "declared_pairs": 435,
+        "wins": 166,
+        "ties": 208,
+        "losses": 61,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.1206896551724138,
+        "in_claim_accuracy": 0.6206896551724138,
+        "mae": 0.5990629295439336,
+        "mse": 0.5035013898887123
+      },
+      "p07": {
+        "days": 27,
+        "possible_pairs": 351,
+        "declared_pairs": 351,
+        "wins": 114,
+        "ties": 147,
+        "losses": 90,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.03418803418803419,
+        "in_claim_accuracy": 0.5341880341880342,
+        "mae": 0.45795244003918967,
+        "mse": 0.42287705092310024
+      },
+      "p08": {
+        "days": 21,
+        "possible_pairs": 210,
+        "declared_pairs": 210,
+        "wins": 87,
+        "ties": 84,
+        "losses": 39,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.11428571428571428,
+        "in_claim_accuracy": 0.6142857142857143,
+        "mae": 0.6467578753144047,
+        "mse": 0.6350030715278835
+      },
+      "p09": {
+        "days": 21,
+        "possible_pairs": 210,
+        "declared_pairs": 210,
+        "wins": 86,
+        "ties": 70,
+        "losses": 54,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0761904761904762,
+        "in_claim_accuracy": 0.5761904761904761,
+        "mae": 0.6195551115436977,
+        "mse": 0.5629483843858775
+      },
+      "p10": {
+        "days": 19,
+        "possible_pairs": 171,
+        "declared_pairs": 171,
+        "wins": 33,
+        "ties": 83,
+        "losses": 55,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.06432748538011696,
+        "in_claim_accuracy": 0.43567251461988304,
+        "mae": 0.5756277132864053,
+        "mse": 0.4722474680630011
+      },
+      "p11": {
+        "days": 22,
+        "possible_pairs": 231,
+        "declared_pairs": 231,
+        "wins": 14,
+        "ties": 190,
+        "losses": 27,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.02813852813852814,
+        "in_claim_accuracy": 0.47186147186147187,
+        "mae": 0.22580851704392157,
+        "mse": 0.21595145421646492
+      },
+      "p12": {
+        "days": 17,
+        "possible_pairs": 136,
+        "declared_pairs": 136,
+        "wins": 29,
+        "ties": 106,
+        "losses": 1,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.10294117647058823,
+        "in_claim_accuracy": 0.6029411764705882,
+        "mae": 0.2351790774486672,
+        "mse": 0.1262171558715238
+      },
+      "p13": {
+        "days": 14,
+        "possible_pairs": 91,
+        "declared_pairs": 87,
+        "wins": 30,
+        "ties": 24,
+        "losses": 33,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.016483516483516484,
+        "in_claim_accuracy": 0.4827586206896552,
+        "mae": 0.6673092940847317,
+        "mse": 0.7316603571776182
+      },
+      "p14": {
+        "days": 25,
+        "possible_pairs": 300,
+        "declared_pairs": 300,
+        "wins": 76,
+        "ties": 200,
+        "losses": 24,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.08666666666666667,
+        "in_claim_accuracy": 0.5866666666666667,
+        "mae": 0.6970218246594476,
+        "mse": 0.5999317689299813
+      },
+      "p15": {
+        "days": 19,
+        "possible_pairs": 171,
+        "declared_pairs": 171,
+        "wins": 50,
+        "ties": 87,
+        "losses": 34,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.04678362573099415,
+        "in_claim_accuracy": 0.5467836257309941,
+        "mae": 0.6858944951256977,
+        "mse": 0.6950310763313942
+      },
+      "p16": {
+        "days": 17,
+        "possible_pairs": 136,
+        "declared_pairs": 136,
+        "wins": 55,
+        "ties": 49,
+        "losses": 32,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.08455882352941177,
+        "in_claim_accuracy": 0.5845588235294118,
+        "mae": 0.5192905880475032,
+        "mse": 0.44164947903637924
+      }
+    }
+  },
+  "test_predictions": [
+    {
+      "id": "p01:2020-03-01:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.9187072377696697
+    },
+    {
+      "id": "p01:2020-03-02:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.848561341617226
+    },
+    {
+      "id": "p01:2020-03-03:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.8961605429458204
+    },
+    {
+      "id": "p01:2020-03-04:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.812582093508727
+    },
+    {
+      "id": "p01:2020-03-05:original_stress",
+      "participant": "p01",
+      "label": 2,
+      "prediction": 2.9217301590349667
+    },
+    {
+      "id": "p01:2020-03-06:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.8703435300625393
+    },
+    {
+      "id": "p01:2020-03-07:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.9483290653824716
+    },
+    {
+      "id": "p01:2020-03-08:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.9061918578699837
+    },
+    {
+      "id": "p01:2020-03-09:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.854252840775942
+    },
+    {
+      "id": "p01:2020-03-10:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.9084735577935654
+    },
+    {
+      "id": "p01:2020-03-12:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.868581343441978
+    },
+    {
+      "id": "p01:2020-03-13:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.8889815537535153
+    },
+    {
+      "id": "p01:2020-03-14:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.022836420031955
+    },
+    {
+      "id": "p01:2020-03-15:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.887854064197036
+    },
+    {
+      "id": "p01:2020-03-16:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.8442582371495315
+    },
+    {
+      "id": "p01:2020-03-17:original_stress",
+      "participant": "p01",
+      "label": 2,
+      "prediction": 2.9432251933296745
+    },
+    {
+      "id": "p01:2020-03-18:original_stress",
+      "participant": "p01",
+      "label": 2,
+      "prediction": 2.923398668779815
+    },
+    {
+      "id": "p01:2020-03-19:original_stress",
+      "participant": "p01",
+      "label": 2,
+      "prediction": 2.864812166474879
+    },
+    {
+      "id": "p01:2020-03-20:original_stress",
+      "participant": "p01",
+      "label": 2,
+      "prediction": 2.8675209635576997
+    },
+    {
+      "id": "p01:2020-03-21:original_stress",
+      "participant": "p01",
+      "label": 2,
+      "prediction": 2.9566506197763953
+    },
+    {
+      "id": "p01:2020-03-22:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.922314565653928
+    },
+    {
+      "id": "p01:2020-03-23:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.8728661480820836
+    },
+    {
+      "id": "p01:2020-03-24:original_stress",
+      "participant": "p01",
+      "label": 2,
+      "prediction": 2.9273652211801355
+    },
+    {
+      "id": "p01:2020-03-25:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.891492931408408
+    },
+    {
+      "id": "p01:2020-03-27:original_stress",
+      "participant": "p01",
+      "label": 2,
+      "prediction": 2.8950655893825434
+    },
+    {
+      "id": "p01:2020-03-28:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.9181904509125616
+    },
+    {
+      "id": "p01:2020-03-29:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.920658940243686
+    },
+    {
+      "id": "p01:2020-03-30:original_stress",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.872692274767488
+    },
+    {
+      "id": "p02:2020-02-28:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.8122686085221194
+    },
+    {
+      "id": "p02:2020-02-29:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.028920141867447
+    },
+    {
+      "id": "p02:2020-03-01:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.782848178944388
+    },
+    {
+      "id": "p02:2020-03-02:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.9744041722364334
+    },
+    {
+      "id": "p02:2020-03-03:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.989897975550581
+    },
+    {
+      "id": "p02:2020-03-04:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.9537518774481315
+    },
+    {
+      "id": "p02:2020-03-06:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.9444899931927293
+    },
+    {
+      "id": "p02:2020-03-07:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.9331354077350715
+    },
+    {
+      "id": "p02:2020-03-08:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.930594500323166
+    },
+    {
+      "id": "p02:2020-03-11:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.9565631746816465
+    },
+    {
+      "id": "p02:2020-03-13:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.909358138130194
+    },
+    {
+      "id": "p02:2020-03-17:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.94322804656096
+    },
+    {
+      "id": "p02:2020-03-19:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.0133189414254793
+    },
+    {
+      "id": "p02:2020-03-20:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.9705018994839945
+    },
+    {
+      "id": "p02:2020-03-21:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.942988151284315
+    },
+    {
+      "id": "p02:2020-03-23:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.0004862628136175
+    },
+    {
+      "id": "p02:2020-03-25:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.948585322274537
+    },
+    {
+      "id": "p02:2020-03-26:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.845363740606547
+    },
+    {
+      "id": "p02:2020-03-29:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.892524020389081
+    },
+    {
+      "id": "p02:2020-03-30:original_stress",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 2.9059393151729473
+    },
+    {
+      "id": "p03:2020-02-14:original_stress",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 2.857384576203819
+    },
+    {
+      "id": "p03:2020-02-15:original_stress",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 2.9142958285176186
+    },
+    {
+      "id": "p03:2020-02-18:original_stress",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 2.8837332301308862
+    },
+    {
+      "id": "p03:2020-02-20:original_stress",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 2.8648892093672007
+    },
+    {
+      "id": "p03:2020-02-21:original_stress",
+      "participant": "p03",
+      "label": 2,
+      "prediction": 2.8852173186637224
+    },
+    {
+      "id": "p03:2020-02-23:original_stress",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 2.8622072699752543
+    },
+    {
+      "id": "p03:2020-02-24:original_stress",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 2.8907239956127744
+    },
+    {
+      "id": "p03:2020-02-26:original_stress",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 2.9036735457063036
+    },
+    {
+      "id": "p03:2020-03-04:original_stress",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 2.860205628909696
+    },
+    {
+      "id": "p03:2020-03-06:original_stress",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 2.9044494553657514
+    },
+    {
+      "id": "p03:2020-03-08:original_stress",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 2.9239235579694984
+    },
+    {
+      "id": "p03:2020-03-10:original_stress",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 2.9427018908303055
+    },
+    {
+      "id": "p03:2020-03-17:original_stress",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 2.8655022771444005
+    },
+    {
+      "id": "p03:2020-03-19:original_stress",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 2.8315316645403743
+    },
+    {
+      "id": "p03:2020-03-24:original_stress",
+      "participant": "p03",
+      "label": 2,
+      "prediction": 2.8716885170005364
+    },
+    {
+      "id": "p03:2020-03-30:original_stress",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 2.823913247837826
+    },
+    {
+      "id": "p04:2020-03-01:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.901645138652487
+    },
+    {
+      "id": "p04:2020-03-02:original_stress",
+      "participant": "p04",
+      "label": 2,
+      "prediction": 2.974998134075719
+    },
+    {
+      "id": "p04:2020-03-03:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.951093906412665
+    },
+    {
+      "id": "p04:2020-03-04:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.9641358222159466
+    },
+    {
+      "id": "p04:2020-03-05:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.9135806798598747
+    },
+    {
+      "id": "p04:2020-03-07:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.9594953127485337
+    },
+    {
+      "id": "p04:2020-03-08:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.9124763699332963
+    },
+    {
+      "id": "p04:2020-03-09:original_stress",
+      "participant": "p04",
+      "label": 2,
+      "prediction": 2.929923528013182
+    },
+    {
+      "id": "p04:2020-03-10:original_stress",
+      "participant": "p04",
+      "label": 2,
+      "prediction": 2.932579613041001
+    },
+    {
+      "id": "p04:2020-03-11:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.909179038538648
+    },
+    {
+      "id": "p04:2020-03-12:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.8521726649917243
+    },
+    {
+      "id": "p04:2020-03-13:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.9706675516729035
+    },
+    {
+      "id": "p04:2020-03-14:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.889300031952894
+    },
+    {
+      "id": "p04:2020-03-15:original_stress",
+      "participant": "p04",
+      "label": 1,
+      "prediction": 2.908965717058518
+    },
+    {
+      "id": "p04:2020-03-16:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.89892763351496
+    },
+    {
+      "id": "p04:2020-03-17:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.9363942421302887
+    },
+    {
+      "id": "p04:2020-03-18:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.9278748633964153
+    },
+    {
+      "id": "p04:2020-03-19:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.9403814886141157
+    },
+    {
+      "id": "p04:2020-03-20:original_stress",
+      "participant": "p04",
+      "label": 2,
+      "prediction": 2.9375631853605677
+    },
+    {
+      "id": "p04:2020-03-21:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.8258157698336523
+    },
+    {
+      "id": "p04:2020-03-22:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.927305220304512
+    },
+    {
+      "id": "p04:2020-03-23:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.003734425345094
+    },
+    {
+      "id": "p04:2020-03-24:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.917044903056812
+    },
+    {
+      "id": "p04:2020-03-25:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.928385484479985
+    },
+    {
+      "id": "p04:2020-03-26:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.9716884936338968
+    },
+    {
+      "id": "p04:2020-03-27:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.9154996203945664
+    },
+    {
+      "id": "p04:2020-03-28:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.0177209250825716
+    },
+    {
+      "id": "p04:2020-03-29:original_stress",
+      "participant": "p04",
+      "label": 2,
+      "prediction": 2.943477049825808
+    },
+    {
+      "id": "p04:2020-03-30:original_stress",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 2.9965018605569855
+    },
+    {
+      "id": "p05:2020-03-01:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.8845240595536326
+    },
+    {
+      "id": "p05:2020-03-03:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.8933869764219127
+    },
+    {
+      "id": "p05:2020-03-04:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.8764796020623544
+    },
+    {
+      "id": "p05:2020-03-05:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.200310349273721
+    },
+    {
+      "id": "p05:2020-03-06:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.798744841184214
+    },
+    {
+      "id": "p05:2020-03-07:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.8707039881707206
+    },
+    {
+      "id": "p05:2020-03-08:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.8894599305105144
+    },
+    {
+      "id": "p05:2020-03-09:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.8995904570533058
+    },
+    {
+      "id": "p05:2020-03-10:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.906296578629288
+    },
+    {
+      "id": "p05:2020-03-11:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.840191616648779
+    },
+    {
+      "id": "p05:2020-03-12:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.8384119699304233
+    },
+    {
+      "id": "p05:2020-03-13:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.8549589275570972
+    },
+    {
+      "id": "p05:2020-03-15:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.90531718873429
+    },
+    {
+      "id": "p05:2020-03-16:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.8609952087731436
+    },
+    {
+      "id": "p05:2020-03-17:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.8874483353167286
+    },
+    {
+      "id": "p05:2020-03-18:original_stress",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 2.8509171042206662
+    },
+    {
+      "id": "p05:2020-03-19:original_stress",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 2.844274412664352
+    },
+    {
+      "id": "p05:2020-03-20:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.8699975155775093
+    },
+    {
+      "id": "p05:2020-03-21:original_stress",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 2.8661065603998663
+    },
+    {
+      "id": "p05:2020-03-22:original_stress",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 2.9177972179608886
+    },
+    {
+      "id": "p05:2020-03-23:original_stress",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 2.8734211366734543
+    },
+    {
+      "id": "p05:2020-03-24:original_stress",
+      "participant": "p05",
+      "label": 1,
+      "prediction": 2.8532466049010115
+    },
+    {
+      "id": "p05:2020-03-25:original_stress",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.8887066423097045
+    },
+    {
+      "id": "p05:2020-03-27:original_stress",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 2.8764400776846175
+    },
+    {
+      "id": "p05:2020-03-28:original_stress",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 2.9025308974572965
+    },
+    {
+      "id": "p05:2020-03-29:original_stress",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 2.85528609724243
+    },
+    {
+      "id": "p05:2020-03-30:original_stress",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 2.875895411113947
+    },
+    {
+      "id": "p06:2020-02-29:original_stress",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 2.9077816522038
+    },
+    {
+      "id": "p06:2020-03-01:original_stress",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 2.9414862841955793
+    },
+    {
+      "id": "p06:2020-03-02:original_stress",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 2.8999164991842563
+    },
+    {
+      "id": "p06:2020-03-03:original_stress",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 2.883760219632087
+    },
+    {
+      "id": "p06:2020-03-04:original_stress",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 2.8790733310554435
+    },
+    {
+      "id": "p06:2020-03-05:original_stress",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 2.8691534861305525
+    },
+    {
+      "id": "p06:2020-03-06:original_stress",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 2.8912215756021515
+    },
+    {
+      "id": "p06:2020-03-07:original_stress",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 2.8792061355410423
+    },
+    {
+      "id": "p06:2020-03-08:original_stress",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 2.9332175167875514
+    },
+    {
+      "id": "p06:2020-03-09:original_stress",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 2.9343905502723127
+    },
+    {
+      "id": "p06:2020-03-10:original_stress",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 2.882779755295048
+    },
+    {
+      "id": "p06:2020-03-11:original_stress",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 2.8996254447197836
+    },
+    {
+      "id": "p06:2020-03-12:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.862842289846796
+    },
+    {
+      "id": "p06:2020-03-13:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.8801787188261407
+    },
+    {
+      "id": "p06:2020-03-14:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.879696726643289
+    },
+    {
+      "id": "p06:2020-03-16:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.864137127540054
+    },
+    {
+      "id": "p06:2020-03-17:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.8567196687127954
+    },
+    {
+      "id": "p06:2020-03-18:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.916533987963757
+    },
+    {
+      "id": "p06:2020-03-19:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.797909087167012
+    },
+    {
+      "id": "p06:2020-03-20:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.850828742546584
+    },
+    {
+      "id": "p06:2020-03-21:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.932314940061398
+    },
+    {
+      "id": "p06:2020-03-22:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.9356158577088034
+    },
+    {
+      "id": "p06:2020-03-23:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.8425233453928715
+    },
+    {
+      "id": "p06:2020-03-24:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.873846828090088
+    },
+    {
+      "id": "p06:2020-03-25:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.8392920813725353
+    },
+    {
+      "id": "p06:2020-03-26:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.890200140286486
+    },
+    {
+      "id": "p06:2020-03-27:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.845003581050871
+    },
+    {
+      "id": "p06:2020-03-28:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.9264127841674323
+    },
+    {
+      "id": "p06:2020-03-29:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.8739524164332355
+    },
+    {
+      "id": "p06:2020-03-30:original_stress",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 2.9054920131274646
+    },
+    {
+      "id": "p07:2020-02-28:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 2.9526072151265685
+    },
+    {
+      "id": "p07:2020-02-29:original_stress",
+      "participant": "p07",
+      "label": 2,
+      "prediction": 2.9772063250999876
+    },
+    {
+      "id": "p07:2020-03-01:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 2.8081390368038583
+    },
+    {
+      "id": "p07:2020-03-02:original_stress",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 2.949220355348423
+    },
+    {
+      "id": "p07:2020-03-03:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 2.923365968701996
+    },
+    {
+      "id": "p07:2020-03-04:original_stress",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 2.9180699657806364
+    },
+    {
+      "id": "p07:2020-03-05:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 2.886608349171665
+    },
+    {
+      "id": "p07:2020-03-06:original_stress",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 2.863307393854241
+    },
+    {
+      "id": "p07:2020-03-07:original_stress",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 2.8785677884828584
+    },
+    {
+      "id": "p07:2020-03-09:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 2.9259178992221093
+    },
+    {
+      "id": "p07:2020-03-10:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 2.9166554570894605
+    },
+    {
+      "id": "p07:2020-03-11:original_stress",
+      "participant": "p07",
+      "label": 2,
+      "prediction": 2.9457412933404776
+    },
+    {
+      "id": "p07:2020-03-12:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 2.957796563927873
+    },
+    {
+      "id": "p07:2020-03-13:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 2.8676259064262717
+    },
+    {
+      "id": "p07:2020-03-14:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.006918285715248
+    },
+    {
+      "id": "p07:2020-03-15:original_stress",
+      "participant": "p07",
+      "label": 2,
+      "prediction": 2.8646106001599416
+    },
+    {
+      "id": "p07:2020-03-17:original_stress",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 2.992596036175278
+    },
+    {
+      "id": "p07:2020-03-18:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 2.9555437405964855
+    },
+    {
+      "id": "p07:2020-03-19:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 2.9257042702989438
+    },
+    {
+      "id": "p07:2020-03-20:original_stress",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 2.988224695425598
+    },
+    {
+      "id": "p07:2020-03-21:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.0144772850466275
+    },
+    {
+      "id": "p07:2020-03-22:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 2.8767469091708855
+    },
+    {
+      "id": "p07:2020-03-24:original_stress",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 3.0067430641094806
+    },
+    {
+      "id": "p07:2020-03-25:original_stress",
+      "participant": "p07",
+      "label": 2,
+      "prediction": 2.916424053583457
+    },
+    {
+      "id": "p07:2020-03-26:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 2.94523608126713
+    },
+    {
+      "id": "p07:2020-03-28:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 2.918757687381491
+    },
+    {
+      "id": "p07:2020-03-29:original_stress",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 2.9032275775263643
+    },
+    {
+      "id": "p08:2020-02-27:original_stress",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 2.9174299078449377
+    },
+    {
+      "id": "p08:2020-02-28:original_stress",
+      "participant": "p08",
+      "label": 3,
+      "prediction": 2.967630118636952
+    },
+    {
+      "id": "p08:2020-02-29:original_stress",
+      "participant": "p08",
+      "label": 3,
+      "prediction": 3.0406465334931054
+    },
+    {
+      "id": "p08:2020-03-02:original_stress",
+      "participant": "p08",
+      "label": 3,
+      "prediction": 2.909073115218058
+    },
+    {
+      "id": "p08:2020-03-03:original_stress",
+      "participant": "p08",
+      "label": 2,
+      "prediction": 2.923217770378877
+    },
+    {
+      "id": "p08:2020-03-04:original_stress",
+      "participant": "p08",
+      "label": 3,
+      "prediction": 2.936510597737098
+    },
+    {
+      "id": "p08:2020-03-05:original_stress",
+      "participant": "p08",
+      "label": 3,
+      "prediction": 2.931593664624987
+    },
+    {
+      "id": "p08:2020-03-06:original_stress",
+      "participant": "p08",
+      "label": 2,
+      "prediction": 2.913034312505
+    },
+    {
+      "id": "p08:2020-03-07:original_stress",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 2.9885082894514574
+    },
+    {
+      "id": "p08:2020-03-09:original_stress",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 2.909570693696599
+    },
+    {
+      "id": "p08:2020-03-12:original_stress",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 2.968124657152054
+    },
+    {
+      "id": "p08:2020-03-14:original_stress",
+      "participant": "p08",
+      "label": 3,
+      "prediction": 2.8875520559820718
+    },
+    {
+      "id": "p08:2020-03-15:original_stress",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.0485369517045
+    },
+    {
+      "id": "p08:2020-03-17:original_stress",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 2.9748706559518556
+    },
+    {
+      "id": "p08:2020-03-19:original_stress",
+      "participant": "p08",
+      "label": 3,
+      "prediction": 2.9850628399193515
+    },
+    {
+      "id": "p08:2020-03-20:original_stress",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 2.9502049348114356
+    },
+    {
+      "id": "p08:2020-03-21:original_stress",
+      "participant": "p08",
+      "label": 3,
+      "prediction": 2.971168965151369
+    },
+    {
+      "id": "p08:2020-03-22:original_stress",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.0547497717918732
+    },
+    {
+      "id": "p08:2020-03-24:original_stress",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 2.95519899010416
+    },
+    {
+      "id": "p08:2020-03-25:original_stress",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 2.964840905916818
+    },
+    {
+      "id": "p08:2020-03-27:original_stress",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 2.974356119078907
+    },
+    {
+      "id": "p09:2020-02-26:original_stress",
+      "participant": "p09",
+      "label": 4,
+      "prediction": 2.854683998600304
+    },
+    {
+      "id": "p09:2020-02-28:original_stress",
+      "participant": "p09",
+      "label": 2,
+      "prediction": 2.849707234614517
+    },
+    {
+      "id": "p09:2020-02-29:original_stress",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 2.8676257659961166
+    },
+    {
+      "id": "p09:2020-03-01:original_stress",
+      "participant": "p09",
+      "label": 4,
+      "prediction": 2.9135497012355507
+    },
+    {
+      "id": "p09:2020-03-02:original_stress",
+      "participant": "p09",
+      "label": 2,
+      "prediction": 2.862421722712625
+    },
+    {
+      "id": "p09:2020-03-03:original_stress",
+      "participant": "p09",
+      "label": 2,
+      "prediction": 2.7909928781370708
+    },
+    {
+      "id": "p09:2020-03-04:original_stress",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 2.9042798293098167
+    },
+    {
+      "id": "p09:2020-03-05:original_stress",
+      "participant": "p09",
+      "label": 2,
+      "prediction": 2.8719953569209116
+    },
+    {
+      "id": "p09:2020-03-06:original_stress",
+      "participant": "p09",
+      "label": 2,
+      "prediction": 2.882532804190939
+    },
+    {
+      "id": "p09:2020-03-07:original_stress",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.00600462639839
+    },
+    {
+      "id": "p09:2020-03-08:original_stress",
+      "participant": "p09",
+      "label": 4,
+      "prediction": 2.9270284566699107
+    },
+    {
+      "id": "p09:2020-03-10:original_stress",
+      "participant": "p09",
+      "label": 2,
+      "prediction": 2.861724958075271
+    },
+    {
+      "id": "p09:2020-03-14:original_stress",
+      "participant": "p09",
+      "label": 2,
+      "prediction": 2.921158891899918
+    },
+    {
+      "id": "p09:2020-03-17:original_stress",
+      "participant": "p09",
+      "label": 2,
+      "prediction": 2.9321451530596
+    },
+    {
+      "id": "p09:2020-03-19:original_stress",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 2.947285055747251
+    },
+    {
+      "id": "p09:2020-03-20:original_stress",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.0286302705829606
+    },
+    {
+      "id": "p09:2020-03-21:original_stress",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 2.9217007513566875
+    },
+    {
+      "id": "p09:2020-03-24:original_stress",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 2.809408458450552
+    },
+    {
+      "id": "p09:2020-03-25:original_stress",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 2.8462316444868323
+    },
+    {
+      "id": "p09:2020-03-26:original_stress",
+      "participant": "p09",
+      "label": 2,
+      "prediction": 2.973725363069998
+    },
+    {
+      "id": "p09:2020-03-30:original_stress",
+      "participant": "p09",
+      "label": 4,
+      "prediction": 2.9785882553915286
+    },
+    {
+      "id": "p10:2020-02-10:original_stress",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 2.8272676352981367
+    },
+    {
+      "id": "p10:2020-02-11:original_stress",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 2.843756975210076
+    },
+    {
+      "id": "p10:2020-02-12:original_stress",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 2.890264759812084
+    },
+    {
+      "id": "p10:2020-02-13:original_stress",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 2.8689170891755134
+    },
+    {
+      "id": "p10:2020-02-14:original_stress",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 2.822963902132355
+    },
+    {
+      "id": "p10:2020-02-15:original_stress",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 2.8727373264675347
+    },
+    {
+      "id": "p10:2020-02-16:original_stress",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 3.0098586054047862
+    },
+    {
+      "id": "p10:2020-02-17:original_stress",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 2.845717253459817
+    },
+    {
+      "id": "p10:2020-02-18:original_stress",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 2.9321100901599637
+    },
+    {
+      "id": "p10:2020-02-19:original_stress",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 2.914249388758626
+    },
+    {
+      "id": "p10:2020-02-20:original_stress",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 2.9194825253202525
+    },
+    {
+      "id": "p10:2020-02-21:original_stress",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 2.8414059466522907
+    },
+    {
+      "id": "p10:2020-02-23:original_stress",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 2.8639880664171904
+    },
+    {
+      "id": "p10:2020-02-24:original_stress",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 2.8451485985383163
+    },
+    {
+      "id": "p10:2020-02-25:original_stress",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 2.8845650007046646
+    },
+    {
+      "id": "p10:2020-02-26:original_stress",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 2.8703191023492667
+    },
+    {
+      "id": "p10:2020-02-27:original_stress",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 2.868492720126892
+    },
+    {
+      "id": "p10:2020-02-28:original_stress",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 2.8450488480867833
+    },
+    {
+      "id": "p10:2020-02-29:original_stress",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 2.955026076084038
+    },
+    {
+      "id": "p11:2020-02-19:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.88022006391573
+    },
+    {
+      "id": "p11:2020-02-20:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.89672500660126
+    },
+    {
+      "id": "p11:2020-02-21:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.920518335510476
+    },
+    {
+      "id": "p11:2020-02-22:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.901529850934385
+    },
+    {
+      "id": "p11:2020-02-23:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.98671008415562
+    },
+    {
+      "id": "p11:2020-02-24:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.891907612343905
+    },
+    {
+      "id": "p11:2020-02-25:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.878681207571907
+    },
+    {
+      "id": "p11:2020-02-26:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.844866692560327
+    },
+    {
+      "id": "p11:2020-02-27:original_stress",
+      "participant": "p11",
+      "label": 1,
+      "prediction": 2.9296014387139744
+    },
+    {
+      "id": "p11:2020-02-28:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.925297228781685
+    },
+    {
+      "id": "p11:2020-03-02:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.846436364483326
+    },
+    {
+      "id": "p11:2020-03-03:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.9069578787747177
+    },
+    {
+      "id": "p11:2020-03-04:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.869074725003581
+    },
+    {
+      "id": "p11:2020-03-05:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.8714238793439284
+    },
+    {
+      "id": "p11:2020-03-06:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.8856156064423506
+    },
+    {
+      "id": "p11:2020-03-07:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.9384890724513784
+    },
+    {
+      "id": "p11:2020-03-08:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.8767197119126697
+    },
+    {
+      "id": "p11:2020-03-09:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.8541778683599115
+    },
+    {
+      "id": "p11:2020-03-10:original_stress",
+      "participant": "p11",
+      "label": 2,
+      "prediction": 2.879224145826473
+    },
+    {
+      "id": "p11:2020-03-11:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.891220444115642
+    },
+    {
+      "id": "p11:2020-03-12:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.8675380838361244
+    },
+    {
+      "id": "p11:2020-03-13:original_stress",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 2.9069284924752483
+    },
+    {
+      "id": "p12:2020-02-15:original_stress",
+      "participant": "p12",
+      "label": 4,
+      "prediction": 3.211362491204805
+    },
+    {
+      "id": "p12:2020-02-16:original_stress",
+      "participant": "p12",
+      "label": 4,
+      "prediction": 2.90166625360839
+    },
+    {
+      "id": "p12:2020-02-19:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 2.868920847859894
+    },
+    {
+      "id": "p12:2020-02-21:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 2.845335443466384
+    },
+    {
+      "id": "p12:2020-02-23:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.0524183278465378
+    },
+    {
+      "id": "p12:2020-02-24:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 2.8468682351072148
+    },
+    {
+      "id": "p12:2020-02-27:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 2.8497603937663687
+    },
+    {
+      "id": "p12:2020-02-28:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 2.8642056355640544
+    },
+    {
+      "id": "p12:2020-03-02:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 2.8335257198822283
+    },
+    {
+      "id": "p12:2020-03-04:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 2.820348460455621
+    },
+    {
+      "id": "p12:2020-03-09:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 2.853807774432077
+    },
+    {
+      "id": "p12:2020-03-17:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 2.88169938485458
+    },
+    {
+      "id": "p12:2020-03-19:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 2.8846486986595936
+    },
+    {
+      "id": "p12:2020-03-21:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 2.8411983216137724
+    },
+    {
+      "id": "p12:2020-03-22:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 2.7772485849928525
+    },
+    {
+      "id": "p12:2020-03-25:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 2.884930256945563
+    },
+    {
+      "id": "p12:2020-03-27:original_stress",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 2.888847508805797
+    },
+    {
+      "id": "p13:2020-02-11:original_stress",
+      "participant": "p13",
+      "label": 4,
+      "prediction": 2.803289484631419
+    },
+    {
+      "id": "p13:2020-02-14:original_stress",
+      "participant": "p13",
+      "label": 3,
+      "prediction": 2.834449980386245
+    },
+    {
+      "id": "p13:2020-02-15:original_stress",
+      "participant": "p13",
+      "label": 3,
+      "prediction": 2.8098871796630287
+    },
+    {
+      "id": "p13:2020-02-18:original_stress",
+      "participant": "p13",
+      "label": 3,
+      "prediction": 2.910961741746063
+    },
+    {
+      "id": "p13:2020-02-23:original_stress",
+      "participant": "p13",
+      "label": 3,
+      "prediction": 2.9190607493547853
+    },
+    {
+      "id": "p13:2020-02-24:original_stress",
+      "participant": "p13",
+      "label": 2,
+      "prediction": 2.886443367859183
+    },
+    {
+      "id": "p13:2020-02-26:original_stress",
+      "participant": "p13",
+      "label": 2,
+      "prediction": 2.8878289754977766
+    },
+    {
+      "id": "p13:2020-02-27:original_stress",
+      "participant": "p13",
+      "label": 2,
+      "prediction": 2.8875474172118074
+    },
+    {
+      "id": "p13:2020-02-28:original_stress",
+      "participant": "p13",
+      "label": 2,
+      "prediction": 2.891746227358011
+    },
+    {
+      "id": "p13:2020-03-02:original_stress",
+      "participant": "p13",
+      "label": 2,
+      "prediction": 2.886443367859183
+    },
+    {
+      "id": "p13:2020-03-08:original_stress",
+      "participant": "p13",
+      "label": 3,
+      "prediction": 2.9190607493547853
+    },
+    {
+      "id": "p13:2020-03-12:original_stress",
+      "participant": "p13",
+      "label": 3,
+      "prediction": 2.8875474172118074
+    },
+    {
+      "id": "p13:2020-03-18:original_stress",
+      "participant": "p13",
+      "label": 1,
+      "prediction": 2.8878289754977766
+    },
+    {
+      "id": "p13:2020-03-24:original_stress",
+      "participant": "p13",
+      "label": 4,
+      "prediction": 2.901250911749362
+    },
+    {
+      "id": "p14:2020-03-04:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.8503411163993477
+    },
+    {
+      "id": "p14:2020-03-05:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.867214023144921
+    },
+    {
+      "id": "p14:2020-03-06:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.8627309765546136
+    },
+    {
+      "id": "p14:2020-03-07:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.8664314338041046
+    },
+    {
+      "id": "p14:2020-03-08:original_stress",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 2.97179874324873
+    },
+    {
+      "id": "p14:2020-03-09:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.898594291414112
+    },
+    {
+      "id": "p14:2020-03-10:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.8793122411462337
+    },
+    {
+      "id": "p14:2020-03-12:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.8518493196863064
+    },
+    {
+      "id": "p14:2020-03-13:original_stress",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 2.9115331081607647
+    },
+    {
+      "id": "p14:2020-03-14:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 3.026337534767328
+    },
+    {
+      "id": "p14:2020-03-15:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.939207947098478
+    },
+    {
+      "id": "p14:2020-03-16:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.844953391042371
+    },
+    {
+      "id": "p14:2020-03-17:original_stress",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 2.915905491406071
+    },
+    {
+      "id": "p14:2020-03-18:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.869273978827193
+    },
+    {
+      "id": "p14:2020-03-19:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.9007368575345125
+    },
+    {
+      "id": "p14:2020-03-20:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.740687022443879
+    },
+    {
+      "id": "p14:2020-03-21:original_stress",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 2.9386159624425883
+    },
+    {
+      "id": "p14:2020-03-22:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.972438046191331
+    },
+    {
+      "id": "p14:2020-03-23:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.2673525026504393
+    },
+    {
+      "id": "p14:2020-03-24:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.890371828442972
+    },
+    {
+      "id": "p14:2020-03-25:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.940456647163373
+    },
+    {
+      "id": "p14:2020-03-26:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.8803915130214044
+    },
+    {
+      "id": "p14:2020-03-27:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.9289640705068662
+    },
+    {
+      "id": "p14:2020-03-29:original_stress",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 2.883228617774827
+    },
+    {
+      "id": "p14:2020-03-30:original_stress",
+      "participant": "p14",
+      "label": 2,
+      "prediction": 2.7689827976793837
+    },
+    {
+      "id": "p15:2020-02-19:original_stress",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 3.0041180914417884
+    },
+    {
+      "id": "p15:2020-02-22:original_stress",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 3.0121830227384656
+    },
+    {
+      "id": "p15:2020-02-23:original_stress",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 3.0142919905156256
+    },
+    {
+      "id": "p15:2020-02-24:original_stress",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 2.84803560684156
+    },
+    {
+      "id": "p15:2020-02-26:original_stress",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 2.912284952593836
+    },
+    {
+      "id": "p15:2020-02-27:original_stress",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 2.838651219249351
+    },
+    {
+      "id": "p15:2020-02-28:original_stress",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 2.9165997094527105
+    },
+    {
+      "id": "p15:2020-03-01:original_stress",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 2.9810477418285157
+    },
+    {
+      "id": "p15:2020-03-02:original_stress",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 2.840167844665423
+    },
+    {
+      "id": "p15:2020-03-17:original_stress",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 2.9458633382145587
+    },
+    {
+      "id": "p15:2020-03-18:original_stress",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 3.0095592330419807
+    },
+    {
+      "id": "p15:2020-03-20:original_stress",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 2.9524671579677904
+    },
+    {
+      "id": "p15:2020-03-22:original_stress",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 3.0055791823337668
+    },
+    {
+      "id": "p15:2020-03-23:original_stress",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 2.876158492624702
+    },
+    {
+      "id": "p15:2020-03-26:original_stress",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 2.912960353452982
+    },
+    {
+      "id": "p15:2020-03-27:original_stress",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 2.9565445465888245
+    },
+    {
+      "id": "p15:2020-03-28:original_stress",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 2.980663109804897
+    },
+    {
+      "id": "p15:2020-03-29:original_stress",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 2.991735442732842
+    },
+    {
+      "id": "p15:2020-03-30:original_stress",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 2.9802519211896548
+    },
+    {
+      "id": "p16:2020-02-11:original_stress",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 3.036809816788229
+    },
+    {
+      "id": "p16:2020-02-12:original_stress",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 2.892787409033733
+    },
+    {
+      "id": "p16:2020-02-13:original_stress",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 2.8818841623536335
+    },
+    {
+      "id": "p16:2020-02-16:original_stress",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 2.882392146565804
+    },
+    {
+      "id": "p16:2020-02-17:original_stress",
+      "participant": "p16",
+      "label": 2,
+      "prediction": 2.969757272696334
+    },
+    {
+      "id": "p16:2020-02-18:original_stress",
+      "participant": "p16",
+      "label": 2,
+      "prediction": 2.8620978697575694
+    },
+    {
+      "id": "p16:2020-02-20:original_stress",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 2.9303096641547337
+    },
+    {
+      "id": "p16:2020-02-22:original_stress",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 2.9880765936335787
+    },
+    {
+      "id": "p16:2020-02-27:original_stress",
+      "participant": "p16",
+      "label": 2,
+      "prediction": 2.8767474484388944
+    },
+    {
+      "id": "p16:2020-02-28:original_stress",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 2.9322696434788718
+    },
+    {
+      "id": "p16:2020-03-05:original_stress",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 2.7544522008971013
+    },
+    {
+      "id": "p16:2020-03-06:original_stress",
+      "participant": "p16",
+      "label": 2,
+      "prediction": 2.9079648402118643
+    },
+    {
+      "id": "p16:2020-03-08:original_stress",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 2.750843373499224
+    },
+    {
+      "id": "p16:2020-03-11:original_stress",
+      "participant": "p16",
+      "label": 2,
+      "prediction": 2.8280078512022233
+    },
+    {
+      "id": "p16:2020-03-15:original_stress",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 2.930503861034692
+    },
+    {
+      "id": "p16:2020-03-17:original_stress",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 2.7500629332787248
+    },
+    {
+      "id": "p16:2020-03-18:original_stress",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 2.8862434807810047
+    }
+  ],
+  "checks": {
+    "serialized_model_replay_matches": true,
+    "day_pair_scoring_matches": true
+  },
+  "source": "C:\\Users\\zimux\\Documents\\ChatGPT\\AGENT！\\psych-agent\\studies\\pmdata-cohort\\baselines\\runs\\cart-conventional-20261004-044712\\stress"
+}

@@ -1,0 +1,22 @@
+{
+  "run_id": "multi-mood-20261004-031417",
+  "target": "mood",
+  "docs": "/home/zimu/psy/pmdata-cohort/harness/docs",
+  "person_splits": false,
+  "multi": {
+    "max_nodes": 200,
+    "root_allowance": 50,
+    "condition_allowance": 25,
+    "depth": 2,
+    "parallel": 40,
+    "workers": 1,
+    "both_sides": true,
+    "role_budget_cny": 2.0
+  },
+  "budget_cny": 10.0,
+  "parallel": null,
+  "model": "deepseek-flash",
+  "effort": "low",
+  "review": true,
+  "claude_version": "2.1.280 (Claude Code)"
+}

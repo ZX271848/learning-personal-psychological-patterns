@@ -1,0 +1,441 @@
+== fitted cuts, entry threshold 0.5
+  57cfb8 depth 1 | entered     | delivered 7/12 | validation mean 0.056 P(mu>0) 0.927 sigma 0.07 P(new>0) 0.779 | Nights of fragmented sleep carry lower readiness
+         test: delivered 0.093 (n 6) | not delivered 0.054 (n 4) | everyone with condition 0.078 (n 10)
+  27cceb depth 1 | entered     | delivered 13/13 | validation mean 0.146 P(mu>0) 1.0 sigma 0.03 P(new>0) 0.982 | Low total step days carry lower readiness
+         test: delivered 0.039 (n 11) | not delivered None (n 0) | everyone with condition 0.032 (n 13)
+  42a27d depth 1 | entered     | delivered 11/12 | validation mean 0.118 P(mu>0) 0.999 sigma 0.05 P(new>0) 0.952 | Sparse movement while the device records carries lower readi
+         test: delivered 0.012 (n 9) | not delivered -0.01 (n 1) | everyone with condition 0.009 (n 11)
+  1621fd depth 1 | entered     | delivered 6/11 | validation mean 0.014 P(mu>0) 0.649 sigma 0.04 P(new>0) 0.612 | A raised quietest hour of the day carries lower readiness
+         test: delivered -0.016 (n 3) | not delivered -0.007 (n 4) | everyone with condition 0.01 (n 9)
+  f49f0d depth 1 | entered     | delivered 9/11 | validation mean 0.138 P(mu>0) 0.999 sigma 0.06 P(new>0) 0.944 | Days of little vigorous movement carry lower readiness
+         test: delivered 0.097 (n 9) | not delivered -0.103 (n 1) | everyone with condition 0.07 (n 11)
+  0476df depth 1 | entered     | delivered 8/10 | validation mean 0.064 P(mu>0) 0.952 sigma 0.03 P(new>0) 0.894 | Highly sedentary days carry lower readiness
+         test: delivered 0.06 (n 8) | not delivered -0.155 (n 2) | everyone with condition 0.028 (n 14)
+  a198b2 depth 1 | entered     | delivered 8/10 | validation mean 0.079 P(mu>0) 0.965 sigma 0.05 P(new>0) 0.879 | Mornings without movement carry lower readiness
+         test: delivered 0.089 (n 5) | not delivered None (n 0) | everyone with condition 0.067 (n 9)
+  2867ef depth 1 | not entered | delivered 0/12 | validation mean -0.022 P(mu>0) 0.188 sigma 0.03 P(new>0) 0.293 | Later-sleeping days carry lower readiness
+         test: delivered None (n 0) | not delivered 0.082 (n 10) | everyone with condition 0.082 (n 10)
+  4b1d96 depth 1 | entered     | delivered 11/11 | validation mean 0.18 P(mu>0) 1.0 sigma 0.05 P(new>0) 0.981 | Flat heart-rate days carry lower readiness
+         test: delivered 0.102 (n 11) | not delivered None (n 0) | everyone with condition 0.102 (n 11)
+  4238a3 depth 1 | entered     | delivered 11/12 | validation mean 0.21 P(mu>0) 1.0 sigma 0.06 P(new>0) 0.978 | Days with a low peak heart-rate hour carry lower readiness
+         test: delivered 0.07 (n 11) | not delivered None (n 0) | everyone with condition 0.07 (n 11)
+  03541d depth 2 | entered     | delivered 7/9 | validation mean 0.104 P(mu>0) 0.981 sigma 0.09 P(new>0) 0.862 | The day's peak heart-rate hour below this person's recent us
+         test: delivered 0.064 (n 5) | not delivered 0.065 (n 1) | everyone with condition 0.083 (n 7)
+  342c8a depth 2 | not entered | delivered 0/5 | validation mean -0.017 P(mu>0) 0.398 sigma 0.1 P(new>0) 0.438 | A low-step previous day carries lower readiness today
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  549c6e depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Fragmented sleep (low efficiency) carries lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.058 (n 8)
+  447299 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Fewer steps than the person's own recent usual carry lower r
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.077 (n 7)
+  1fceff depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with less moderate-or-vigorous activity than usual
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.137 (n 5)
+  fd7c69 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | High-movement days that fall on the weekend carry lower read
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.004 (n 6)
+  856cb4 depth 2 | not entered | delivered 0/8 | validation mean -0.053 P(mu>0) 0.147 sigma 0.04 P(new>0) 0.228 | Nights off the person's own usual timing carry lower readine
+         test: delivered None (n 0) | not delivered 0.07 (n 4) | everyone with condition 0.041 (n 5)
+  9f5a4a depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Last night's sleep efficiency below the person's usual marks
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.046 (n 7)
+  66e282 depth 2 | entered     | delivered 5/6 | validation mean 0.076 P(mu>0) 0.902 sigma 0.05 P(new>0) 0.833 | Fewer steps than usual
+         test: delivered 0.037 (n 3) | not delivered -0.225 (n 1) | everyone with condition -0.026 (n 5)
+  49143a depth 2 | entered     | delivered 6/6 | validation mean 0.123 P(mu>0) 0.971 sigma 0.05 P(new>0) 0.918 | Broken nights: low sleep efficiency
+         test: delivered 0.039 (n 4) | not delivered None (n 0) | everyone with condition 0.071 (n 5)
+  1b8917 depth 2 | not entered | delivered 0/5 | validation mean -0.043 P(mu>0) 0.229 sigma 0.04 P(new>0) 0.284 | A higher small-hours heart-rate floor carries lower readines
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  704f22 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Resting heart rate above the person's usual marks lower read
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  5d6ef5 depth 2 | entered     | delivered 5/9 | validation mean 0.039 P(mu>0) 0.821 sigma 0.06 P(new>0) 0.718 | More sedentary minutes than usual on an already movement-den
+         test: delivered 0.061 (n 4) | not delivered 0.14 (n 3) | everyone with condition 0.102 (n 8)
+  54cb74 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Lower peak hourly heart rate
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.016 (n 5)
+  a1e46e depth 2 | entered     | delivered 5/7 | validation mean 0.079 P(mu>0) 0.93 sigma 0.09 P(new>0) 0.79 | Total steps above the person's usual carry higher readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  daeff7 depth 2 | entered     | delivered 6/7 | validation mean 0.085 P(mu>0) 0.932 sigma 0.04 P(new>0) 0.876 | A day-average heart rate below the person's recent usual car
+         test: delivered 0.114 (n 6) | not delivered 0.303 (n 1) | everyone with condition 0.077 (n 9)
+  7cff54 depth 2 | not entered | delivered 0/6 | validation mean -0.008 P(mu>0) 0.432 sigma 0.06 P(new>0) 0.457 | Nights less efficient than this person's recent nights carry
+         test: delivered None (n 0) | not delivered 0.055 (n 4) | everyone with condition 0.041 (n 6)
+  318da3 depth 2 | entered     | delivered 3/7 | validation mean 0.011 P(mu>0) 0.581 sigma 0.05 P(new>0) 0.564 | Days when the cardiac floor runs above the person's own rece
+         test: delivered -0.03 (n 3) | not delivered 0.014 (n 2) | everyone with condition -0.031 (n 6)
+  4a4129 depth 2 | not entered | delivered 0/5 | validation mean -0.026 P(mu>0) 0.336 sigma 0.06 P(new>0) 0.384 | Longer recorded sleep for the day goes with lower readiness
+         test: delivered None (n 0) | not delivered -0.221 (n 4) | everyone with condition -0.128 (n 5)
+  b5fe80 depth 2 | entered     | delivered 4/6 | validation mean 0.028 P(mu>0) 0.67 sigma 0.08 P(new>0) 0.625 | A lower peak hourly heart rate carries lower readiness
+         test: delivered 0.19 (n 3) | not delivered -0.12 (n 1) | everyone with condition 0.097 (n 6)
+  3b8026 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Fewer steps than usual over the whole day marks lower readin
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.008 (n 6)
+  111ad9 depth 2 | entered     | delivered 4/7 | validation mean 0.056 P(mu>0) 0.835 sigma 0.05 P(new>0) 0.774 | Lightly active minutes on the day
+         test: delivered -0.061 (n 3) | not delivered 0.142 (n 3) | everyone with condition 0.041 (n 6)
+  cd8dfb depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | A later sleep offset than the person's own usual carries low
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.046 (n 5)
+  80ee3d depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | More recorded REM minutes for the day goes with lower readin
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ba6146 depth 2 | entered     | delivered 7/10 | validation mean 0.032 P(mu>0) 0.809 sigma 0.03 P(new>0) 0.719 | Active days with lower estimated energy expenditure carry lo
+         test: delivered 0.075 (n 5) | not delivered 0.177 (n 1) | everyone with condition 0.076 (n 7)
+  10ec14 depth 2 | entered     | delivered 3/5 | validation mean 0.023 P(mu>0) 0.642 sigma 0.05 P(new>0) 0.627 | More sedentary time than usual marks lower readiness
+         test: delivered -0.07 (n 3) | not delivered 0.009 (n 2) | everyone with condition -0.027 (n 7)
+  a2a5ee depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Active days with an unusually high resting heart rate carry 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.195 (n 6)
+  04053a depth 2 | entered     | delivered 5/10 | validation mean 0.01 P(mu>0) 0.592 sigma 0.03 P(new>0) 0.577 | Night-time heart rate above the person's recent usual carrie
+         test: delivered -0.027 (n 5) | not delivered 0.02 (n 3) | everyone with condition -0.009 (n 8)
+  87eddd depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Less efficient sleep than usual
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.046 (n 7)
+  752e53 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Higher resting heart rate on a level day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.081 (n 5)
+  2db643 depth 2 | entered     | delivered 4/6 | validation mean 0.051 P(mu>0) 0.785 sigma 0.06 P(new>0) 0.728 | REM minutes of last night's main sleep
+         test: delivered 0.129 (n 2) | not delivered -0.087 (n 2) | everyone with condition -0.034 (n 6)
+  532cb5 depth 2 | entered     | delivered 5/5 | validation mean 0.131 P(mu>0) 0.978 sigma 0.05 P(new>0) 0.929 | Within low-peak-HR days, a higher sleep-period heart rate (h
+         test: delivered 0.131 (n 4) | not delivered None (n 0) | everyone with condition 0.066 (n 6)
+  cbaacc depth 2 | not entered | delivered 0/5 | validation mean -0.062 P(mu>0) 0.17 sigma 0.07 P(new>0) 0.251 | Weekend days carry lower readiness than weekdays
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  727bd1 depth 2 | entered     | delivered 7/8 | validation mean 0.091 P(mu>0) 0.952 sigma 0.04 P(new>0) 0.891 | A shallower night-to-day heart-rate drop carries lower readi
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  dba3d4 depth 2 | not entered | delivered 0/6 | validation mean -0.003 P(mu>0) 0.45 sigma 0.05 P(new>0) 0.483 | Main sleep ending later in the day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c3ee26 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Less efficient sleep than usual marks lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.024 (n 7)
+  5187de depth 2 | not entered | delivered 0/5 | validation mean -0.006 P(mu>0) 0.448 sigma 0.05 P(new>0) 0.468 | Sedentary minutes on the day
+         test: delivered None (n 0) | not delivered -0.059 (n 3) | everyone with condition 0.004 (n 9)
+  47414b depth 2 | entered     | delivered 4/6 | validation mean 0.078 P(mu>0) 0.885 sigma 0.1 P(new>0) 0.767 | Within low-peak-HR days, the days with fewer steps carry low
+         test: delivered 0.06 (n 4) | not delivered -0.014 (n 2) | everyone with condition 0.045 (n 10)
+  f7d55f depth 2 | entered     | delivered 4/7 | validation mean 0.014 P(mu>0) 0.584 sigma 0.04 P(new>0) 0.578 | Minutes asleep of last night's main sleep
+         test: delivered -0.076 (n 3) | not delivered 0.035 (n 2) | everyone with condition -0.034 (n 6)
+  29edf3 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Short sleep (few minutes asleep) carries lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.001 (n 6)
+  6bdd55 depth 2 | entered     | delivered 8/8 | validation mean 0.16 P(mu>0) 0.996 sigma 0.05 P(new>0) 0.951 | Fewer vigorous minutes on the day goes with lower readiness
+         test: delivered 0.053 (n 6) | not delivered None (n 0) | everyone with condition 0.053 (n 6)
+  37c8d9 depth 2 | not entered | delivered 0/7 | validation mean -0.029 P(mu>0) 0.212 sigma 0.04 P(new>0) 0.316 | Sleep efficiency below the person's usual carries lower read
+         test: delivered None (n 0) | not delivered 0.092 (n 5) | everyone with condition 0.109 (n 7)
+  cb1074 depth 2 | entered     | delivered 5/8 | validation mean 0.006 P(mu>0) 0.54 sigma 0.03 P(new>0) 0.547 | Larger REM share of the main sleep
+         test: delivered 0.132 (n 2) | not delivered 0.033 (n 2) | everyone with condition 0.032 (n 5)
+  8f7f47 depth 2 | not entered | delivered 0/7 | validation mean -0.007 P(mu>0) 0.433 sigma 0.05 P(new>0) 0.459 | Sleep centred later than the person's own habit
+         test: delivered None (n 0) | not delivered 0.019 (n 4) | everyone with condition -0.001 (n 7)
+  c8045e depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Days below the person's own usual vigorous minutes carry low
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4f0f34 depth 2 | entered     | delivered 3/5 | validation mean 0.026 P(mu>0) 0.638 sigma 0.05 P(new>0) 0.621 | Sleep efficiency of last night's main sleep
+         test: delivered 0.182 (n 3) | not delivered None (n 0) | everyone with condition 0.113 (n 6)
+  ee9965 depth 2 | entered     | delivered 4/6 | validation mean 0.06 P(mu>0) 0.83 sigma 0.06 P(new>0) 0.764 | Barely moving: few steps on a level day
+         test: delivered 0.031 (n 4) | not delivered -0.035 (n 2) | everyone with condition 0.05 (n 7)
+  31e74b depth 2 | entered     | delivered 3/5 | validation mean 0.069 P(mu>0) 0.842 sigma 0.05 P(new>0) 0.785 | A raised heart-rate floor on an otherwise level day
+         test: delivered 0.145 (n 1) | not delivered 0.125 (n 1) | everyone with condition 0.084 (n 6)
+  09b2d3 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Little movement after midday marks lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.092 (n 6)
+  d0d292 depth 2 | entered     | delivered 3/6 | validation mean 0.006 P(mu>0) 0.522 sigma 0.04 P(new>0) 0.528 | Sleeping later than usual
+         test: delivered 0.004 (n 2) | not delivered 0.333 (n 1) | everyone with condition 0.1 (n 6)
+  40a8db depth 2 | entered     | delivered 5/6 | validation mean 0.103 P(mu>0) 0.956 sigma 0.04 P(new>0) 0.899 | Days with fewer vigorous-intensity minutes than usual
+         test: delivered 0.052 (n 4) | not delivered 0.241 (n 1) | everyone with condition 0.089 (n 5)
+  fcad8d depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Fewer brisk minutes than usual marks lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.046 (n 7)
+  5fd837 depth 2 | entered     | delivered 5/9 | validation mean 0.011 P(mu>0) 0.614 sigma 0.03 P(new>0) 0.597 | A day's resting heart rate above the person's recent usual c
+         test: delivered -0.072 (n 4) | not delivered 0.02 (n 4) | everyone with condition -0.026 (n 8)
+  aa945d depth 2 | entered     | delivered 5/8 | validation mean 0.045 P(mu>0) 0.845 sigma 0.05 P(new>0) 0.729 | Days with few vigorous minutes, even among active days, carr
+         test: delivered 0.092 (n 3) | not delivered -0.083 (n 1) | everyone with condition 0.056 (n 5)
+  dd0062 depth 2 | entered     | delivered 6/6 | validation mean 0.069 P(mu>0) 0.868 sigma 0.04 P(new>0) 0.819 | Few moderate-or-vigorous minutes on the day marks a lower-re
+         test: delivered 0.007 (n 5) | not delivered None (n 0) | everyone with condition -0.021 (n 7)
+  4d37d7 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Sleep worse than the person's own recent nights carries lowe
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.009 (n 8)
+  6d2698 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Main sleep ending later than the person's usual carries lowe
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  88f7ba depth 2 | entered     | delivered 6/7 | validation mean 0.115 P(mu>0) 0.981 sigma 0.09 P(new>0) 0.861 | An hour of heart rate far above the day's own level, unusual
+         test: delivered 0.153 (n 4) | not delivered 0.0 (n 1) | everyone with condition 0.123 (n 8)
+  3bd296 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Days of low estimated energy expenditure carry lower readine
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.128 (n 6)
+  a957d2 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Longer time in bed for the day goes with lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.02 (n 5)
+  325db6 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Days of unusually high resting heart rate carry lower readin
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.077 (n 5)
+  4fb570 depth 2 | entered     | delivered 6/7 | validation mean 0.115 P(mu>0) 0.969 sigma 0.05 P(new>0) 0.906 | Days more sedentary than this person's recent days carry low
+         test: delivered 0.076 (n 5) | not delivered -0.3 (n 1) | everyone with condition 0.013 (n 6)
+  dc522e depth 2 | not entered | delivered 0/7 | validation mean -0.021 P(mu>0) 0.272 sigma 0.04 P(new>0) 0.366 | Higher quiet-window heart-rate floor
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  6a80f9 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Days of little recorded movement carry lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.137 (n 6)
+  4c5690 depth 2 | entered     | delivered 5/7 | validation mean 0.028 P(mu>0) 0.695 sigma 0.04 P(new>0) 0.668 | Within low-peak-HR days, a narrower within-day heart-rate ex
+         test: delivered 0.067 (n 3) | not delivered 0.094 (n 2) | everyone with condition 0.095 (n 7)
+  0225f7 depth 2 | entered     | delivered 5/10 | validation mean 0.014 P(mu>0) 0.601 sigma 0.03 P(new>0) 0.592 | Within low-peak-HR days, the days with more recorded sedenta
+         test: delivered 0.019 (n 3) | not delivered -0.075 (n 5) | everyone with condition -0.042 (n 9)
+  6923db depth 2 | entered     | delivered 5/6 | validation mean 0.123 P(mu>0) 0.97 sigma 0.12 P(new>0) 0.822 | A narrower hourly heart-rate range on the day goes with lowe
+         test: delivered 0.102 (n 5) | not delivered None (n 0) | everyone with condition 0.102 (n 5)
+  421456 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Resting heart rate higher than usual
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7cb243 depth 2 | entered     | delivered 2/5 | validation mean 0.025 P(mu>0) 0.667 sigma 0.06 P(new>0) 0.616 | Days with a narrow heart-rate spread across the hours carry 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d5ce9f depth 2 | entered     | delivered 7/10 | validation mean 0.081 P(mu>0) 0.957 sigma 0.08 P(new>0) 0.825 | Fewer steps on the day goes with lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  24eb4b depth 2 | entered     | delivered 5/7 | validation mean 0.031 P(mu>0) 0.742 sigma 0.04 P(new>0) 0.676 | Very active minutes above the person's usual carry higher re
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  be366f depth 2 | not entered | delivered 0/7 | validation mean -0.005 P(mu>0) 0.406 sigma 0.03 P(new>0) 0.451 | Nights that began later than the person's usual carry lower 
+         test: delivered None (n 0) | not delivered 0.086 (n 6) | everyone with condition 0.07 (n 8)
+  2a4cd1 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Less continuous recent nights carry lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.05 (n 5)
+  e0a7a9 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A late start (small morning share of steps) carries lower re
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.044 (n 5)
+  25f04c depth 2 | entered     | delivered 5/8 | validation mean 0.032 P(mu>0) 0.775 sigma 0.04 P(new>0) 0.698 | Sedentary minutes above the person's usual carry lower readi
+         test: delivered 0.203 (n 4) | not delivered 0.045 (n 1) | everyone with condition 0.085 (n 7)
+  785568 depth 2 | entered     | delivered 3/5 | validation mean 0.049 P(mu>0) 0.769 sigma 0.06 P(new>0) 0.711 | Within low-peak-HR days, a night of lower sleep efficiency c
+         test: delivered 0.047 (n 2) | not delivered 0.021 (n 2) | everyone with condition 0.058 (n 6)
+  883c93 depth 2 | not entered | delivered 0/8 | validation mean -0.002 P(mu>0) 0.452 sigma 0.04 P(new>0) 0.484 | Resting heart rate above this person's own usual level
+         test: delivered None (n 0) | not delivered 0.111 (n 7) | everyone with condition 0.053 (n 10)
+  eeeca1 depth 2 | entered     | delivered 8/10 | validation mean 0.114 P(mu>0) 0.985 sigma 0.1 P(new>0) 0.846 | Vigorous-activity minutes above the person's own usual level
+         test: delivered 0.225 (n 5) | not delivered None (n 0) | everyone with condition 0.225 (n 5)
+  9524dd depth 2 | entered     | delivered 3/7 | validation mean 0.021 P(mu>0) 0.62 sigma 0.07 P(new>0) 0.591 | Nights with less time in bed than this person's recent night
+         test: delivered -0.078 (n 1) | not delivered 0.054 (n 4) | everyone with condition 0.04 (n 6)
+  56b2e4 depth 2 | entered     | delivered 5/8 | validation mean 0.061 P(mu>0) 0.865 sigma 0.05 P(new>0) 0.795 | Total steps on the day
+         test: delivered -0.001 (n 3) | not delivered -0.023 (n 2) | everyone with condition 0.009 (n 6)
+  d3a258 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | An elevated resting heart rate above the person's usual mark
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.036 (n 5)
+  6b135d depth 2 | not entered | delivered 0/5 | validation mean -0.003 P(mu>0) 0.439 sigma 0.04 P(new>0) 0.473 | Fragmented nights with a small deep-sleep share carry lower 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  341554 depth 2 | entered     | delivered 5/5 | validation mean 0.132 P(mu>0) 0.979 sigma 0.05 P(new>0) 0.928 | A low ceiling of the day's hourly heart rate carries lower r
+         test: delivered 0.036 (n 4) | not delivered None (n 0) | everyone with condition 0.063 (n 5)
+  5f0707 depth 2 | entered     | delivered 6/6 | validation mean 0.133 P(mu>0) 0.987 sigma 0.04 P(new>0) 0.946 | Less vigorous activity than usual
+         test: delivered -0.049 (n 4) | not delivered None (n 0) | everyone with condition -0.043 (n 7)
+  1afbcb depth 2 | not entered | delivered 0/6 | validation mean -0.006 P(mu>0) 0.442 sigma 0.05 P(new>0) 0.469 | Movement deferred out of the morning marks a lower-readiness
+         test: delivered None (n 0) | not delivered 0.008 (n 5) | everyone with condition -0.036 (n 6)
+  d2c914 depth 2 | entered     | delivered 2/7 | validation mean 0.005 P(mu>0) 0.518 sigma 0.08 P(new>0) 0.519 | Sleep efficiency below the person's own usual level goes wit
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  95f381 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Sitting more of the day (high sedentary minutes) carries low
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.029 (n 5)
+  36355b depth 2 | entered     | delivered 5/9 | validation mean 0.009 P(mu>0) 0.583 sigma 0.02 P(new>0) 0.57 | Active days with more sedentary time carry lower readiness
+         test: delivered 0.135 (n 5) | not delivered 0.25 (n 1) | everyone with condition 0.154 (n 6)
+  c1d286 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Resting heart rate on the day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.122 (n 5)
+  987029 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with a higher resting heart rate than usual
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d121a4 depth 2 | entered     | delivered 4/5 | validation mean 0.094 P(mu>0) 0.921 sigma 0.05 P(new>0) 0.856 | Less REM sleep than the person's own recent usual carries lo
+         test: delivered -0.027 (n 2) | not delivered 0.075 (n 1) | everyone with condition -0.048 (n 6)
+  217f80 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Higher device resting heart rate carries lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d85ebb depth 2 | entered     | delivered 4/6 | validation mean 0.024 P(mu>0) 0.636 sigma 0.08 P(new>0) 0.604 | Less sleep than the person's own recent usual carries lower 
+         test: delivered 0.147 (n 3) | not delivered -0.244 (n 1) | everyone with condition 0.028 (n 7)
+  cbddf2 depth 2 | entered     | delivered 5/5 | validation mean 0.053 P(mu>0) 0.781 sigma 0.04 P(new>0) 0.744 | Days with fewer steps than usual
+         test: delivered -0.069 (n 2) | not delivered None (n 0) | everyone with condition 0.053 (n 6)
+  63b069 depth 2 | entered     | delivered 6/10 | validation mean 0.024 P(mu>0) 0.741 sigma 0.03 P(new>0) 0.683 | The day's quietest hour sitting above this person's recent h
+         test: delivered -0.079 (n 6) | not delivered -0.045 (n 2) | everyone with condition -0.049 (n 10)
+  test nested: {'participants_answered': 15, 'participants_total': 16, 'positive': 10, 'negative': 5, 'mean_excess_over_answered': 0.0318, 'mean_excess_over_all': 0.0298, 'pooled_wins_ties_losses': [773, 625, 503], 'in_claim_accuracy': 0.571}
+  test flat: {'participants_answered': 15, 'participants_total': 16, 'positive': 9, 'negative': 6, 'mean_excess_over_answered': 0.025, 'mean_excess_over_all': 0.0234, 'pooled_wins_ties_losses': [650, 555, 427], 'in_claim_accuracy': 0.568}
+== fixed cuts, entry threshold 0.5
+  57cfb8 depth 1 | not entered | delivered 0/12 | validation mean -0.001 P(mu>0) 0.453 sigma 0.06 P(new>0) 0.487 | Nights of fragmented sleep carry lower readiness
+         test: delivered None (n 0) | not delivered 0.038 (n 11) | everyone with condition 0.02 (n 13)
+  27cceb depth 1 | entered     | delivered 13/15 | validation mean 0.082 P(mu>0) 0.994 sigma 0.06 P(new>0) 0.884 | Low total step days carry lower readiness
+         test: delivered 0.063 (n 13) | not delivered -0.198 (n 1) | everyone with condition 0.044 (n 14)
+  42a27d depth 1 | entered     | delivered 12/15 | validation mean 0.064 P(mu>0) 0.978 sigma 0.06 P(new>0) 0.851 | Sparse movement while the device records carries lower readi
+         test: delivered 0.09 (n 11) | not delivered -0.043 (n 3) | everyone with condition 0.062 (n 14)
+  1621fd depth 1 | not entered | delivered 0/12 | validation mean -0.015 P(mu>0) 0.325 sigma 0.07 P(new>0) 0.4 | A raised quietest hour of the day carries lower readiness
+         test: delivered None (n 0) | not delivered 0.027 (n 9) | everyone with condition 0.027 (n 11)
+  f49f0d depth 1 | entered     | delivered 11/12 | validation mean 0.146 P(mu>0) 1.0 sigma 0.04 P(new>0) 0.98 | Days of little vigorous movement carry lower readiness
+         test: delivered 0.11 (n 11) | not delivered None (n 0) | everyone with condition 0.101 (n 12)
+  0476df depth 1 | entered     | delivered 13/14 | validation mean 0.078 P(mu>0) 0.991 sigma 0.03 P(new>0) 0.945 | Highly sedentary days carry lower readiness
+         test: delivered 0.037 (n 13) | not delivered -0.069 (n 1) | everyone with condition 0.027 (n 15)
+  a198b2 depth 1 | entered     | delivered 8/15 | validation mean 0.03 P(mu>0) 0.837 sigma 0.04 P(new>0) 0.732 | Mornings without movement carry lower readiness
+         test: delivered 0.061 (n 6) | not delivered 0.122 (n 5) | everyone with condition 0.089 (n 11)
+  2867ef depth 1 | entered     | delivered 7/13 | validation mean 0.006 P(mu>0) 0.545 sigma 0.03 P(new>0) 0.549 | Later-sleeping days carry lower readiness
+         test: delivered 0.068 (n 6) | not delivered 0.052 (n 4) | everyone with condition 0.056 (n 11)
+  4b1d96 depth 1 | entered     | delivered 13/15 | validation mean 0.137 P(mu>0) 1.0 sigma 0.08 P(new>0) 0.932 | Flat heart-rate days carry lower readiness
+         test: delivered 0.049 (n 12) | not delivered 0.125 (n 1) | everyone with condition 0.055 (n 13)
+  4238a3 depth 1 | entered     | delivered 14/15 | validation mean 0.136 P(mu>0) 1.0 sigma 0.08 P(new>0) 0.926 | Days with a low peak heart-rate hour carry lower readiness
+         test: delivered 0.056 (n 12) | not delivered 0.0 (n 1) | everyone with condition 0.052 (n 13)
+  03541d depth 2 | entered     | delivered 6/8 | validation mean 0.04 P(mu>0) 0.807 sigma 0.05 P(new>0) 0.724 | The day's peak heart-rate hour below this person's recent us
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  342c8a depth 2 | not entered | delivered 0/8 | validation mean -0.077 P(mu>0) 0.1 sigma 0.07 P(new>0) 0.204 | A low-step previous day carries lower readiness today
+         test: delivered None (n 0) | not delivered 0.003 (n 7) | everyone with condition -0.022 (n 9)
+  549c6e depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Fragmented sleep (low efficiency) carries lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.053 (n 5)
+  447299 depth 2 | entered     | delivered 8/8 | validation mean 0.169 P(mu>0) 0.999 sigma 0.05 P(new>0) 0.97 | Fewer steps than the person's own recent usual carry lower r
+         test: delivered 0.111 (n 6) | not delivered None (n 0) | everyone with condition 0.062 (n 8)
+  1fceff depth 2 | entered     | delivered 4/8 | validation mean 0.029 P(mu>0) 0.681 sigma 0.07 P(new>0) 0.633 | Days with less moderate-or-vigorous activity than usual
+         test: delivered 0.318 (n 1) | not delivered 0.118 (n 3) | everyone with condition 0.154 (n 5)
+  fd7c69 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | High-movement days that fall on the weekend carry lower read
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  856cb4 depth 2 | not entered | delivered 0/5 | validation mean -0.069 P(mu>0) 0.146 sigma 0.05 P(new>0) 0.216 | Nights off the person's own usual timing carry lower readine
+         test: delivered None (n 0) | not delivered -0.031 (n 3) | everyone with condition -0.002 (n 6)
+  9f5a4a depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Last night's sleep efficiency below the person's usual marks
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.043 (n 8)
+  66e282 depth 2 | entered     | delivered 5/6 | validation mean 0.065 P(mu>0) 0.836 sigma 0.08 P(new>0) 0.758 | Fewer steps than usual
+         test: delivered 0.033 (n 4) | not delivered None (n 0) | everyone with condition -0.014 (n 8)
+  49143a depth 2 | entered     | delivered 3/5 | validation mean 0.083 P(mu>0) 0.874 sigma 0.06 P(new>0) 0.811 | Broken nights: low sleep efficiency
+         test: delivered 0.117 (n 2) | not delivered 0.04 (n 2) | everyone with condition 0.038 (n 7)
+  1b8917 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | A higher small-hours heart-rate floor carries lower readines
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  704f22 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Resting heart rate above the person's usual marks lower read
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  5d6ef5 depth 2 | entered     | delivered 6/11 | validation mean 0.026 P(mu>0) 0.737 sigma 0.04 P(new>0) 0.67 | More sedentary minutes than usual on an already movement-den
+         test: delivered 0.115 (n 5) | not delivered 0.0 (n 1) | everyone with condition 0.103 (n 7)
+  54cb74 depth 2 | entered     | delivered 5/8 | validation mean 0.037 P(mu>0) 0.771 sigma 0.06 P(new>0) 0.683 | Lower peak hourly heart rate
+         test: delivered 0.158 (n 2) | not delivered 0.0 (n 1) | everyone with condition 0.139 (n 6)
+  a1e46e depth 2 | entered     | delivered 9/9 | validation mean 0.137 P(mu>0) 0.994 sigma 0.05 P(new>0) 0.949 | Total steps above the person's usual carry higher readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  daeff7 depth 2 | entered     | delivered 6/8 | validation mean 0.057 P(mu>0) 0.867 sigma 0.04 P(new>0) 0.812 | A day-average heart rate below the person's recent usual car
+         test: delivered 0.108 (n 5) | not delivered 0.08 (n 1) | everyone with condition 0.042 (n 8)
+  7cff54 depth 2 | not entered | delivered 0/6 | validation mean -0.01 P(mu>0) 0.423 sigma 0.05 P(new>0) 0.452 | Nights less efficient than this person's recent nights carry
+         test: delivered None (n 0) | not delivered 0.108 (n 3) | everyone with condition 0.148 (n 7)
+  318da3 depth 2 | entered     | delivered 5/9 | validation mean 0.032 P(mu>0) 0.709 sigma 0.06 P(new>0) 0.663 | Days when the cardiac floor runs above the person's own rece
+         test: delivered 0.056 (n 3) | not delivered -0.1 (n 2) | everyone with condition -0.037 (n 7)
+  4a4129 depth 2 | not entered | delivered 0/9 | validation mean -0.001 P(mu>0) 0.454 sigma 0.03 P(new>0) 0.484 | Longer recorded sleep for the day goes with lower readiness
+         test: delivered None (n 0) | not delivered -0.067 (n 6) | everyone with condition -0.041 (n 8)
+  b5fe80 depth 2 | not entered | delivered 0/7 | validation mean -0.0 P(mu>0) 0.445 sigma 0.04 P(new>0) 0.478 | A lower peak hourly heart rate carries lower readiness
+         test: delivered None (n 0) | not delivered 0.046 (n 4) | everyone with condition 0.028 (n 7)
+  3b8026 depth 2 | entered     | delivered 4/5 | validation mean 0.052 P(mu>0) 0.75 sigma 0.05 P(new>0) 0.714 | Fewer steps than usual over the whole day marks lower readin
+         test: delivered 0.097 (n 4) | not delivered None (n 0) | everyone with condition 0.065 (n 6)
+  111ad9 depth 2 | entered     | delivered 5/7 | validation mean 0.067 P(mu>0) 0.872 sigma 0.06 P(new>0) 0.794 | Lightly active minutes on the day
+         test: delivered -0.152 (n 2) | not delivered -0.037 (n 1) | everyone with condition -0.025 (n 6)
+  cd8dfb depth 2 | entered     | delivered 3/5 | validation mean 0.029 P(mu>0) 0.664 sigma 0.05 P(new>0) 0.643 | A later sleep offset than the person's own usual carries low
+         test: delivered 0.205 (n 1) | not delivered 0.116 (n 2) | everyone with condition 0.104 (n 7)
+  80ee3d depth 2 | entered     | delivered 4/8 | validation mean 0.031 P(mu>0) 0.697 sigma 0.04 P(new>0) 0.671 | More recorded REM minutes for the day goes with lower readin
+         test: delivered -0.032 (n 3) | not delivered 0.059 (n 3) | everyone with condition 0.025 (n 7)
+  ba6146 depth 2 | entered     | delivered 4/6 | validation mean 0.034 P(mu>0) 0.748 sigma 0.05 P(new>0) 0.677 | Active days with lower estimated energy expenditure carry lo
+         test: delivered 0.207 (n 3) | not delivered None (n 0) | everyone with condition 0.091 (n 5)
+  10ec14 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | More sedentary time than usual marks lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.001 (n 6)
+  a2a5ee depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Active days with an unusually high resting heart rate carry 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  04053a depth 2 | entered     | delivered 5/9 | validation mean 0.005 P(mu>0) 0.518 sigma 0.02 P(new>0) 0.529 | Night-time heart rate above the person's recent usual carrie
+         test: delivered 0.027 (n 5) | not delivered 0.167 (n 1) | everyone with condition 0.03 (n 7)
+  87eddd depth 2 | entered     | delivered 5/5 | validation mean 0.126 P(mu>0) 0.96 sigma 0.04 P(new>0) 0.913 | Less efficient sleep than usual
+         test: delivered 0.062 (n 4) | not delivered None (n 0) | everyone with condition 0.038 (n 7)
+  752e53 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Higher resting heart rate on a level day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.102 (n 7)
+  2db643 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | REM minutes of last night's main sleep
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.01 (n 6)
+  532cb5 depth 2 | entered     | delivered 6/6 | validation mean 0.111 P(mu>0) 0.96 sigma 0.04 P(new>0) 0.911 | Within low-peak-HR days, a higher sleep-period heart rate (h
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  cbaacc depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days carry lower readiness than weekdays
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  727bd1 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | A shallower night-to-day heart-rate drop carries lower readi
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  dba3d4 depth 2 | not entered | delivered 0/7 | validation mean -0.022 P(mu>0) 0.355 sigma 0.11 P(new>0) 0.411 | Main sleep ending later in the day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c3ee26 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Less efficient sleep than usual marks lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.108 (n 5)
+  5187de depth 2 | not entered | delivered 0/5 | validation mean -0.024 P(mu>0) 0.339 sigma 0.05 P(new>0) 0.38 | Sedentary minutes on the day
+         test: delivered None (n 0) | not delivered -0.085 (n 3) | everyone with condition -0.005 (n 8)
+  47414b depth 2 | entered     | delivered 5/9 | validation mean 0.05 P(mu>0) 0.808 sigma 0.06 P(new>0) 0.734 | Within low-peak-HR days, the days with fewer steps carry low
+         test: delivered -0.002 (n 3) | not delivered -0.098 (n 3) | everyone with condition -0.008 (n 7)
+  f7d55f depth 2 | entered     | delivered 3/6 | validation mean 0.032 P(mu>0) 0.696 sigma 0.04 P(new>0) 0.666 | Minutes asleep of last night's main sleep
+         test: delivered None (n 0) | not delivered 0.069 (n 2) | everyone with condition 0.042 (n 6)
+  29edf3 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Short sleep (few minutes asleep) carries lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.015 (n 8)
+  6bdd55 depth 2 | entered     | delivered 8/8 | validation mean 0.142 P(mu>0) 0.992 sigma 0.05 P(new>0) 0.945 | Fewer vigorous minutes on the day goes with lower readiness
+         test: delivered 0.086 (n 5) | not delivered None (n 0) | everyone with condition 0.072 (n 6)
+  37c8d9 depth 2 | entered     | delivered 4/9 | validation mean 0.009 P(mu>0) 0.554 sigma 0.08 P(new>0) 0.552 | Sleep efficiency below the person's usual carries lower read
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  cb1074 depth 2 | not entered | delivered 0/5 | validation mean -0.005 P(mu>0) 0.426 sigma 0.04 P(new>0) 0.464 | Larger REM share of the main sleep
+         test: delivered None (n 0) | not delivered -0.042 (n 2) | everyone with condition -0.03 (n 6)
+  8f7f47 depth 2 | not entered | delivered 0/8 | validation mean -0.007 P(mu>0) 0.429 sigma 0.05 P(new>0) 0.458 | Sleep centred later than the person's own habit
+         test: delivered None (n 0) | not delivered 0.052 (n 6) | everyone with condition 0.005 (n 9)
+  c8045e depth 2 | entered     | delivered 5/6 | validation mean 0.123 P(mu>0) 0.971 sigma 0.06 P(new>0) 0.902 | Days below the person's own usual vigorous minutes carry low
+         test: delivered 0.105 (n 4) | not delivered 0.25 (n 1) | everyone with condition 0.093 (n 7)
+  4f0f34 depth 2 | entered     | delivered 4/5 | validation mean 0.024 P(mu>0) 0.627 sigma 0.08 P(new>0) 0.603 | Sleep efficiency of last night's main sleep
+         test: delivered 0.045 (n 4) | not delivered 0.031 (n 1) | everyone with condition 0.024 (n 6)
+  ee9965 depth 2 | entered     | delivered 5/8 | validation mean 0.044 P(mu>0) 0.757 sigma 0.08 P(new>0) 0.683 | Barely moving: few steps on a level day
+         test: delivered 0.062 (n 1) | not delivered -0.064 (n 2) | everyone with condition -0.0 (n 5)
+  31e74b depth 2 | entered     | delivered 3/6 | validation mean 0.053 P(mu>0) 0.79 sigma 0.06 P(new>0) 0.727 | A raised heart-rate floor on an otherwise level day
+         test: delivered 0.17 (n 2) | not delivered -0.083 (n 2) | everyone with condition 0.05 (n 7)
+  09b2d3 depth 2 | entered     | delivered 4/5 | validation mean 0.066 P(mu>0) 0.823 sigma 0.07 P(new>0) 0.754 | Little movement after midday marks lower readiness
+         test: delivered 0.09 (n 3) | not delivered -0.012 (n 1) | everyone with condition 0.058 (n 5)
+  d0d292 depth 2 | not entered | delivered 0/6 | validation mean -0.059 P(mu>0) 0.185 sigma 0.06 P(new>0) 0.262 | Sleeping later than usual
+         test: delivered None (n 0) | not delivered -0.018 (n 3) | everyone with condition -0.019 (n 5)
+  40a8db depth 2 | entered     | delivered 6/9 | validation mean 0.08 P(mu>0) 0.924 sigma 0.06 P(new>0) 0.828 | Days with fewer vigorous-intensity minutes than usual
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  fcad8d depth 2 | entered     | delivered 4/6 | validation mean 0.082 P(mu>0) 0.902 sigma 0.05 P(new>0) 0.842 | Fewer brisk minutes than usual marks lower readiness
+         test: delivered 0.159 (n 4) | not delivered -0.037 (n 1) | everyone with condition 0.088 (n 6)
+  5fd837 depth 2 | not entered | delivered 0/7 | validation mean 0.0 P(mu>0) 0.449 sigma 0.02 P(new>0) 0.483 | A day's resting heart rate above the person's recent usual c
+         test: delivered None (n 0) | not delivered -0.045 (n 6) | everyone with condition 0.006 (n 8)
+  aa945d depth 2 | entered     | delivered 5/8 | validation mean 0.071 P(mu>0) 0.894 sigma 0.05 P(new>0) 0.822 | Days with few vigorous minutes, even among active days, carr
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  dd0062 depth 2 | entered     | delivered 5/7 | validation mean 0.072 P(mu>0) 0.894 sigma 0.04 P(new>0) 0.834 | Few moderate-or-vigorous minutes on the day marks a lower-re
+         test: delivered -0.124 (n 2) | not delivered 0.022 (n 2) | everyone with condition -0.028 (n 7)
+  4d37d7 depth 2 | entered     | delivered 5/8 | validation mean 0.081 P(mu>0) 0.88 sigma 0.1 P(new>0) 0.764 | Sleep worse than the person's own recent nights carries lowe
+         test: delivered 0.082 (n 2) | not delivered 0.107 (n 3) | everyone with condition 0.071 (n 7)
+  6d2698 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Main sleep ending later than the person's usual carries lowe
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  88f7ba depth 2 | entered     | delivered 7/8 | validation mean 0.044 P(mu>0) 0.83 sigma 0.05 P(new>0) 0.741 | An hour of heart rate far above the day's own level, unusual
+         test: delivered -0.02 (n 1) | not delivered None (n 0) | everyone with condition 0.106 (n 5)
+  3bd296 depth 2 | entered     | delivered 7/8 | validation mean 0.098 P(mu>0) 0.964 sigma 0.04 P(new>0) 0.902 | Days of low estimated energy expenditure carry lower readine
+         test: delivered 0.172 (n 5) | not delivered 0.3 (n 1) | everyone with condition 0.137 (n 7)
+  a957d2 depth 2 | not entered | delivered 0/7 | validation mean -0.004 P(mu>0) 0.419 sigma 0.03 P(new>0) 0.459 | Longer time in bed for the day goes with lower readiness
+         test: delivered None (n 0) | not delivered 0.035 (n 4) | everyone with condition -0.058 (n 8)
+  325db6 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Days of unusually high resting heart rate carry lower readin
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.068 (n 5)
+  4fb570 depth 2 | entered     | delivered 6/8 | validation mean 0.077 P(mu>0) 0.902 sigma 0.04 P(new>0) 0.841 | Days more sedentary than this person's recent days carry low
+         test: delivered 0.176 (n 3) | not delivered -0.17 (n 2) | everyone with condition -0.008 (n 7)
+  dc522e depth 2 | not entered | delivered 0/5 | validation mean -0.03 P(mu>0) 0.243 sigma 0.05 P(new>0) 0.336 | Higher quiet-window heart-rate floor
+         test: delivered None (n 0) | not delivered 0.087 (n 2) | everyone with condition 0.058 (n 5)
+  6a80f9 depth 2 | entered     | delivered 6/8 | validation mean 0.11 P(mu>0) 0.971 sigma 0.06 P(new>0) 0.892 | Days of little recorded movement carry lower readiness
+         test: delivered 0.135 (n 4) | not delivered 0.278 (n 2) | everyone with condition 0.127 (n 7)
+  4c5690 depth 2 | entered     | delivered 7/10 | validation mean 0.033 P(mu>0) 0.738 sigma 0.04 P(new>0) 0.699 | Within low-peak-HR days, a narrower within-day heart-rate ex
+         test: delivered 0.049 (n 3) | not delivered 0.125 (n 2) | everyone with condition 0.08 (n 5)
+  0225f7 depth 2 | entered     | delivered 5/7 | validation mean 0.06 P(mu>0) 0.834 sigma 0.04 P(new>0) 0.779 | Within low-peak-HR days, the days with more recorded sedenta
+         test: delivered -0.095 (n 4) | not delivered -0.223 (n 2) | everyone with condition -0.111 (n 8)
+  6923db depth 2 | entered     | delivered 6/7 | validation mean 0.133 P(mu>0) 0.987 sigma 0.05 P(new>0) 0.937 | A narrower hourly heart-rate range on the day goes with lowe
+         test: delivered 0.032 (n 4) | not delivered None (n 0) | everyone with condition 0.057 (n 7)
+  421456 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Resting heart rate higher than usual
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.09 (n 7)
+  7cb243 depth 2 | entered     | delivered 3/6 | validation mean 0.014 P(mu>0) 0.579 sigma 0.07 P(new>0) 0.551 | Days with a narrow heart-rate spread across the hours carry 
+         test: delivered 0.208 (n 2) | not delivered None (n 0) | everyone with condition 0.18 (n 6)
+  d5ce9f depth 2 | entered     | delivered 9/12 | validation mean 0.06 P(mu>0) 0.925 sigma 0.06 P(new>0) 0.81 | Fewer steps on the day goes with lower readiness
+         test: delivered 0.208 (n 4) | not delivered None (n 0) | everyone with condition 0.21 (n 5)
+  24eb4b depth 2 | entered     | delivered 6/7 | validation mean 0.123 P(mu>0) 0.974 sigma 0.06 P(new>0) 0.902 | Very active minutes above the person's usual carry higher re
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  be366f depth 2 | not entered | delivered 0/8 | validation mean -0.005 P(mu>0) 0.41 sigma 0.03 P(new>0) 0.453 | Nights that began later than the person's usual carry lower 
+         test: delivered None (n 0) | not delivered 0.073 (n 5) | everyone with condition 0.047 (n 6)
+  2a4cd1 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Less continuous recent nights carry lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e0a7a9 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A late start (small morning share of steps) carries lower re
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.057 (n 6)
+  25f04c depth 2 | entered     | delivered 6/9 | validation mean 0.051 P(mu>0) 0.849 sigma 0.07 P(new>0) 0.728 | Sedentary minutes above the person's usual carry lower readi
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  785568 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Within low-peak-HR days, a night of lower sleep efficiency c
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.026 (n 8)
+  883c93 depth 2 | not entered | delivered 0/9 | validation mean -0.02 P(mu>0) 0.278 sigma 0.04 P(new>0) 0.364 | Resting heart rate above this person's own usual level
+         test: delivered None (n 0) | not delivered 0.121 (n 4) | everyone with condition 0.109 (n 7)
+  eeeca1 depth 2 | entered     | delivered 5/7 | validation mean 0.085 P(mu>0) 0.935 sigma 0.09 P(new>0) 0.799 | Vigorous-activity minutes above the person's own usual level
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  9524dd depth 2 | entered     | delivered 5/10 | validation mean 0.016 P(mu>0) 0.599 sigma 0.06 P(new>0) 0.581 | Nights with less time in bed than this person's recent night
+         test: delivered -0.084 (n 2) | not delivered 0.051 (n 4) | everyone with condition 0.006 (n 6)
+  56b2e4 depth 2 | entered     | delivered 6/8 | validation mean 0.069 P(mu>0) 0.897 sigma 0.05 P(new>0) 0.823 | Total steps on the day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d3a258 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | An elevated resting heart rate above the person's usual mark
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.084 (n 6)
+  6b135d depth 2 | not entered | delivered 0/9 | validation mean -0.046 P(mu>0) 0.172 sigma 0.05 P(new>0) 0.254 | Fragmented nights with a small deep-sleep share carry lower 
+         test: delivered None (n 0) | not delivered 0.013 (n 5) | everyone with condition -0.008 (n 6)
+  341554 depth 2 | entered     | delivered 5/5 | validation mean 0.1 P(mu>0) 0.941 sigma 0.04 P(new>0) 0.886 | A low ceiling of the day's hourly heart rate carries lower r
+         test: delivered 0.157 (n 5) | not delivered None (n 0) | everyone with condition 0.077 (n 8)
+  5f0707 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Less vigorous activity than usual
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.007 (n 7)
+  1afbcb depth 2 | entered     | delivered 3/7 | validation mean 0.03 P(mu>0) 0.695 sigma 0.04 P(new>0) 0.672 | Movement deferred out of the morning marks a lower-readiness
+         test: delivered -0.025 (n 2) | not delivered -0.066 (n 3) | everyone with condition 0.093 (n 9)
+  d2c914 depth 2 | not entered | delivered 0/9 | validation mean -0.008 P(mu>0) 0.383 sigma 0.04 P(new>0) 0.437 | Sleep efficiency below the person's own usual level goes wit
+         test: delivered None (n 0) | not delivered 0.077 (n 3) | everyone with condition -0.021 (n 5)
+  95f381 depth 2 | entered     | delivered 5/7 | validation mean 0.053 P(mu>0) 0.806 sigma 0.05 P(new>0) 0.756 | Sitting more of the day (high sedentary minutes) carries low
+         test: delivered -0.206 (n 3) | not delivered -0.192 (n 1) | everyone with condition -0.039 (n 10)
+  36355b depth 2 | entered     | delivered 5/10 | validation mean 0.03 P(mu>0) 0.741 sigma 0.06 P(new>0) 0.654 | Active days with more sedentary time carry lower readiness
+         test: delivered 0.054 (n 3) | not delivered 0.167 (n 1) | everyone with condition -0.028 (n 5)
+  c1d286 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Resting heart rate on the day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.079 (n 6)
+  987029 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with a higher resting heart rate than usual
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d121a4 depth 2 | entered     | delivered 5/6 | validation mean 0.079 P(mu>0) 0.903 sigma 0.04 P(new>0) 0.844 | Less REM sleep than the person's own recent usual carries lo
+         test: delivered 0.018 (n 3) | not delivered 0.129 (n 1) | everyone with condition -0.013 (n 6)
+  217f80 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Higher device resting heart rate carries lower readiness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d85ebb depth 2 | entered     | delivered 5/6 | validation mean 0.032 P(mu>0) 0.687 sigma 0.05 P(new>0) 0.651 | Less sleep than the person's own recent usual carries lower 
+         test: delivered 0.045 (n 3) | not delivered None (n 0) | everyone with condition -0.03 (n 6)
+  cbddf2 depth 2 | entered     | delivered 5/6 | validation mean 0.102 P(mu>0) 0.936 sigma 0.05 P(new>0) 0.881 | Days with fewer steps than usual
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  63b069 depth 2 | entered     | delivered 6/12 | validation mean 0.011 P(mu>0) 0.597 sigma 0.03 P(new>0) 0.583 | The day's quietest hour sitting above this person's recent h
+         test: delivered -0.029 (n 4) | not delivered -0.1 (n 1) | everyone with condition -0.007 (n 6)
+  test nested: {'participants_answered': 14, 'participants_total': 16, 'positive': 9, 'negative': 5, 'mean_excess_over_answered': 0.0389, 'mean_excess_over_all': 0.034, 'pooled_wins_ties_losses': [860, 662, 547], 'in_claim_accuracy': 0.576}
+  test flat: {'participants_answered': 14, 'participants_total': 16, 'positive': 8, 'negative': 6, 'mean_excess_over_answered': 0.0347, 'mean_excess_over_all': 0.0304, 'pooled_wins_ties_losses': [741, 595, 465], 'in_claim_accuracy': 0.577}
+== sweep (fitted cuts, nested reading on test)
+   T |      delivery | cards | answered | mean excess | pos/neg |            W/T/L |   acc | per entered card: delivered mean (n) vs not (n)
+ 0.0 | own_direction |    73 |       15 |     +0.0272 |  10/5   |  [682, 572, 458] | 0.565 | 57cfb8: +0.093 (6) vs +0.054 (4); 27cceb: +0.039 (11) vs None (0); 42a27d: +0.012 (9) vs -0.010 (1); 1621fd: -0.016 (3) vs -0.007 (4); f49f0d: +0.097 (9) vs -0.103 (1); 0476df: +0.060 (8) vs -0.155 (2); a198b2: +0.089 (5) vs None (0); 2867ef: +0.079 (4) vs +0.085 (6); 4b1d96: +0.102 (11) vs None (0); 4238a3: +0.070 (11) vs None (0); 03541d: +0.064 (5) vs +0.065 (1); 342c8a: None (0) vs None (0); 856cb4: +0.104 (1) vs +0.059 (3); 66e282: +0.037 (3) vs -0.225 (1); 49143a: +0.039 (4) vs None (0); 1b8917: None (0) vs None (0); 5d6ef5: +0.061 (4) vs +0.140 (3); a1e46e: None (0) vs None (0); daeff7: +0.114 (6) vs +0.303 (1); 7cff54: +0.005 (1) vs +0.072 (3); 318da3: -0.030 (3) vs +0.014 (2); 4a4129: -0.297 (2) vs -0.146 (2); b5fe80: +0.190 (3) vs -0.120 (1); 111ad9: -0.061 (3) vs +0.142 (3); ba6146: +0.075 (5) vs +0.177 (1); 10ec14: -0.070 (3) vs +0.009 (2); 04053a: -0.027 (5) vs +0.020 (3); 2db643: +0.129 (2) vs -0.087 (2); 532cb5: +0.131 (4) vs None (0); cbaacc: None (0) vs None (0); 727bd1: None (0) vs None (0); dba3d4: None (0) vs None (0); 5187de: None (0) vs -0.059 (3); 47414b: +0.060 (4) vs -0.014 (2); f7d55f: -0.076 (3) vs +0.035 (2); 6bdd55: +0.053 (6) vs None (0); 37c8d9: +0.028 (1) vs +0.108 (4); cb1074: +0.132 (2) vs +0.033 (2); 8f7f47: +0.048 (2) vs -0.010 (2); 4f0f34: +0.182 (3) vs None (0); ee9965: +0.031 (4) vs -0.035 (2); 31e74b: +0.145 (1) vs +0.125 (1); d0d292: +0.004 (2) vs +0.333 (1); 40a8db: +0.052 (4) vs +0.241 (1); 5fd837: -0.072 (4) vs +0.020 (4); aa945d: +0.092 (3) vs -0.083 (1); dd0062: +0.007 (5) vs None (0); 88f7ba: +0.153 (4) vs +0.000 (1); 4fb570: +0.076 (5) vs -0.300 (1); dc522e: None (0) vs None (0); 4c5690: +0.067 (3) vs +0.094 (2); 0225f7: +0.019 (3) vs -0.075 (5); 6923db: +0.102 (5) vs None (0); 7cb243: None (0) vs None (0); d5ce9f: None (0) vs None (0); 24eb4b: None (0) vs None (0); be366f: +0.063 (2) vs +0.098 (4); 25f04c: +0.203 (4) vs +0.045 (1); 785568: +0.047 (2) vs +0.021 (2); 883c93: +0.186 (3) vs +0.055 (4); eeeca1: +0.225 (5) vs None (0); 9524dd: -0.078 (1) vs +0.054 (4); 56b2e4: -0.001 (3) vs -0.023 (2); 6b135d: None (0) vs None (0); 341554: +0.036 (4) vs None (0); 5f0707: -0.049 (4) vs None (0); 1afbcb: -0.073 (2) vs +0.061 (3); d2c914: None (0) vs None (0); 36355b: +0.135 (5) vs +0.250 (1); d121a4: -0.027 (2) vs +0.075 (1); d85ebb: +0.147 (3) vs -0.244 (1); cbddf2: -0.069 (2) vs None (0); 63b069: -0.079 (6) vs -0.045 (2)
+ 0.0 |      everyone |    73 |       16 |     +0.0182 |   9/6   |  [496, 495, 338] | 0.559 | 57cfb8: +0.078 (10) vs None (0); 27cceb: +0.039 (11) vs None (0); 42a27d: +0.010 (10) vs None (0); 1621fd: -0.011 (7) vs None (0); f49f0d: +0.077 (10) vs None (0); 0476df: +0.017 (10) vs None (0); a198b2: +0.089 (5) vs None (0); 2867ef: +0.082 (10) vs None (0); 4b1d96: +0.102 (11) vs None (0); 4238a3: +0.070 (11) vs None (0); 03541d: +0.064 (6) vs None (0); 342c8a: None (0) vs None (0); 856cb4: +0.070 (4) vs None (0); 66e282: -0.029 (4) vs None (0); 49143a: +0.039 (4) vs None (0); 1b8917: None (0) vs None (0); 5d6ef5: +0.095 (7) vs None (0); a1e46e: None (0) vs None (0); daeff7: +0.141 (7) vs None (0); 7cff54: +0.055 (4) vs None (0); 318da3: -0.013 (5) vs None (0); 4a4129: -0.221 (4) vs None (0); b5fe80: +0.113 (4) vs None (0); 111ad9: +0.041 (6) vs None (0); ba6146: +0.092 (6) vs None (0); 10ec14: -0.038 (5) vs None (0); 04053a: -0.009 (8) vs None (0); 2db643: +0.021 (4) vs None (0); 532cb5: +0.131 (4) vs None (0); cbaacc: None (0) vs None (0); 727bd1: None (0) vs None (0); dba3d4: None (0) vs None (0); 5187de: -0.059 (3) vs None (0); 47414b: +0.035 (6) vs None (0); f7d55f: -0.032 (5) vs None (0); 6bdd55: +0.053 (6) vs None (0); 37c8d9: +0.092 (5) vs None (0); cb1074: +0.083 (4) vs None (0); 8f7f47: +0.019 (4) vs None (0); 4f0f34: +0.182 (3) vs None (0); ee9965: +0.009 (6) vs None (0); 31e74b: +0.135 (2) vs None (0); d0d292: +0.114 (3) vs None (0); 40a8db: +0.089 (5) vs None (0); 5fd837: -0.026 (8) vs None (0); aa945d: +0.048 (4) vs None (0); dd0062: +0.007 (5) vs None (0); 88f7ba: +0.123 (5) vs None (0); 4fb570: +0.013 (6) vs None (0); dc522e: None (0) vs None (0); 4c5690: +0.078 (5) vs None (0); 0225f7: -0.040 (8) vs None (0); 6923db: +0.102 (5) vs None (0); 7cb243: None (0) vs None (0); d5ce9f: None (0) vs None (0); 24eb4b: None (0) vs None (0); be366f: +0.086 (6) vs None (0); 25f04c: +0.171 (5) vs None (0); 785568: +0.034 (4) vs None (0); 883c93: +0.111 (7) vs None (0); eeeca1: +0.225 (5) vs None (0); 9524dd: +0.027 (5) vs None (0); 56b2e4: -0.010 (5) vs None (0); 6b135d: None (0) vs None (0); 341554: +0.036 (4) vs None (0); 5f0707: -0.049 (4) vs None (0); 1afbcb: +0.008 (5) vs None (0); d2c914: None (0) vs None (0); 36355b: +0.154 (6) vs None (0); d121a4: +0.007 (3) vs None (0); d85ebb: +0.049 (4) vs None (0); cbddf2: -0.069 (2) vs None (0); 63b069: -0.071 (8) vs None (0)
+ 0.5 | own_direction |    57 |       15 |     +0.0318 |  10/5   |  [773, 625, 503] | 0.571 | 57cfb8: +0.093 (6) vs +0.054 (4); 27cceb: +0.039 (11) vs None (0); 42a27d: +0.012 (9) vs -0.010 (1); 1621fd: -0.016 (3) vs -0.007 (4); f49f0d: +0.097 (9) vs -0.103 (1); 0476df: +0.060 (8) vs -0.155 (2); a198b2: +0.089 (5) vs None (0); 4b1d96: +0.102 (11) vs None (0); 4238a3: +0.070 (11) vs None (0); 03541d: +0.064 (5) vs +0.065 (1); 66e282: +0.037 (3) vs -0.225 (1); 49143a: +0.039 (4) vs None (0); 5d6ef5: +0.061 (4) vs +0.140 (3); a1e46e: None (0) vs None (0); daeff7: +0.114 (6) vs +0.303 (1); 318da3: -0.030 (3) vs +0.014 (2); b5fe80: +0.190 (3) vs -0.120 (1); 111ad9: -0.061 (3) vs +0.142 (3); ba6146: +0.075 (5) vs +0.177 (1); 10ec14: -0.070 (3) vs +0.009 (2); 04053a: -0.027 (5) vs +0.020 (3); 2db643: +0.129 (2) vs -0.087 (2); 532cb5: +0.131 (4) vs None (0); 727bd1: None (0) vs None (0); 47414b: +0.060 (4) vs -0.014 (2); f7d55f: -0.076 (3) vs +0.035 (2); 6bdd55: +0.053 (6) vs None (0); cb1074: +0.132 (2) vs +0.033 (2); 4f0f34: +0.182 (3) vs None (0); ee9965: +0.031 (4) vs -0.035 (2); 31e74b: +0.145 (1) vs +0.125 (1); d0d292: +0.004 (2) vs +0.333 (1); 40a8db: +0.052 (4) vs +0.241 (1); 5fd837: -0.072 (4) vs +0.020 (4); aa945d: +0.092 (3) vs -0.083 (1); dd0062: +0.007 (5) vs None (0); 88f7ba: +0.153 (4) vs +0.000 (1); 4fb570: +0.076 (5) vs -0.300 (1); 4c5690: +0.067 (3) vs +0.094 (2); 0225f7: +0.019 (3) vs -0.075 (5); 6923db: +0.102 (5) vs None (0); 7cb243: None (0) vs None (0); d5ce9f: None (0) vs None (0); 24eb4b: None (0) vs None (0); 25f04c: +0.203 (4) vs +0.045 (1); 785568: +0.047 (2) vs +0.021 (2); eeeca1: +0.225 (5) vs None (0); 9524dd: -0.078 (1) vs +0.054 (4); 56b2e4: -0.001 (3) vs -0.023 (2); 341554: +0.036 (4) vs None (0); 5f0707: -0.049 (4) vs None (0); d2c914: None (0) vs None (0); 36355b: +0.135 (5) vs +0.250 (1); d121a4: -0.027 (2) vs +0.075 (1); d85ebb: +0.147 (3) vs -0.244 (1); cbddf2: -0.069 (2) vs None (0); 63b069: -0.079 (6) vs -0.045 (2)
+ 0.5 |      everyone |    57 |       16 |     +0.0296 |   9/6   |  [698, 604, 407] | 0.585 | 57cfb8: +0.078 (10) vs None (0); 27cceb: +0.039 (11) vs None (0); 42a27d: +0.010 (10) vs None (0); 1621fd: -0.011 (7) vs None (0); f49f0d: +0.077 (10) vs None (0); 0476df: +0.017 (10) vs None (0); a198b2: +0.089 (5) vs None (0); 4b1d96: +0.102 (11) vs None (0); 4238a3: +0.070 (11) vs None (0); 03541d: +0.064 (6) vs None (0); 66e282: -0.029 (4) vs None (0); 49143a: +0.039 (4) vs None (0); 5d6ef5: +0.095 (7) vs None (0); a1e46e: None (0) vs None (0); daeff7: +0.141 (7) vs None (0); 318da3: -0.013 (5) vs None (0); b5fe80: +0.113 (4) vs None (0); 111ad9: +0.041 (6) vs None (0); ba6146: +0.092 (6) vs None (0); 10ec14: -0.038 (5) vs None (0); 04053a: -0.009 (8) vs None (0); 2db643: +0.021 (4) vs None (0); 532cb5: +0.131 (4) vs None (0); 727bd1: None (0) vs None (0); 47414b: +0.035 (6) vs None (0); f7d55f: -0.032 (5) vs None (0); 6bdd55: +0.053 (6) vs None (0); cb1074: +0.083 (4) vs None (0); 4f0f34: +0.182 (3) vs None (0); ee9965: +0.009 (6) vs None (0); 31e74b: +0.135 (2) vs None (0); d0d292: +0.114 (3) vs None (0); 40a8db: +0.089 (5) vs None (0); 5fd837: -0.026 (8) vs None (0); aa945d: +0.048 (4) vs None (0); dd0062: +0.007 (5) vs None (0); 88f7ba: +0.123 (5) vs None (0); 4fb570: +0.013 (6) vs None (0); 4c5690: +0.078 (5) vs None (0); 0225f7: -0.040 (8) vs None (0); 6923db: +0.102 (5) vs None (0); 7cb243: None (0) vs None (0); d5ce9f: None (0) vs None (0); 24eb4b: None (0) vs None (0); 25f04c: +0.171 (5) vs None (0); 785568: +0.034 (4) vs None (0); eeeca1: +0.225 (5) vs None (0); 9524dd: +0.027 (5) vs None (0); 56b2e4: -0.010 (5) vs None (0); 341554: +0.036 (4) vs None (0); 5f0707: -0.049 (4) vs None (0); d2c914: None (0) vs None (0); 36355b: +0.154 (6) vs None (0); d121a4: +0.007 (3) vs None (0); d85ebb: +0.049 (4) vs None (0); cbddf2: -0.069 (2) vs None (0); 63b069: -0.071 (8) vs None (0)
+ 0.6 | own_direction |    50 |       15 |     +0.0297 |  10/5   |  [801, 663, 548] | 0.563 | 57cfb8: +0.093 (6) vs +0.054 (4); 27cceb: +0.039 (11) vs None (0); 42a27d: +0.012 (9) vs -0.010 (1); 1621fd: -0.016 (3) vs -0.007 (4); f49f0d: +0.097 (9) vs -0.103 (1); 0476df: +0.060 (8) vs -0.155 (2); a198b2: +0.089 (5) vs None (0); 4b1d96: +0.102 (11) vs None (0); 4238a3: +0.070 (11) vs None (0); 03541d: +0.064 (5) vs +0.065 (1); 66e282: +0.037 (3) vs -0.225 (1); 49143a: +0.039 (4) vs None (0); 5d6ef5: +0.061 (4) vs +0.140 (3); a1e46e: None (0) vs None (0); daeff7: +0.114 (6) vs +0.303 (1); b5fe80: +0.190 (3) vs -0.120 (1); 111ad9: -0.061 (3) vs +0.142 (3); ba6146: +0.075 (5) vs +0.177 (1); 10ec14: -0.070 (3) vs +0.009 (2); 2db643: +0.129 (2) vs -0.087 (2); 532cb5: +0.131 (4) vs None (0); 727bd1: None (0) vs None (0); 47414b: +0.060 (4) vs -0.014 (2); 6bdd55: +0.053 (6) vs None (0); 4f0f34: +0.182 (3) vs None (0); ee9965: +0.031 (4) vs -0.035 (2); 31e74b: +0.145 (1) vs +0.125 (1); 40a8db: +0.052 (4) vs +0.241 (1); 5fd837: -0.072 (4) vs +0.020 (4); aa945d: +0.092 (3) vs -0.083 (1); dd0062: +0.007 (5) vs None (0); 88f7ba: +0.153 (4) vs +0.000 (1); 4fb570: +0.076 (5) vs -0.300 (1); 4c5690: +0.067 (3) vs +0.094 (2); 0225f7: +0.019 (3) vs -0.075 (5); 6923db: +0.102 (5) vs None (0); 7cb243: None (0) vs None (0); d5ce9f: None (0) vs None (0); 24eb4b: None (0) vs None (0); 25f04c: +0.203 (4) vs +0.045 (1); 785568: +0.047 (2) vs +0.021 (2); eeeca1: +0.225 (5) vs None (0); 9524dd: -0.078 (1) vs +0.054 (4); 56b2e4: -0.001 (3) vs -0.023 (2); 341554: +0.036 (4) vs None (0); 5f0707: -0.049 (4) vs None (0); d121a4: -0.027 (2) vs +0.075 (1); d85ebb: +0.147 (3) vs -0.244 (1); cbddf2: -0.069 (2) vs None (0); 63b069: -0.079 (6) vs -0.045 (2)
+ 0.6 |      everyone |    50 |       16 |     +0.0298 |   9/6   |  [741, 648, 450] | 0.579 | 57cfb8: +0.078 (10) vs None (0); 27cceb: +0.039 (11) vs None (0); 42a27d: +0.010 (10) vs None (0); 1621fd: -0.011 (7) vs None (0); f49f0d: +0.077 (10) vs None (0); 0476df: +0.017 (10) vs None (0); a198b2: +0.089 (5) vs None (0); 4b1d96: +0.102 (11) vs None (0); 4238a3: +0.070 (11) vs None (0); 03541d: +0.064 (6) vs None (0); 66e282: -0.029 (4) vs None (0); 49143a: +0.039 (4) vs None (0); 5d6ef5: +0.095 (7) vs None (0); a1e46e: None (0) vs None (0); daeff7: +0.141 (7) vs None (0); b5fe80: +0.113 (4) vs None (0); 111ad9: +0.041 (6) vs None (0); ba6146: +0.092 (6) vs None (0); 10ec14: -0.038 (5) vs None (0); 2db643: +0.021 (4) vs None (0); 532cb5: +0.131 (4) vs None (0); 727bd1: None (0) vs None (0); 47414b: +0.035 (6) vs None (0); 6bdd55: +0.053 (6) vs None (0); 4f0f34: +0.182 (3) vs None (0); ee9965: +0.009 (6) vs None (0); 31e74b: +0.135 (2) vs None (0); 40a8db: +0.089 (5) vs None (0); 5fd837: -0.026 (8) vs None (0); aa945d: +0.048 (4) vs None (0); dd0062: +0.007 (5) vs None (0); 88f7ba: +0.123 (5) vs None (0); 4fb570: +0.013 (6) vs None (0); 4c5690: +0.078 (5) vs None (0); 0225f7: -0.040 (8) vs None (0); 6923db: +0.102 (5) vs None (0); 7cb243: None (0) vs None (0); d5ce9f: None (0) vs None (0); 24eb4b: None (0) vs None (0); 25f04c: +0.171 (5) vs None (0); 785568: +0.034 (4) vs None (0); eeeca1: +0.225 (5) vs None (0); 9524dd: +0.027 (5) vs None (0); 56b2e4: -0.010 (5) vs None (0); 341554: +0.036 (4) vs None (0); 5f0707: -0.049 (4) vs None (0); d121a4: +0.007 (3) vs None (0); d85ebb: +0.049 (4) vs None (0); cbddf2: -0.069 (2) vs None (0); 63b069: -0.071 (8) vs None (0)
+ 0.7 | own_direction |    40 |       15 |     +0.0323 |  10/5   |  [863, 729, 579] | 0.565 | 57cfb8: +0.093 (6) vs +0.054 (4); 27cceb: +0.039 (11) vs None (0); 42a27d: +0.012 (9) vs -0.010 (1); f49f0d: +0.097 (9) vs -0.103 (1); 0476df: +0.060 (8) vs -0.155 (2); a198b2: +0.089 (5) vs None (0); 4b1d96: +0.102 (11) vs None (0); 4238a3: +0.070 (11) vs None (0); 03541d: +0.064 (5) vs +0.065 (1); 66e282: +0.037 (3) vs -0.225 (1); 49143a: +0.039 (4) vs None (0); 5d6ef5: +0.061 (4) vs +0.140 (3); a1e46e: None (0) vs None (0); daeff7: +0.114 (6) vs +0.303 (1); 111ad9: -0.061 (3) vs +0.142 (3); ba6146: +0.075 (5) vs +0.177 (1); 2db643: +0.129 (2) vs -0.087 (2); 532cb5: +0.131 (4) vs None (0); 727bd1: None (0) vs None (0); 47414b: +0.060 (4) vs -0.014 (2); 6bdd55: +0.053 (6) vs None (0); ee9965: +0.031 (4) vs -0.035 (2); 31e74b: +0.145 (1) vs +0.125 (1); 40a8db: +0.052 (4) vs +0.241 (1); aa945d: +0.092 (3) vs -0.083 (1); dd0062: +0.007 (5) vs None (0); 88f7ba: +0.153 (4) vs +0.000 (1); 4fb570: +0.076 (5) vs -0.300 (1); 6923db: +0.102 (5) vs None (0); d5ce9f: None (0) vs None (0); 24eb4b: None (0) vs None (0); 25f04c: +0.203 (4) vs +0.045 (1); 785568: +0.047 (2) vs +0.021 (2); eeeca1: +0.225 (5) vs None (0); 56b2e4: -0.001 (3) vs -0.023 (2); 341554: +0.036 (4) vs None (0); 5f0707: -0.049 (4) vs None (0); d121a4: -0.027 (2) vs +0.075 (1); cbddf2: -0.069 (2) vs None (0); 63b069: -0.079 (6) vs -0.045 (2)
+ 0.7 |      everyone |    40 |       16 |     +0.0333 |   9/6   |  [840, 714, 503] | 0.582 | 57cfb8: +0.078 (10) vs None (0); 27cceb: +0.039 (11) vs None (0); 42a27d: +0.010 (10) vs None (0); f49f0d: +0.077 (10) vs None (0); 0476df: +0.017 (10) vs None (0); a198b2: +0.089 (5) vs None (0); 4b1d96: +0.102 (11) vs None (0); 4238a3: +0.070 (11) vs None (0); 03541d: +0.064 (6) vs None (0); 66e282: -0.029 (4) vs None (0); 49143a: +0.039 (4) vs None (0); 5d6ef5: +0.095 (7) vs None (0); a1e46e: None (0) vs None (0); daeff7: +0.141 (7) vs None (0); 111ad9: +0.041 (6) vs None (0); ba6146: +0.092 (6) vs None (0); 2db643: +0.021 (4) vs None (0); 532cb5: +0.131 (4) vs None (0); 727bd1: None (0) vs None (0); 47414b: +0.035 (6) vs None (0); 6bdd55: +0.053 (6) vs None (0); ee9965: +0.009 (6) vs None (0); 31e74b: +0.135 (2) vs None (0); 40a8db: +0.089 (5) vs None (0); aa945d: +0.048 (4) vs None (0); dd0062: +0.007 (5) vs None (0); 88f7ba: +0.123 (5) vs None (0); 4fb570: +0.013 (6) vs None (0); 6923db: +0.102 (5) vs None (0); d5ce9f: None (0) vs None (0); 24eb4b: None (0) vs None (0); 25f04c: +0.171 (5) vs None (0); 785568: +0.034 (4) vs None (0); eeeca1: +0.225 (5) vs None (0); 56b2e4: -0.010 (5) vs None (0); 341554: +0.036 (4) vs None (0); 5f0707: -0.049 (4) vs None (0); d121a4: +0.007 (3) vs None (0); cbddf2: -0.069 (2) vs None (0); 63b069: -0.071 (8) vs None (0)
+ 0.8 | own_direction |    34 |       15 |     +0.0389 |  11/4   |  [923, 750, 598] | 0.572 | 57cfb8: +0.093 (6) vs +0.054 (4); 27cceb: +0.039 (11) vs None (0); 42a27d: +0.012 (9) vs -0.010 (1); f49f0d: +0.097 (9) vs -0.103 (1); 0476df: +0.060 (8) vs -0.155 (2); a198b2: +0.089 (5) vs None (0); 4b1d96: +0.102 (11) vs None (0); 4238a3: +0.070 (11) vs None (0); 03541d: +0.064 (5) vs +0.065 (1); 66e282: +0.037 (3) vs -0.225 (1); 49143a: +0.039 (4) vs None (0); 5d6ef5: +0.061 (4) vs +0.140 (3); a1e46e: None (0) vs None (0); daeff7: +0.114 (6) vs +0.303 (1); 111ad9: -0.061 (3) vs +0.142 (3); ba6146: +0.075 (5) vs +0.177 (1); 532cb5: +0.131 (4) vs None (0); 727bd1: None (0) vs None (0); 47414b: +0.060 (4) vs -0.014 (2); 6bdd55: +0.053 (6) vs None (0); ee9965: +0.031 (4) vs -0.035 (2); 31e74b: +0.145 (1) vs +0.125 (1); 40a8db: +0.052 (4) vs +0.241 (1); aa945d: +0.092 (3) vs -0.083 (1); dd0062: +0.007 (5) vs None (0); 88f7ba: +0.153 (4) vs +0.000 (1); 4fb570: +0.076 (5) vs -0.300 (1); 6923db: +0.102 (5) vs None (0); d5ce9f: None (0) vs None (0); eeeca1: +0.225 (5) vs None (0); 56b2e4: -0.001 (3) vs -0.023 (2); 341554: +0.036 (4) vs None (0); 5f0707: -0.049 (4) vs None (0); d121a4: -0.027 (2) vs +0.075 (1)
+ 0.8 |      everyone |    34 |       16 |     +0.0401 |  11/4   |  [902, 729, 527] | 0.587 | 57cfb8: +0.078 (10) vs None (0); 27cceb: +0.039 (11) vs None (0); 42a27d: +0.010 (10) vs None (0); f49f0d: +0.077 (10) vs None (0); 0476df: +0.017 (10) vs None (0); a198b2: +0.089 (5) vs None (0); 4b1d96: +0.102 (11) vs None (0); 4238a3: +0.070 (11) vs None (0); 03541d: +0.064 (6) vs None (0); 66e282: -0.029 (4) vs None (0); 49143a: +0.039 (4) vs None (0); 5d6ef5: +0.095 (7) vs None (0); a1e46e: None (0) vs None (0); daeff7: +0.141 (7) vs None (0); 111ad9: +0.041 (6) vs None (0); ba6146: +0.092 (6) vs None (0); 532cb5: +0.131 (4) vs None (0); 727bd1: None (0) vs None (0); 47414b: +0.035 (6) vs None (0); 6bdd55: +0.053 (6) vs None (0); ee9965: +0.009 (6) vs None (0); 31e74b: +0.135 (2) vs None (0); 40a8db: +0.089 (5) vs None (0); aa945d: +0.048 (4) vs None (0); dd0062: +0.007 (5) vs None (0); 88f7ba: +0.123 (5) vs None (0); 4fb570: +0.013 (6) vs None (0); 6923db: +0.102 (5) vs None (0); d5ce9f: None (0) vs None (0); eeeca1: +0.225 (5) vs None (0); 56b2e4: -0.010 (5) vs None (0); 341554: +0.036 (4) vs None (0); 5f0707: -0.049 (4) vs None (0); d121a4: +0.007 (3) vs None (0)
+ 0.9 | own_direction |    25 |       15 |     +0.0386 |  10/5   |  [928, 759, 580] | 0.577 | 57cfb8: +0.093 (6) vs +0.054 (4); 27cceb: +0.039 (11) vs None (0); 42a27d: +0.012 (9) vs -0.010 (1); f49f0d: +0.097 (9) vs -0.103 (1); 0476df: +0.060 (8) vs -0.155 (2); a198b2: +0.089 (5) vs None (0); 4b1d96: +0.102 (11) vs None (0); 4238a3: +0.070 (11) vs None (0); 03541d: +0.064 (5) vs +0.065 (1); 66e282: +0.037 (3) vs -0.225 (1); 49143a: +0.039 (4) vs None (0); a1e46e: None (0) vs None (0); daeff7: +0.114 (6) vs +0.303 (1); 532cb5: +0.131 (4) vs None (0); 727bd1: None (0) vs None (0); 6bdd55: +0.053 (6) vs None (0); 40a8db: +0.052 (4) vs +0.241 (1); 88f7ba: +0.153 (4) vs +0.000 (1); 4fb570: +0.076 (5) vs -0.300 (1); 6923db: +0.102 (5) vs None (0); d5ce9f: None (0) vs None (0); eeeca1: +0.225 (5) vs None (0); 341554: +0.036 (4) vs None (0); 5f0707: -0.049 (4) vs None (0); d121a4: -0.027 (2) vs +0.075 (1)
+ 0.9 |      everyone |    25 |       16 |     +0.0349 |   9/6   |  [913, 759, 562] | 0.579 | 57cfb8: +0.078 (10) vs None (0); 27cceb: +0.039 (11) vs None (0); 42a27d: +0.010 (10) vs None (0); f49f0d: +0.077 (10) vs None (0); 0476df: +0.017 (10) vs None (0); a198b2: +0.089 (5) vs None (0); 4b1d96: +0.102 (11) vs None (0); 4238a3: +0.070 (11) vs None (0); 03541d: +0.064 (6) vs None (0); 66e282: -0.029 (4) vs None (0); 49143a: +0.039 (4) vs None (0); a1e46e: None (0) vs None (0); daeff7: +0.141 (7) vs None (0); 532cb5: +0.131 (4) vs None (0); 727bd1: None (0) vs None (0); 6bdd55: +0.053 (6) vs None (0); 40a8db: +0.089 (5) vs None (0); 88f7ba: +0.123 (5) vs None (0); 4fb570: +0.013 (6) vs None (0); 6923db: +0.102 (5) vs None (0); d5ce9f: None (0) vs None (0); eeeca1: +0.225 (5) vs None (0); 341554: +0.036 (4) vs None (0); 5f0707: -0.049 (4) vs None (0); d121a4: +0.007 (3) vs None (0)
+exit 0 seconds 444

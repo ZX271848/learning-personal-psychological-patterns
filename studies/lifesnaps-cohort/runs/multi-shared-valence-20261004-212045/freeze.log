@@ -1,0 +1,241 @@
+== fitted cuts, entry threshold 0.5
+  546323 depth 1 | entered     | delivered 10/22 | validation mean 0.006 P(mu>0) 0.552 sigma 0.03 P(new>0) 0.546 | Days with more walking than the person's own recent week car
+         test: delivered -0.044 (n 8) | not delivered 0.017 (n 11) | everyone with condition -0.024 (n 22)
+  c79188 depth 1 | entered     | delivered 11/18 | validation mean 0.044 P(mu>0) 0.891 sigma 0.07 P(new>0) 0.729 | Weekend days carry less negative mood than weekdays
+         test: delivered 0.251 (n 8) | not delivered 0.052 (n 7) | everyone with condition 0.137 (n 18)
+  872bc1 depth 1 | not entered | delivered 0/14 | validation mean -0.014 P(mu>0) 0.285 sigma 0.04 P(new>0) 0.38 | Days with at least half an hour of at-least-moderate activit
+         test: delivered None (n 0) | not delivered 0.076 (n 12) | everyone with condition 0.051 (n 15)
+  66634a depth 1 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Tuesday carries more negative mood than the other six days
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  af7c30 depth 1 | not entered | delivered 0/9 | validation mean -0.011 P(mu>0) 0.379 sigma 0.04 P(new>0) 0.416 | Nights under six hours of sleep carry more negative mood
+         test: delivered None (n 0) | not delivered 0.108 (n 6) | everyone with condition 0.136 (n 10)
+  f267ec depth 1 | not entered | delivered 0/16 | validation mean -0.003 P(mu>0) 0.414 sigma 0.03 P(new>0) 0.462 | Days with more vigorous activity than the person's own recen
+         test: delivered None (n 0) | not delivered 0.028 (n 11) | everyone with condition 0.006 (n 18)
+  aa3331 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Centre of mass of the day's steps later than the person's ow
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  24c838 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Tuesday carries more negative mood than the other weekdays
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8360be depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Evening heart rate above the person's own recent evening nor
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c882a7 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night that is longer than the person's own recent we
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  5c224c depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | On an exercise day, a weekend day carries the less negative 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4d61cc depth 2 | entered     | delivered 11/18 | validation mean 0.052 P(mu>0) 0.918 sigma 0.07 P(new>0) 0.75 | Weekend days carry less negative mood than the remaining wee
+         test: delivered 0.254 (n 8) | not delivered 0.069 (n 7) | everyone with condition 0.147 (n 18)
+  217a86 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days carry a more positive check-in balance than wee
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  92b542 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On an exercise day, more afternoon steps than the person's o
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  3aa686 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights of five to six hours carry more negative mood than th
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d9e28b depth 2 | entered     | delivered 9/17 | validation mean 0.018 P(mu>0) 0.705 sigma 0.03 P(new>0) 0.646 | Days with more sedentary time than the person's own recent d
+         test: delivered -0.02 (n 8) | not delivered 0.018 (n 7) | everyone with condition -0.005 (n 23)
+  93677c depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days whose movement is concentrated at midday carry less neg
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d3f54c depth 2 | entered     | delivered 4/6 | validation mean 0.073 P(mu>0) 0.853 sigma 0.05 P(new>0) 0.797 | Days whose movement is concentrated in the evening carry mor
+         test: delivered -0.083 (n 1) | not delivered None (n 0) | everyone with condition -0.002 (n 5)
+  09d8c4 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Within above-usual walking days, days that reach the person'
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  02f117 depth 2 | not entered | delivered 0/12 | validation mean -0.007 P(mu>0) 0.369 sigma 0.03 P(new>0) 0.426 | Nights shorter than the cohort-typical night carry more nega
+         test: delivered None (n 0) | not delivered 0.196 (n 4) | everyone with condition 0.111 (n 9)
+  56f9f5 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Midday distance: a below-usual share of the day's walked dis
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  40e3b0 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Inside short nights, the working part of the week carries mo
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  21d828 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Within above-usual walking days, non-REM sleeping heart rate
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  1e38a6 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days after a night with deep sleep above the person'
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  23116a depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights shorter than the person's own recent week carry more 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e4805c depth 2 | entered     | delivered 4/8 | validation mean 0.005 P(mu>0) 0.517 sigma 0.04 P(new>0) 0.524 | Vigorous activity above the person's own recent week
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7d1b14 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days with fewer steps than the person's own recent w
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7bc5f6 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Within above-usual walking days, nights with more awake time
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  702ad3 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Days less active than the same weekday a week earlier carry 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  6159af depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Evening share of the day's steps above the person's own rece
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7c0c2f depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Within above-usual walking days, weekend days carry a more p
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  49d605 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with a higher resting heart rate than the person's own 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  db18e6 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Midday steps: a below-usual share of the day's steps in the 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  72d702 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights with a higher sleeping heart rate than the person's o
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  018658 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On an exercise day, more light activity than the person's ow
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d8c81e depth 2 | not entered | delivered 0/20 | validation mean 0.001 P(mu>0) 0.462 sigma 0.02 P(new>0) 0.491 | Days with less light activity than the person's own recent d
+         test: delivered None (n 0) | not delivered -0.054 (n 17) | everyone with condition -0.039 (n 21)
+  a002aa depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A night whose sleeping heart rate is above the person's own 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  3d289e depth 2 | entered     | delivered 2/7 | validation mean 0.003 P(mu>0) 0.502 sigma 0.06 P(new>0) 0.512 | Steps above the person's own recent week
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  3f5450 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with more deep sleep than the person's own 30-day av
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  78224b depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Mornings with a heart rate above the person's own recent mor
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  643f1b depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights with lower heart-rate variability than the person's o
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  550e9c depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekdays carry more negative mood than weekend days
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  55444f depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights with less light sleep than the person's own baseline 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  5b8cae depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Within above-usual walking days, mean heart rate above the p
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ce3b7e depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Midday calories: a below-usual share of the day's calories i
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  685169 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Nightly skin temperature above the person's own recent night
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  fd3174 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days whose movement is centred earlier in the day carry less
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  fb6307 depth 2 | entered     | delivered 6/9 | validation mean 0.031 P(mu>0) 0.769 sigma 0.04 P(new>0) 0.699 | Steps below the same weekday one week earlier
+         test: delivered -0.086 (n 4) | not delivered 0.25 (n 1) | everyone with condition -0.026 (n 10)
+  20c15d depth 2 | not entered | delivered 0/7 | validation mean -0.002 P(mu>0) 0.447 sigma 0.04 P(new>0) 0.477 | Mean heart rate above the person's own recent week
+         test: delivered None (n 0) | not delivered 0.0 (n 1) | everyone with condition 0.01 (n 6)
+  626421 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days carry less negative mood than weekdays
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8c1fcd depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with more REM sleep than the person's own 30-day ave
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  a74387 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with almost no movement in the small hours carry more n
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d9a482 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights shorter than the person's own recent nights carry mor
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  2effcd depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days with more sedentary time than the person's own 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  eb3fd4 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Resting heart rate above the person's own recent week carrie
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  test nested: {'participants_answered': 20, 'participants_total': 33, 'positive': 14, 'negative': 6, 'mean_excess_over_answered': 0.0339, 'mean_excess_over_all': 0.0206, 'pooled_wins_ties_losses': [294, 369, 158], 'in_claim_accuracy': 0.583}
+  test flat: {'participants_answered': 20, 'participants_total': 33, 'positive': 14, 'negative': 6, 'mean_excess_over_answered': 0.0331, 'mean_excess_over_all': 0.0201, 'pooled_wins_ties_losses': [294, 375, 161], 'in_claim_accuracy': 0.58}
+== fixed cuts, entry threshold 0.5
+  546323 depth 1 | entered     | delivered 10/22 | validation mean 0.006 P(mu>0) 0.552 sigma 0.03 P(new>0) 0.546 | Days with more walking than the person's own recent week car
+         test: delivered -0.044 (n 8) | not delivered 0.017 (n 11) | everyone with condition -0.024 (n 22)
+  c79188 depth 1 | entered     | delivered 11/18 | validation mean 0.044 P(mu>0) 0.891 sigma 0.07 P(new>0) 0.729 | Weekend days carry less negative mood than weekdays
+         test: delivered 0.251 (n 8) | not delivered 0.052 (n 7) | everyone with condition 0.137 (n 18)
+  872bc1 depth 1 | not entered | delivered 0/14 | validation mean -0.014 P(mu>0) 0.285 sigma 0.04 P(new>0) 0.38 | Days with at least half an hour of at-least-moderate activit
+         test: delivered None (n 0) | not delivered 0.076 (n 12) | everyone with condition 0.051 (n 15)
+  66634a depth 1 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Tuesday carries more negative mood than the other six days
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  af7c30 depth 1 | not entered | delivered 0/9 | validation mean -0.011 P(mu>0) 0.379 sigma 0.04 P(new>0) 0.416 | Nights under six hours of sleep carry more negative mood
+         test: delivered None (n 0) | not delivered 0.108 (n 6) | everyone with condition 0.136 (n 10)
+  f267ec depth 1 | not entered | delivered 0/16 | validation mean -0.003 P(mu>0) 0.414 sigma 0.03 P(new>0) 0.462 | Days with more vigorous activity than the person's own recen
+         test: delivered None (n 0) | not delivered 0.028 (n 11) | everyone with condition 0.006 (n 18)
+  aa3331 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Centre of mass of the day's steps later than the person's ow
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  24c838 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Tuesday carries more negative mood than the other weekdays
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8360be depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Evening heart rate above the person's own recent evening nor
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c882a7 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night that is longer than the person's own recent we
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  5c224c depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | On an exercise day, a weekend day carries the less negative 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4d61cc depth 2 | entered     | delivered 11/18 | validation mean 0.052 P(mu>0) 0.918 sigma 0.07 P(new>0) 0.75 | Weekend days carry less negative mood than the remaining wee
+         test: delivered 0.254 (n 8) | not delivered 0.069 (n 7) | everyone with condition 0.147 (n 18)
+  217a86 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days carry a more positive check-in balance than wee
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  92b542 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On an exercise day, more afternoon steps than the person's o
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  3aa686 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights of five to six hours carry more negative mood than th
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d9e28b depth 2 | entered     | delivered 9/17 | validation mean 0.018 P(mu>0) 0.705 sigma 0.03 P(new>0) 0.646 | Days with more sedentary time than the person's own recent d
+         test: delivered -0.02 (n 8) | not delivered 0.018 (n 7) | everyone with condition -0.005 (n 23)
+  93677c depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days whose movement is concentrated at midday carry less neg
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d3f54c depth 2 | entered     | delivered 4/6 | validation mean 0.073 P(mu>0) 0.853 sigma 0.05 P(new>0) 0.797 | Days whose movement is concentrated in the evening carry mor
+         test: delivered -0.083 (n 1) | not delivered None (n 0) | everyone with condition -0.002 (n 5)
+  09d8c4 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Within above-usual walking days, days that reach the person'
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  02f117 depth 2 | not entered | delivered 0/12 | validation mean -0.007 P(mu>0) 0.369 sigma 0.03 P(new>0) 0.426 | Nights shorter than the cohort-typical night carry more nega
+         test: delivered None (n 0) | not delivered 0.196 (n 4) | everyone with condition 0.111 (n 9)
+  56f9f5 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Midday distance: a below-usual share of the day's walked dis
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  40e3b0 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Inside short nights, the working part of the week carries mo
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  21d828 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Within above-usual walking days, non-REM sleeping heart rate
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  1e38a6 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days after a night with deep sleep above the person'
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  23116a depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights shorter than the person's own recent week carry more 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e4805c depth 2 | entered     | delivered 4/8 | validation mean 0.005 P(mu>0) 0.517 sigma 0.04 P(new>0) 0.524 | Vigorous activity above the person's own recent week
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7d1b14 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days with fewer steps than the person's own recent w
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7bc5f6 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Within above-usual walking days, nights with more awake time
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  702ad3 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Days less active than the same weekday a week earlier carry 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  6159af depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Evening share of the day's steps above the person's own rece
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7c0c2f depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Within above-usual walking days, weekend days carry a more p
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  49d605 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with a higher resting heart rate than the person's own 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  db18e6 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Midday steps: a below-usual share of the day's steps in the 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  72d702 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights with a higher sleeping heart rate than the person's o
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  018658 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On an exercise day, more light activity than the person's ow
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d8c81e depth 2 | not entered | delivered 0/20 | validation mean 0.001 P(mu>0) 0.462 sigma 0.02 P(new>0) 0.491 | Days with less light activity than the person's own recent d
+         test: delivered None (n 0) | not delivered -0.054 (n 17) | everyone with condition -0.039 (n 21)
+  a002aa depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A night whose sleeping heart rate is above the person's own 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  3d289e depth 2 | entered     | delivered 2/7 | validation mean 0.003 P(mu>0) 0.502 sigma 0.06 P(new>0) 0.512 | Steps above the person's own recent week
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  3f5450 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with more deep sleep than the person's own 30-day av
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  78224b depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Mornings with a heart rate above the person's own recent mor
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  643f1b depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights with lower heart-rate variability than the person's o
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  550e9c depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekdays carry more negative mood than weekend days
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  55444f depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights with less light sleep than the person's own baseline 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  5b8cae depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Within above-usual walking days, mean heart rate above the p
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ce3b7e depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Midday calories: a below-usual share of the day's calories i
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  685169 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Nightly skin temperature above the person's own recent night
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  fd3174 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days whose movement is centred earlier in the day carry less
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  fb6307 depth 2 | entered     | delivered 6/9 | validation mean 0.031 P(mu>0) 0.769 sigma 0.04 P(new>0) 0.699 | Steps below the same weekday one week earlier
+         test: delivered -0.086 (n 4) | not delivered 0.25 (n 1) | everyone with condition -0.026 (n 10)
+  20c15d depth 2 | not entered | delivered 0/7 | validation mean -0.002 P(mu>0) 0.447 sigma 0.04 P(new>0) 0.477 | Mean heart rate above the person's own recent week
+         test: delivered None (n 0) | not delivered 0.0 (n 1) | everyone with condition 0.01 (n 6)
+  626421 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days carry less negative mood than weekdays
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8c1fcd depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with more REM sleep than the person's own 30-day ave
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  a74387 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with almost no movement in the small hours carry more n
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d9a482 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights shorter than the person's own recent nights carry mor
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  2effcd depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days with more sedentary time than the person's own 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  eb3fd4 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Resting heart rate above the person's own recent week carrie
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  test nested: {'participants_answered': 20, 'participants_total': 33, 'positive': 14, 'negative': 6, 'mean_excess_over_answered': 0.0339, 'mean_excess_over_all': 0.0206, 'pooled_wins_ties_losses': [294, 369, 158], 'in_claim_accuracy': 0.583}
+  test flat: {'participants_answered': 20, 'participants_total': 33, 'positive': 14, 'negative': 6, 'mean_excess_over_answered': 0.0331, 'mean_excess_over_all': 0.0201, 'pooled_wins_ties_losses': [294, 375, 161], 'in_claim_accuracy': 0.58}
+== sweep (fitted cuts, nested reading on test)
+   T |      delivery | cards | answered | mean excess | pos/neg |            W/T/L |   acc | per entered card: delivered mean (n) vs not (n)
+ 0.0 | own_direction |    14 |       20 |     +0.0304 |  12/8   |  [307, 428, 191] | 0.563 | 546323: -0.044 (8) vs +0.017 (11); c79188: +0.251 (8) vs +0.052 (7); 872bc1: +0.015 (3) vs +0.097 (9); af7c30: +0.104 (2) vs +0.110 (4); f267ec: +0.019 (6) vs +0.038 (5); 4d61cc: +0.254 (8) vs +0.069 (7); d9e28b: -0.020 (8) vs +0.018 (7); d3f54c: -0.083 (1) vs None (0); 02f117: +0.207 (2) vs +0.186 (2); e4805c: None (0) vs None (0); d8c81e: -0.030 (9) vs -0.081 (8); 3d289e: None (0) vs None (0); fb6307: -0.086 (4) vs +0.250 (1); 20c15d: +0.000 (1) vs None (0)
+ 0.0 |      everyone |    14 |       26 |     +0.0261 |  14/9   |  [331, 545, 205] | 0.558 | 546323: -0.008 (19) vs None (0); c79188: +0.158 (15) vs None (0); 872bc1: +0.076 (12) vs None (0); af7c30: +0.108 (6) vs None (0); f267ec: +0.028 (11) vs None (0); 4d61cc: +0.168 (15) vs None (0); d9e28b: -0.002 (15) vs None (0); d3f54c: -0.083 (1) vs None (0); 02f117: +0.196 (4) vs None (0); e4805c: None (0) vs None (0); d8c81e: -0.054 (17) vs None (0); 3d289e: None (0) vs None (0); fb6307: -0.019 (5) vs None (0); 20c15d: +0.000 (1) vs None (0)
+ 0.5 | own_direction |     8 |       20 |     +0.0339 |  14/6   |  [294, 369, 158] | 0.583 | 546323: -0.044 (8) vs +0.017 (11); c79188: +0.251 (8) vs +0.052 (7); 4d61cc: +0.254 (8) vs +0.069 (7); d9e28b: -0.020 (8) vs +0.018 (7); d3f54c: -0.083 (1) vs None (0); e4805c: None (0) vs None (0); 3d289e: None (0) vs None (0); fb6307: -0.086 (4) vs +0.250 (1)
+ 0.5 |      everyone |     8 |       24 |     +0.0317 |  15/7   |  [359, 565, 207] | 0.567 | 546323: -0.008 (19) vs None (0); c79188: +0.158 (15) vs None (0); 4d61cc: +0.168 (15) vs None (0); d9e28b: -0.002 (15) vs None (0); d3f54c: -0.083 (1) vs None (0); e4805c: None (0) vs None (0); 3d289e: None (0) vs None (0); fb6307: -0.019 (5) vs None (0)
+ 0.6 | own_direction |     5 |       18 |     +0.0479 |  12/6   |  [271, 284, 112] | 0.619 | c79188: +0.251 (8) vs +0.052 (7); 4d61cc: +0.254 (8) vs +0.069 (7); d9e28b: -0.020 (8) vs +0.018 (7); d3f54c: -0.083 (1) vs None (0); fb6307: -0.086 (4) vs +0.250 (1)
+ 0.6 |      everyone |     5 |       23 |     +0.0460 |  15/6   |  [347, 455, 152] | 0.602 | c79188: +0.158 (15) vs None (0); 4d61cc: +0.168 (15) vs None (0); d9e28b: -0.002 (15) vs None (0); d3f54c: -0.083 (1) vs None (0); fb6307: -0.019 (5) vs None (0)
+ 0.7 | own_direction |     5 |       18 |     +0.0479 |  12/6   |  [271, 284, 112] | 0.619 | c79188: +0.251 (8) vs +0.052 (7); 4d61cc: +0.254 (8) vs +0.069 (7); d9e28b: -0.020 (8) vs +0.018 (7); d3f54c: -0.083 (1) vs None (0); fb6307: -0.086 (4) vs +0.250 (1)
+ 0.7 |      everyone |     5 |       23 |     +0.0460 |  15/6   |  [347, 455, 152] | 0.602 | c79188: +0.158 (15) vs None (0); 4d61cc: +0.168 (15) vs None (0); d9e28b: -0.002 (15) vs None (0); d3f54c: -0.083 (1) vs None (0); fb6307: -0.019 (5) vs None (0)
+ 0.8 | own_direction |     3 |       11 |     +0.0900 |  10/1   |   [208, 173, 39] | 0.701 | c79188: +0.251 (8) vs +0.052 (7); 4d61cc: +0.254 (8) vs +0.069 (7); d3f54c: -0.083 (1) vs None (0)
+ 0.8 |      everyone |     3 |       18 |     +0.0642 |  14/3   |   [274, 343, 73] | 0.646 | c79188: +0.158 (15) vs None (0); 4d61cc: +0.168 (15) vs None (0); d3f54c: -0.083 (1) vs None (0)
+ 0.9 | own_direction |     1 |       11 |     +0.0780 |  10/1   |   [175, 130, 25] | 0.727 | 4d61cc: +0.254 (8) vs +0.069 (7)
+ 0.9 |      everyone |     1 |       18 |     +0.0574 |  14/3   |   [235, 260, 52] | 0.667 | 4d61cc: +0.168 (15) vs None (0)
+exit 0 seconds 89

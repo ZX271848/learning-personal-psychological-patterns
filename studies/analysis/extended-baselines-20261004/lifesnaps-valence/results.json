@@ -1,0 +1,139 @@
+{
+  "dataset": "lifesnaps",
+  "target": "valence",
+  "results": [
+    {
+      "method": "ridge",
+      "objective": "regression",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 18,
+      "negative": 12,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.5321761230711414,
+      "pooled_in_claim_accuracy": 0.5463133640552995,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.03227927746644323,
+      "pooled_wins_ties_losses": [
+        639,
+        1093,
+        438
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.5378364161570118,
+      "macro_mae": 0.6255309257699009
+    },
+    {
+      "method": "hierarchical_ridge",
+      "objective": "regression",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 21,
+      "negative": 10,
+      "zero_answered": 2,
+      "macro_in_claim_accuracy": 0.5229049830302291,
+      "pooled_in_claim_accuracy": 0.5283410138248847,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.022816186586240062,
+      "pooled_wins_ties_losses": [
+        600,
+        1093,
+        477
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.5322888413623754,
+      "macro_mae": 0.6159813976910479
+    },
+    {
+      "method": "apfl",
+      "objective": "regression",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 17,
+      "negative": 12,
+      "zero_answered": 4,
+      "macro_in_claim_accuracy": 0.5031306746125209,
+      "pooled_in_claim_accuracy": 0.4990787655458314,
+      "pair_coverage": 0.9949587534372135,
+      "macro_pair_coverage": 0.9943844034753125,
+      "mean_excess_over_all": 0.0033903608769918912,
+      "pooled_wins_ties_losses": [
+        537,
+        1093,
+        541
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.5249784192193209,
+      "macro_mae": 0.6095225287073663
+    },
+    {
+      "method": "ridge",
+      "objective": "pairwise",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 20,
+      "negative": 10,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.5299334048278601,
+      "pooled_in_claim_accuracy": 0.5347926267281106,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.029641085790818412,
+      "pooled_wins_ties_losses": [
+        614,
+        1093,
+        463
+      ],
+      "possible_pairs": 2182
+    },
+    {
+      "method": "hierarchical_ridge",
+      "objective": "pairwise",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 21,
+      "negative": 10,
+      "zero_answered": 2,
+      "macro_in_claim_accuracy": 0.5316006480515347,
+      "pooled_in_claim_accuracy": 0.537557603686636,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.03131855270892704,
+      "pooled_wins_ties_losses": [
+        620,
+        1093,
+        457
+      ],
+      "possible_pairs": 2182
+    },
+    {
+      "method": "apfl",
+      "objective": "pairwise",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 15,
+      "negative": 15,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.48836116219313513,
+      "pooled_in_claim_accuracy": 0.5006912442396313,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": -0.011494788633826069,
+      "pooled_wins_ties_losses": [
+        540,
+        1093,
+        537
+      ],
+      "possible_pairs": 2182
+    }
+  ],
+  "seconds": 12.848192000063136,
+  "test_label_sha256": "e3f39213a502e75a91fbf40a1fe81416bd0811285935d73f14b4696682900fdb",
+  "test_matrix_sha256": "f032f0aef6d3a8527fc13a4836ca86492dcd79a7ee115e9151d9ee116b7dc06a",
+  "checks": {
+    "source_CART_unchanged": true,
+    "test_labels_match_CART": true
+  }
+}

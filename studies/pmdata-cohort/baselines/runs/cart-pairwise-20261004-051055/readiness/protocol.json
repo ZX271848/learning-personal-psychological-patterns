@@ -1,0 +1,60 @@
+{
+  "created_utc": "2026-10-04T03:11:22.588423+00:00",
+  "target": "readiness",
+  "model": "pooled CART binary classifier on same-person day pairs, gini criterion",
+  "source_run": "C:\\Users\\zimux\\Documents\\ChatGPT\\AGENT！\\psych-agent\\studies\\pmdata-cohort\\baselines\\runs\\cart-conventional-20261004-044712\\readiness",
+  "source_model_sha256": "87e146ed09e37d82679d7a986082299c78d7fe1275c197e1369f80fbad6f4178",
+  "source_split_sha256": "20bf8bc194adaeefc2eae7d082f8734e73bf3f0acaa8cdf658d3f602b438da18",
+  "source_hashes": {
+    "harness\\psych_agent\\tree_data.py": "af489992c99637d6161dee4d68f2c41991153473d0aca8db444d4bb356a9026a",
+    "harness\\psych_agent\\pmdata.py": "04fef8d3784d582ad7dbf9175f4396c0b6bc85e93ef5c185f3daf33dd0234836",
+    "harness\\psych_agent\\data.py": "b35c72f50c18b5b5677fdb5eac2474d2a779d6de9e7e2a18704566f42dae78e0",
+    "harness\\targets.py": "b870fefe2195a3001f105fd003ac40e8fe543758d7ef6061f69a48abdca6232b",
+    "data\\manifest.json": "0c10abcd7cbbc4de8a34ea0c440340518f8cfc0a461470a99d2c8f16efea5363",
+    "data\\outcomes\\wellness.jsonl": "f4502de7f30c5e6857c9cf368b6c5a273ba69911ec3b06cd595d2d5551d538db"
+  },
+  "preprocessing": "Reuse exactly the frozen conventional 87-column encoder; no refit or feature change.",
+  "pair_inputs": "[87 features of A, 87 features of B, 87 A-minus-B differences] = 261 columns",
+  "train_pairs": "All unordered pairs of different-label training days within a person; add both orders. y=1 when A original score > B, meaning A is better. Training ties omitted.",
+  "weights": "Each participant with informative training pairs has total weight 1, equally distributed over ordered pairs; no class balancing beyond reverse augmentation.",
+  "partitions": "Reuse chronological day splits BEFORE pairing. No cross-person or cross-partition pairs.",
+  "grid": {
+    "max_depth": [
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    "min_weight_fraction_leaf": [
+      0.01,
+      0.02,
+      0.04
+    ],
+    "signed_score_abstention_margin": [
+      0.0,
+      0.1,
+      0.2,
+      0.4
+    ],
+    "all_abstain_candidate": true
+  },
+  "leaf_support": "A fixed fraction of equal-person training weight, rather than transferring a raw day-count cutoff to many dependent pairs.",
+  "prediction": "s(A,B)=p_tree(A>B)-p_tree(B>A); choose sign(s) when abs(s)>margin+1e-12, otherwise abstain. q=(s+1)/2 is symmetrized classifier output, not a calibrated posterior.",
+  "selection": "Maximize mean all-pair excess across all validation participants, with abstainers contributing zero. Tie: fewer leaves, shallower depth, larger leaf weight fraction, larger abstention margin.",
+  "test": "All within-person test pairs including true ties (half credit). No individual delivery gate, test tuning, or direction flip. No post-validation refit.",
+  "dependency": "Pairs sharing days are dependent; pair count is not independent evidence count. No pair-level significance claims.",
+  "temporal_scope": "Retrospective same-source-date D only (including source-attributed prior-night sleep). No D-1..D-7 features. Full D may follow questionnaire response; not report-time forecasting.",
+  "comparison_limit": "Day features/preprocessing/splits shared with conventional CART. Changes pair representation, learning loss, leaf-weight constraint and validation objective; not a pure loss-only ablation. Pair decisions need not yield a transitive global day ranking.",
+  "seed": 1729,
+  "cpu": {
+    "affinity_mask": 1,
+    "numerical_threads": 1
+  },
+  "sklearn_version": "1.8.0",
+  "numpy_version": "2.5.3",
+  "model_api_calls": 0,
+  "script_sha256": "705c8efdc63e461ea8c756d1b87c3a250060849e2b505fac1e847561ac9d7b30",
+  "feature_module_sha256": "f807ec6479c0bd23e1090b764418496c9a0951ba522d7520d8db1e246535dbd3",
+  "shared_helpers_sha256": "3b53dd8acd92a6b706328eecd63cc15d3fd976fe4d41b9b0f70258d23b2c3d3b"
+}

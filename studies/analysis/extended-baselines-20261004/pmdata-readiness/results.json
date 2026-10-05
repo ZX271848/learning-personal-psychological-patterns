@@ -1,0 +1,139 @@
+{
+  "dataset": "pmdata",
+  "target": "readiness",
+  "results": [
+    {
+      "method": "ridge",
+      "objective": "regression",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 8,
+      "negative": 7,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5528756798807408,
+      "pooled_in_claim_accuracy": 0.5638681431882565,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.052749369409602814,
+      "pooled_wins_ties_losses": [
+        1547,
+        1285,
+        1051
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 3.2401217228875945,
+      "macro_mae": 1.3457680626009485
+    },
+    {
+      "method": "hierarchical_ridge",
+      "objective": "regression",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 10,
+      "negative": 5,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5346902717779366,
+      "pooled_in_claim_accuracy": 0.5342518671130569,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.034500806071229496,
+      "pooled_wins_ties_losses": [
+        1432,
+        1285,
+        1166
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 2.6249489922709444,
+      "macro_mae": 1.2371036038362
+    },
+    {
+      "method": "apfl",
+      "objective": "regression",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 7,
+      "negative": 8,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5346184586183886,
+      "pooled_in_claim_accuracy": 0.5339943342776204,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.03442899291168147,
+      "pooled_wins_ties_losses": [
+        1431,
+        1285,
+        1167
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 25.967974026730396,
+      "macro_mae": 1.5777018890795542
+    },
+    {
+      "method": "ridge",
+      "objective": "pairwise",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 10,
+      "negative": 5,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5534287104304019,
+      "pooled_in_claim_accuracy": 0.5607777491630183,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.053302399959263815,
+      "pooled_wins_ties_losses": [
+        1535,
+        1285,
+        1063
+      ],
+      "possible_pairs": 3887
+    },
+    {
+      "method": "hierarchical_ridge",
+      "objective": "pairwise",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 10,
+      "negative": 5,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5578829991369525,
+      "pooled_in_claim_accuracy": 0.5651558073654391,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.05785142151916799,
+      "pooled_wins_ties_losses": [
+        1552,
+        1285,
+        1046
+      ],
+      "possible_pairs": 3887
+    },
+    {
+      "method": "apfl",
+      "objective": "pairwise",
+      "participants_total": 16,
+      "participants_answered": 15,
+      "positive": 10,
+      "negative": 4,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5575009139144758,
+      "pooled_in_claim_accuracy": 0.5569355288864081,
+      "pair_coverage": 0.9217905839979419,
+      "macro_pair_coverage": 0.9347527472527473,
+      "mean_excess_over_all": 0.05378079632368292,
+      "pooled_wins_ties_losses": [
+        1409,
+        1173,
+        1001
+      ],
+      "possible_pairs": 3887
+    }
+  ],
+  "seconds": 11.026047399966046,
+  "test_label_sha256": "c886340273003f44fc683f87ca3ca2f2bbb77b5f95fc77fbd9ede98f33d0ab10",
+  "test_matrix_sha256": "42bb4ebee16af55bb6ad09a42b6bb3bd7bae82f051bf49dd81013a40714686b8",
+  "checks": {
+    "source_CART_unchanged": true,
+    "test_labels_match_CART": true
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "participant_target_sets": 48,
+  "test_pairs": 11661,
+  "independent_pair_counts_match": true,
+  "frozen_hashes_unchanged": true
+}

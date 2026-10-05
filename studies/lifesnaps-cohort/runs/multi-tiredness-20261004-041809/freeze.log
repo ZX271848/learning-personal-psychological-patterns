@@ -1,0 +1,489 @@
+== fitted cuts, entry threshold 0.5
+  ad4722 depth 1 | not entered | delivered 0/8 | validation mean -0.003 P(mu>0) 0.446 sigma 0.04 P(new>0) 0.474 | A three-night run of shorter sleep than usual goes with tire
+         test: delivered None (n 0) | not delivered 0.116 (n 5) | everyone with condition 0.04 (n 11)
+  619db4 depth 1 | entered     | delivered 4/6 | validation mean 0.093 P(mu>0) 0.929 sigma 0.05 P(new>0) 0.87 | Nights with a higher heart rate during non-REM sleep go with
+         test: delivered 0.005 (n 3) | not delivered None (n 0) | everyone with condition 0.05 (n 7)
+  775af9 depth 1 | entered     | delivered 10/16 | validation mean 0.016 P(mu>0) 0.718 sigma 0.02 P(new>0) 0.656 | Days with more steps than the person usually takes go with t
+         test: delivered -0.003 (n 8) | not delivered 0.089 (n 4) | everyone with condition 0.015 (n 19)
+  fc6e09 depth 1 | entered     | delivered 10/14 | validation mean 0.06 P(mu>0) 0.935 sigma 0.04 P(new>0) 0.858 | Nights with less deep sleep than the person's own average go
+         test: delivered 0.081 (n 8) | not delivered -0.067 (n 3) | everyone with condition 0.023 (n 18)
+  482231 depth 1 | not entered | delivered 0/16 | validation mean -0.003 P(mu>0) 0.397 sigma 0.02 P(new>0) 0.447 | A night shorter than the person's recent week goes with tire
+         test: delivered None (n 0) | not delivered -0.024 (n 9) | everyone with condition -0.022 (n 15)
+  1efb7b depth 1 | not entered | delivered 0/19 | validation mean -0.015 P(mu>0) 0.205 sigma 0.03 P(new>0) 0.34 | Days after a more active previous day go with tiredness
+         test: delivered None (n 0) | not delivered 0.012 (n 15) | everyone with condition 0.033 (n 18)
+  e38722 depth 1 | entered     | delivered 9/16 | validation mean 0.02 P(mu>0) 0.754 sigma 0.03 P(new>0) 0.695 | A night shorter than the person's own usual sleep goes with 
+         test: delivered 0.078 (n 5) | not delivered -0.09 (n 3) | everyone with condition 0.034 (n 17)
+  3f6599 depth 1 | not entered | delivered 0/18 | validation mean -0.018 P(mu>0) 0.281 sigma 0.07 P(new>0) 0.393 | Weekend days carry less tiredness than weekdays
+         test: delivered None (n 0) | not delivered 0.063 (n 15) | everyone with condition 0.08 (n 18)
+  f25d29 depth 1 | not entered | delivered 0/9 | validation mean -0.029 P(mu>0) 0.264 sigma 0.07 P(new>0) 0.347 | Warmer nights than the person's usual go with tiredness
+         test: delivered None (n 0) | not delivered -0.086 (n 5) | everyone with condition -0.024 (n 13)
+  78a9c6 depth 1 | entered     | delivered 10/19 | validation mean 0.023 P(mu>0) 0.816 sigma 0.03 P(new>0) 0.715 | Days with higher energy expenditure go with tiredness
+         test: delivered 0.029 (n 8) | not delivered 0.022 (n 5) | everyone with condition 0.001 (n 18)
+  b1791d depth 1 | not entered | delivered 0/16 | validation mean -0.004 P(mu>0) 0.4 sigma 0.02 P(new>0) 0.453 | Nights with less REM sleep than the person's own average go 
+         test: delivered None (n 0) | not delivered 0.012 (n 7) | everyone with condition -0.017 (n 11)
+  630b32 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | More walking over the recent three days goes with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ee2fa3 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Last night shorter than the person's usual night
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e5e441 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days after a shorter night in bed carry more tiredne
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4fcbd2 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A resting heart rate above the person's usual carries tiredn
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  9e6323 depth 2 | not entered | delivered 0/5 | validation mean -0.04 P(mu>0) 0.266 sigma 0.05 P(new>0) 0.323 | REM sleep in the person's lower range on a warm night
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4be0c7 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Unrefreshing night (low sleep efficiency)
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.037 (n 6)
+  1ae062 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with less deep sleep than the person's own 30-day av
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  3cd1f1 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Warmer nights go with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  5455ec depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights shorter than the person's usual carry tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  bd66ec depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A warmer deep night in a short-sleep run goes with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  92b1db depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with lower heart-rate variability (RMSSD)
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  12b9c4 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A recent week richer in sleep than the person's own usual we
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  83c8a6 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | On cool nights, a night slept less efficiently than usual go
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  14dc77 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On a few-step day, movement concentrated in the early hours 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d44bde depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights less efficient than the person's own recent week go w
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  fd034e depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | On cool nights, cooler evenings go with tiredness (associati
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  2be643 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights whose blood oxygen is below the person's own usual go
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e0b35e depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A physically quiet afternoon
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.002 (n 6)
+  6257f6 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Previous days busier than the person's usual go with tiredne
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  63008e depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | More steps than the person's own usual day goes with tiredne
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7096db depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights shorter than the person's own recent week go with tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  35716d depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A REM share below the person's own usual goes with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  853786 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekdays versus weekend days
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  cafcf0 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights shorter than the person's recent usual carry next-day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7b8b7e depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A night at or above the person's usual amount that also carr
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8d7824 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | After a previous day whose movement ran late, a few-step day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  9412d9 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Days of higher mean heart rate carry tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4545f7 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On a few-step day, movement starting earlier than this perso
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  2ff978 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A larger share of the day above the resting heart-rate zone 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4bf595 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Less efficient nights go with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  dcae36 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | More minutes awake in the night goes with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  37b34c depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights with less deep sleep than the person's own norm go wi
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f08195 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A night at or above the person's usual amount that carries a
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  b84bf9 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | High-step days preceded by more days above the person's usua
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  98869c depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days after a higher step count go with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  0f7182 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights with more wake than the person's own 30-day wake aver
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  2b2ea6 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A more wakeful night before the day goes with tiredness in a
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  54e355 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A compressed day of skin-temperature excursion, on cool nigh
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e5fa38 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | More energy expended over the recent three days goes with ti
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  18b14e depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights whose skin temperature is above the person's own rece
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8255a0 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | A night shorter than the person's usual night carries tiredn
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.037 (n 8)
+  854f8a depth 2 | entered     | delivered 4/7 | validation mean 0.057 P(mu>0) 0.816 sigma 0.05 P(new>0) 0.765 | Less REM sleep than the person's own average carries tiredne
+         test: delivered 0.175 (n 1) | not delivered 0.208 (n 1) | everyone with condition 0.035 (n 6)
+  cf174b depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | An also-active day two days before carries tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c309ea depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights with a larger share spent awake go with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  532b65 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On a few-step day, the day's movement sitting earlier than u
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d1a653 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with fewer hours at the person's own quiet heart rate c
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  966463 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Less sleep than usual over the last three nights carries tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  96acee depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night that is broken by wakefulness carries more tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  68c108 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days after a shorter-than-usual night carry more tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  1c5b93 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | The day after an unusually active day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  511f67 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Vigorous activity yesterday goes with tiredness in a short-s
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  9ca9fc depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Recent inactivity: more sedentary minutes in the three days 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  903151 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A night shorter than usual after the active day carries tire
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d652b5 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with more light-activity minutes than the person's rece
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ec4170 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Recent vigorous exercise: more very-active minutes in the th
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  a10dbb depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights more fragmented than the person's recent week go with
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  bb2b70 depth 2 | not entered | delivered 0/8 | validation mean -0.031 P(mu>0) 0.26 sigma 0.04 P(new>0) 0.324 | Less sitting than usual yesterday carries tiredness today
+         test: delivered None (n 0) | not delivered -0.036 (n 3) | everyone with condition -0.067 (n 9)
+  fcd41d depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A day of low average heart rate
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  a87336 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Busier-than-recent weekend days carry more tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  3a33c6 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Days the person moved more than their recent usual carry tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  64ec14 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night after three days of unusual vigorous activity 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  2ba780 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A morning heart rate above the person's own usual goes with 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  6f5a28 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights warmer than the person's recent usual carry next-day 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ff168a depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Days of higher resting heart rate carry tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c61794 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A warmer night (source nightly summary) goes with tiredness 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  5e0d39 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night with more wake than this person's own usual go
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  46e393 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | An unstable week of sleep quality: a larger swing in sleep e
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e75f76 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A few-step day after several nights below this person's usua
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4c44dd depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | On nights with at least-normal REM, more light sleep than us
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7a352d depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On days whose night had at least-normal REM, more steps than
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  cf2f53 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | High-step days that follow an unusually heavy three-day step
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  055d57 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights when heart rate runs above the person's own usual lev
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ed465d depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A night at or above the person's usual amount that carries a
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  30745e depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night that follows a more active day than this perso
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f54e6f depth 2 | not entered | delivered 0/5 | validation mean -0.006 P(mu>0) 0.45 sigma 0.04 P(new>0) 0.47 | Inside high-step days, a day that falls at or below the pers
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c96c98 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Inside nights at or above the person's usual amount, a prece
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d39bde depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days the device attributes more energy expenditure than the 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d929d0 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night after an unusually active three-day stretch ca
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  1714b1 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Consolidated sleep over the recent five nights goes with les
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  9c8d19 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights warmer than the person's recent nights go with tiredn
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d319a3 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Deep sleep in the person's lower range on a warm night
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.051 (n 5)
+  f0b71c depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Inside nights at or above the person's usual amount, a day o
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  471325 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | More walking than usual yesterday carries tiredness today
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.04 (n 10)
+  967f64 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Three nights of net below-usual sleep
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e49da6 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A low-expenditure day spent in many completely still hours
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  472008 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Restorative sleep in the person's lower range on a warm nigh
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.052 (n 5)
+  db27ab depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night with more wake during it goes with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  84aba3 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights with less REM sleep than the person's own norm go wit
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8f5707 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A longer week of sleep on the well-slept side goes with tire
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  2f3717 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | On nights with at least-normal REM, sleeping less than the p
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  93eb30 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A high-load week behind the day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d06e86 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | More movement over the two days before goes with tiredness i
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  9c7564 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with more sedentary minutes carry tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  32dfe5 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days after more time lying awake in bed carry less t
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d19570 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A more broken night than the person's own norm goes with tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  9796fa depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days with less sitting carry more tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d67135 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A night shorter than usual before the active day carries tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f06deb depth 2 | not entered | delivered 0/5 | validation mean -0.008 P(mu>0) 0.392 sigma 0.04 P(new>0) 0.442 | A heavier two-day step load than usual carries tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ecf55d depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | More night-time wakefulness over the recent five nights goes
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  323899 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night on a day with a larger skin-temperature swing 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7ce035 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Less deep sleep than the person's own average carries tiredn
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.092 (n 5)
+  6fd163 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Recent walking load: more steps in the two to three days bef
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  2d079a depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night after three preceding nights that together fel
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ac360f depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On nights with at least-normal REM, deep sleep below the per
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.011 (n 7)
+  bab52b depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A more broken night inside the short-sleep run goes with tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  269425 depth 3 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Inside heavy-load high-step days, nights shorter than the pe
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  test nested: {'participants_answered': 19, 'participants_total': 33, 'positive': 10, 'negative': 6, 'mean_excess_over_answered': 0.0104, 'mean_excess_over_all': 0.006, 'pooled_wins_ties_losses': [142, 415, 121], 'in_claim_accuracy': 0.515}
+  test flat: {'participants_answered': 19, 'participants_total': 33, 'positive': 10, 'negative': 6, 'mean_excess_over_answered': 0.0104, 'mean_excess_over_all': 0.006, 'pooled_wins_ties_losses': [142, 415, 121], 'in_claim_accuracy': 0.515}
+== fixed cuts, entry threshold 0.5
+  ad4722 depth 1 | entered     | delivered 3/7 | validation mean 0.011 P(mu>0) 0.592 sigma 0.03 P(new>0) 0.576 | A three-night run of shorter sleep than usual goes with tire
+         test: delivered -0.025 (n 1) | not delivered 0.146 (n 3) | everyone with condition 0.087 (n 12)
+  619db4 depth 1 | entered     | delivered 6/8 | validation mean 0.084 P(mu>0) 0.95 sigma 0.04 P(new>0) 0.89 | Nights with a higher heart rate during non-REM sleep go with
+         test: delivered 0.028 (n 4) | not delivered 0.129 (n 1) | everyone with condition 0.061 (n 6)
+  775af9 depth 1 | entered     | delivered 12/19 | validation mean 0.025 P(mu>0) 0.829 sigma 0.03 P(new>0) 0.717 | Days with more steps than the person usually takes go with t
+         test: delivered 0.002 (n 9) | not delivered -0.011 (n 3) | everyone with condition -0.003 (n 16)
+  fc6e09 depth 1 | entered     | delivered 9/18 | validation mean 0.026 P(mu>0) 0.761 sigma 0.04 P(new>0) 0.703 | Nights with less deep sleep than the person's own average go
+         test: delivered 0.106 (n 7) | not delivered -0.043 (n 7) | everyone with condition 0.031 (n 19)
+  482231 depth 1 | entered     | delivered 14/22 | validation mean 0.033 P(mu>0) 0.909 sigma 0.03 P(new>0) 0.818 | A night shorter than the person's recent week goes with tire
+         test: delivered 0.045 (n 11) | not delivered -0.017 (n 5) | everyone with condition 0.016 (n 19)
+  1efb7b depth 1 | not entered | delivered 0/17 | validation mean -0.037 P(mu>0) 0.063 sigma 0.04 P(new>0) 0.203 | Days after a more active previous day go with tiredness
+         test: delivered None (n 0) | not delivered -0.002 (n 14) | everyone with condition 0.015 (n 19)
+  e38722 depth 1 | entered     | delivered 9/16 | validation mean 0.02 P(mu>0) 0.754 sigma 0.03 P(new>0) 0.695 | A night shorter than the person's own usual sleep goes with 
+         test: delivered 0.078 (n 5) | not delivered -0.09 (n 3) | everyone with condition 0.034 (n 17)
+  3f6599 depth 1 | not entered | delivered 0/18 | validation mean -0.018 P(mu>0) 0.281 sigma 0.07 P(new>0) 0.393 | Weekend days carry less tiredness than weekdays
+         test: delivered None (n 0) | not delivered 0.063 (n 15) | everyone with condition 0.08 (n 18)
+  f25d29 depth 1 | entered     | delivered 5/10 | validation mean 0.016 P(mu>0) 0.667 sigma 0.03 P(new>0) 0.626 | Warmer nights than the person's usual go with tiredness
+         test: delivered -0.036 (n 3) | not delivered -0.092 (n 3) | everyone with condition 0.0 (n 12)
+  78a9c6 depth 1 | entered     | delivered 10/21 | validation mean 0.017 P(mu>0) 0.758 sigma 0.03 P(new>0) 0.678 | Days with higher energy expenditure go with tiredness
+         test: delivered 0.02 (n 10) | not delivered -0.047 (n 6) | everyone with condition 0.004 (n 18)
+  b1791d depth 1 | not entered | delivered 0/15 | validation mean -0.018 P(mu>0) 0.286 sigma 0.04 P(new>0) 0.363 | Nights with less REM sleep than the person's own average go 
+         test: delivered None (n 0) | not delivered -0.006 (n 11) | everyone with condition -0.008 (n 15)
+  630b32 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | More walking over the recent three days goes with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ee2fa3 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Last night shorter than the person's usual night
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e5e441 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days after a shorter night in bed carry more tiredne
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4fcbd2 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A resting heart rate above the person's usual carries tiredn
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  9e6323 depth 2 | not entered | delivered 0/5 | validation mean -0.034 P(mu>0) 0.307 sigma 0.1 P(new>0) 0.377 | REM sleep in the person's lower range on a warm night
+         test: delivered None (n 0) | not delivered 0.159 (n 2) | everyone with condition 0.079 (n 5)
+  4be0c7 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Unrefreshing night (low sleep efficiency)
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  1ae062 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with less deep sleep than the person's own 30-day av
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  3cd1f1 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Warmer nights go with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  5455ec depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights shorter than the person's usual carry tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  bd66ec depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A warmer deep night in a short-sleep run goes with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  92b1db depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A night with lower heart-rate variability (RMSSD)
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  12b9c4 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A recent week richer in sleep than the person's own usual we
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  83c8a6 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On cool nights, a night slept less efficiently than usual go
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  14dc77 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On a few-step day, movement concentrated in the early hours 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d44bde depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights less efficient than the person's own recent week go w
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  fd034e depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | On cool nights, cooler evenings go with tiredness (associati
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  2be643 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights whose blood oxygen is below the person's own usual go
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e0b35e depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A physically quiet afternoon
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  6257f6 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Previous days busier than the person's usual go with tiredne
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  63008e depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | More steps than the person's own usual day goes with tiredne
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7096db depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights shorter than the person's own recent week go with tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  35716d depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A REM share below the person's own usual goes with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  853786 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekdays versus weekend days
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  cafcf0 depth 2 | entered     | delivered 5/5 | validation mean 0.091 P(mu>0) 0.912 sigma 0.04 P(new>0) 0.858 | Nights shorter than the person's recent usual carry next-day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7b8b7e depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A night at or above the person's usual amount that also carr
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8d7824 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | After a previous day whose movement ran late, a few-step day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  9412d9 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days of higher mean heart rate carry tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4545f7 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On a few-step day, movement starting earlier than this perso
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  2ff978 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A larger share of the day above the resting heart-rate zone 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4bf595 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Less efficient nights go with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  dcae36 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | More minutes awake in the night goes with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  37b34c depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights with less deep sleep than the person's own norm go wi
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f08195 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A night at or above the person's usual amount that carries a
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  b84bf9 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | High-step days preceded by more days above the person's usua
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  98869c depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days after a higher step count go with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  0f7182 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights with more wake than the person's own 30-day wake aver
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  2b2ea6 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A more wakeful night before the day goes with tiredness in a
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  54e355 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A compressed day of skin-temperature excursion, on cool nigh
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e5fa38 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | More energy expended over the recent three days goes with ti
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  18b14e depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights whose skin temperature is above the person's own rece
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8255a0 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | A night shorter than the person's usual night carries tiredn
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.037 (n 8)
+  854f8a depth 2 | entered     | delivered 4/7 | validation mean 0.057 P(mu>0) 0.816 sigma 0.05 P(new>0) 0.765 | Less REM sleep than the person's own average carries tiredne
+         test: delivered 0.175 (n 1) | not delivered 0.208 (n 1) | everyone with condition 0.035 (n 6)
+  cf174b depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | An also-active day two days before carries tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c309ea depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights with a larger share spent awake go with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  532b65 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | On a few-step day, the day's movement sitting earlier than u
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d1a653 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with fewer hours at the person's own quiet heart rate c
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  966463 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Less sleep than usual over the last three nights carries tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  96acee depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night that is broken by wakefulness carries more tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  68c108 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days after a shorter-than-usual night carry more tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  1c5b93 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | The day after an unusually active day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  511f67 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Vigorous activity yesterday goes with tiredness in a short-s
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  9ca9fc depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Recent inactivity: more sedentary minutes in the three days 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  903151 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A night shorter than usual after the active day carries tire
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d652b5 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with more light-activity minutes than the person's rece
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ec4170 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Recent vigorous exercise: more very-active minutes in the th
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  a10dbb depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights more fragmented than the person's recent week go with
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  bb2b70 depth 2 | not entered | delivered 0/8 | validation mean -0.031 P(mu>0) 0.26 sigma 0.04 P(new>0) 0.324 | Less sitting than usual yesterday carries tiredness today
+         test: delivered None (n 0) | not delivered -0.036 (n 3) | everyone with condition -0.067 (n 9)
+  fcd41d depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A day of low average heart rate
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  a87336 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Busier-than-recent weekend days carry more tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  3a33c6 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Days the person moved more than their recent usual carry tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  64ec14 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night after three days of unusual vigorous activity 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  2ba780 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A morning heart rate above the person's own usual goes with 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  6f5a28 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights warmer than the person's recent usual carry next-day 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ff168a depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days of higher resting heart rate carry tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c61794 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A warmer night (source nightly summary) goes with tiredness 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  5e0d39 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night with more wake than this person's own usual go
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  46e393 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | An unstable week of sleep quality: a larger swing in sleep e
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e75f76 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A few-step day after several nights below this person's usua
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4c44dd depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | On nights with at least-normal REM, more light sleep than us
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7a352d depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On days whose night had at least-normal REM, more steps than
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  cf2f53 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | High-step days that follow an unusually heavy three-day step
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  055d57 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights when heart rate runs above the person's own usual lev
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ed465d depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A night at or above the person's usual amount that carries a
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  30745e depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night that follows a more active day than this perso
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f54e6f depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Inside high-step days, a day that falls at or below the pers
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c96c98 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Inside nights at or above the person's usual amount, a prece
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d39bde depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Days the device attributes more energy expenditure than the 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d929d0 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night after an unusually active three-day stretch ca
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  1714b1 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Consolidated sleep over the recent five nights goes with les
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  9c8d19 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights warmer than the person's recent nights go with tiredn
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d319a3 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Deep sleep in the person's lower range on a warm night
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f0b71c depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Inside nights at or above the person's usual amount, a day o
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  471325 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | More walking than usual yesterday carries tiredness today
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.04 (n 10)
+  967f64 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Three nights of net below-usual sleep
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e49da6 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A low-expenditure day spent in many completely still hours
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  472008 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Restorative sleep in the person's lower range on a warm nigh
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.117 (n 5)
+  db27ab depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night with more wake during it goes with tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  84aba3 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights with less REM sleep than the person's own norm go wit
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8f5707 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A longer week of sleep on the well-slept side goes with tire
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  2f3717 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | On nights with at least-normal REM, sleeping less than the p
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  93eb30 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A high-load week behind the day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d06e86 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | More movement over the two days before goes with tiredness i
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  9c7564 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Days with more sedentary minutes carry tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  32dfe5 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days after more time lying awake in bed carry less t
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d19570 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A more broken night than the person's own norm goes with tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  9796fa depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days with less sitting carry more tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d67135 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A night shorter than usual before the active day carries tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f06deb depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A heavier two-day step load than usual carries tiredness
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ecf55d depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | More night-time wakefulness over the recent five nights goes
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  323899 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night on a day with a larger skin-temperature swing 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  7ce035 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Less deep sleep than the person's own average carries tiredn
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.092 (n 5)
+  6fd163 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Recent walking load: more steps in the two to three days bef
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  2d079a depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A short night after three preceding nights that together fel
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ac360f depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | On nights with at least-normal REM, deep sleep below the per
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  bab52b depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A more broken night inside the short-sleep run goes with tir
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  269425 depth 3 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Inside heavy-load high-step days, nights shorter than the pe
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  test nested: {'participants_answered': 22, 'participants_total': 33, 'positive': 10, 'negative': 10, 'mean_excess_over_answered': 0.0059, 'mean_excess_over_all': 0.0039, 'pooled_wins_ties_losses': [169, 480, 160], 'in_claim_accuracy': 0.506}
+  test flat: {'participants_answered': 22, 'participants_total': 33, 'positive': 10, 'negative': 10, 'mean_excess_over_answered': 0.0059, 'mean_excess_over_all': 0.0039, 'pooled_wins_ties_losses': [169, 480, 160], 'in_claim_accuracy': 0.506}
+== sweep (fitted cuts, nested reading on test)
+   T |      delivery | cards | answered | mean excess | pos/neg |            W/T/L |   acc | per entered card: delivered mean (n) vs not (n)
+ 0.0 | own_direction |    16 |       23 |     +0.0098 |  12/8   |  [186, 514, 161] | 0.515 | ad4722: -0.025 (1) vs +0.152 (4); 619db4: +0.005 (3) vs None (0); 775af9: -0.003 (8) vs +0.089 (4); fc6e09: +0.081 (8) vs -0.067 (3); 482231: +0.058 (3) vs -0.065 (6); 1efb7b: +0.005 (7) vs +0.019 (8); e38722: +0.078 (5) vs -0.090 (3); 3f6599: +0.050 (7) vs +0.075 (8); f25d29: -0.300 (1) vs -0.033 (4); 78a9c6: +0.029 (8) vs +0.022 (5); b1791d: +0.069 (3) vs -0.031 (4); 9e6323: None (0) vs None (0); 854f8a: +0.175 (1) vs +0.208 (1); bb2b70: +0.008 (2) vs -0.125 (1); f54e6f: None (0) vs None (0); f06deb: None (0) vs None (0)
+ 0.0 |      everyone |    16 |       27 |     +0.0150 |  14/8   |  [219, 532, 163] | 0.531 | ad4722: +0.116 (5) vs None (0); 619db4: +0.005 (3) vs None (0); 775af9: +0.028 (12) vs None (0); fc6e09: +0.041 (11) vs None (0); 482231: -0.024 (9) vs None (0); 1efb7b: +0.012 (15) vs None (0); e38722: +0.015 (8) vs None (0); 3f6599: +0.063 (15) vs None (0); f25d29: -0.086 (5) vs None (0); 78a9c6: +0.026 (13) vs None (0); b1791d: +0.012 (7) vs None (0); 9e6323: None (0) vs None (0); 854f8a: +0.192 (2) vs None (0); bb2b70: -0.036 (3) vs None (0); f54e6f: None (0) vs None (0); f06deb: None (0) vs None (0)
+ 0.5 | own_direction |     6 |       19 |     +0.0104 |  10/6   |  [142, 415, 121] | 0.515 | 619db4: +0.005 (3) vs None (0); 775af9: -0.003 (8) vs +0.089 (4); fc6e09: +0.081 (8) vs -0.067 (3); e38722: +0.078 (5) vs -0.090 (3); 78a9c6: +0.029 (8) vs +0.022 (5); 854f8a: +0.175 (1) vs +0.208 (1)
+ 0.5 |      everyone |     6 |       24 |     +0.0084 |  16/6   |  [200, 558, 185] | 0.508 | 619db4: +0.005 (3) vs None (0); 775af9: +0.028 (12) vs None (0); fc6e09: +0.041 (11) vs None (0); e38722: +0.015 (8) vs None (0); 78a9c6: +0.026 (13) vs None (0); 854f8a: +0.192 (2) vs None (0)
+ 0.6 | own_direction |     6 |       19 |     +0.0104 |  10/6   |  [142, 415, 121] | 0.515 | 619db4: +0.005 (3) vs None (0); 775af9: -0.003 (8) vs +0.089 (4); fc6e09: +0.081 (8) vs -0.067 (3); e38722: +0.078 (5) vs -0.090 (3); 78a9c6: +0.029 (8) vs +0.022 (5); 854f8a: +0.175 (1) vs +0.208 (1)
+ 0.6 |      everyone |     6 |       24 |     +0.0084 |  16/6   |  [200, 558, 185] | 0.508 | 619db4: +0.005 (3) vs None (0); 775af9: +0.028 (12) vs None (0); fc6e09: +0.041 (11) vs None (0); e38722: +0.015 (8) vs None (0); 78a9c6: +0.026 (13) vs None (0); 854f8a: +0.192 (2) vs None (0)
+ 0.7 | own_direction |     6 |       19 |     +0.0104 |  10/6   |  [142, 415, 121] | 0.515 | 619db4: +0.005 (3) vs None (0); 775af9: -0.003 (8) vs +0.089 (4); fc6e09: +0.081 (8) vs -0.067 (3); e38722: +0.078 (5) vs -0.090 (3); 78a9c6: +0.029 (8) vs +0.022 (5); 854f8a: +0.175 (1) vs +0.208 (1)
+ 0.7 |      everyone |     6 |       24 |     +0.0084 |  16/6   |  [200, 558, 185] | 0.508 | 619db4: +0.005 (3) vs None (0); 775af9: +0.028 (12) vs None (0); fc6e09: +0.041 (11) vs None (0); e38722: +0.015 (8) vs None (0); 78a9c6: +0.026 (13) vs None (0); 854f8a: +0.192 (2) vs None (0)
+ 0.8 | own_direction |     4 |       17 |     +0.0088 |   7/7   |  [135, 359, 114] | 0.517 | 619db4: +0.005 (3) vs None (0); fc6e09: +0.081 (8) vs -0.067 (3); 78a9c6: +0.029 (8) vs +0.022 (5); 854f8a: +0.175 (1) vs +0.208 (1)
+ 0.8 |      everyone |     4 |       21 |     +0.0068 |  11/7   |  [191, 488, 173] | 0.511 | 619db4: +0.005 (3) vs None (0); fc6e09: +0.041 (11) vs None (0); 78a9c6: +0.026 (13) vs None (0); 854f8a: +0.192 (2) vs None (0)
+ 0.9 | own_direction |     2 |       11 |     +0.0184 |   6/3   |    [96, 192, 68] | 0.539 | 619db4: +0.005 (3) vs None (0); fc6e09: +0.081 (8) vs -0.067 (3)
+ 0.9 |      everyone |     2 |       15 |     +0.0029 |   7/5   |   [105, 267, 99] | 0.506 | 619db4: +0.005 (3) vs None (0); fc6e09: +0.041 (11) vs None (0)
+exit 0 seconds 422

@@ -1,0 +1,2364 @@
+{
+  "selection": {
+    "configuration": {
+      "lambda_global": 100.0,
+      "lambda_personal": 10.0
+    },
+    "margin": null,
+    "validation": {
+      "macro_mse": 0.2842573444014428
+    }
+  },
+  "frozen_sha256": "bf8d65073517dd624c53eaf6e9d01fa4aa05c59e62c2121420c190315d801be9",
+  "test": {
+    "summary": {
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 7,
+      "negative": 7,
+      "zero_answered": 2,
+      "macro_in_claim_accuracy": 0.511063860920572,
+      "pooled_in_claim_accuracy": 0.5003862992531548,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.010621774271588781,
+      "pooled_wins_ties_losses": [
+        549,
+        2788,
+        546
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 0.24078216255208879,
+      "macro_mae": 0.347546944293636
+    },
+    "per_participant": {
+      "p01": {
+        "days": 28,
+        "possible_pairs": 378,
+        "declared_pairs": 378,
+        "wins": 18,
+        "ties": 326,
+        "losses": 34,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.021164021164021163,
+        "in_claim_accuracy": 0.47883597883597884,
+        "mae": 0.15286756973609614,
+        "mse": 0.09357403563722984
+      },
+      "p02": {
+        "days": 20,
+        "possible_pairs": 190,
+        "declared_pairs": 190,
+        "wins": 0,
+        "ties": 190,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": 0.5,
+        "mae": 0.07885456780982465,
+        "mse": 0.008314998587871771
+      },
+      "p03": {
+        "days": 16,
+        "possible_pairs": 120,
+        "declared_pairs": 120,
+        "wins": 5,
+        "ties": 105,
+        "losses": 10,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.020833333333333332,
+        "in_claim_accuracy": 0.4791666666666667,
+        "mae": 0.1769999103889191,
+        "mse": 0.09143962233462372
+      },
+      "p04": {
+        "days": 29,
+        "possible_pairs": 406,
+        "declared_pairs": 406,
+        "wins": 67,
+        "ties": 242,
+        "losses": 97,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.03694581280788178,
+        "in_claim_accuracy": 0.4630541871921182,
+        "mae": 0.4249045344416191,
+        "mse": 0.2768805617759789
+      },
+      "p05": {
+        "days": 27,
+        "possible_pairs": 351,
+        "declared_pairs": 351,
+        "wins": 94,
+        "ties": 172,
+        "losses": 85,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.01282051282051282,
+        "in_claim_accuracy": 0.5128205128205128,
+        "mae": 0.39175498677723364,
+        "mse": 0.3718457098912996
+      },
+      "p06": {
+        "days": 30,
+        "possible_pairs": 435,
+        "declared_pairs": 435,
+        "wins": 26,
+        "ties": 406,
+        "losses": 3,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.026436781609195402,
+        "in_claim_accuracy": 0.5264367816091954,
+        "mae": 0.4260988918507252,
+        "mse": 0.20348250201829296
+      },
+      "p07": {
+        "days": 27,
+        "possible_pairs": 351,
+        "declared_pairs": 351,
+        "wins": 50,
+        "ties": 225,
+        "losses": 76,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.037037037037037035,
+        "in_claim_accuracy": 0.46296296296296297,
+        "mae": 0.3052566829464588,
+        "mse": 0.18630715905435338
+      },
+      "p08": {
+        "days": 21,
+        "possible_pairs": 210,
+        "declared_pairs": 210,
+        "wins": 32,
+        "ties": 130,
+        "losses": 48,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.0380952380952381,
+        "in_claim_accuracy": 0.46190476190476193,
+        "mae": 0.4858382127839545,
+        "mse": 0.2511189025750267
+      },
+      "p09": {
+        "days": 21,
+        "possible_pairs": 210,
+        "declared_pairs": 210,
+        "wins": 54,
+        "ties": 124,
+        "losses": 32,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.05238095238095238,
+        "in_claim_accuracy": 0.5523809523809524,
+        "mae": 0.3750251809939889,
+        "mse": 0.23307318366824054
+      },
+      "p10": {
+        "days": 19,
+        "possible_pairs": 171,
+        "declared_pairs": 171,
+        "wins": 33,
+        "ties": 77,
+        "losses": 61,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.08187134502923976,
+        "in_claim_accuracy": 0.41812865497076024,
+        "mae": 0.4873462582150013,
+        "mse": 0.4603627117426992
+      },
+      "p11": {
+        "days": 22,
+        "possible_pairs": 231,
+        "declared_pairs": 231,
+        "wins": 12,
+        "ties": 210,
+        "losses": 9,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.006493506493506494,
+        "in_claim_accuracy": 0.5064935064935064,
+        "mae": 0.14079728372183953,
+        "mse": 0.06438574242048363
+      },
+      "p12": {
+        "days": 17,
+        "possible_pairs": 136,
+        "declared_pairs": 136,
+        "wins": 24,
+        "ties": 105,
+        "losses": 7,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0625,
+        "in_claim_accuracy": 0.5625,
+        "mae": 0.2722867470342644,
+        "mse": 0.25171363652111367
+      },
+      "p13": {
+        "days": 14,
+        "possible_pairs": 91,
+        "declared_pairs": 87,
+        "wins": 47,
+        "ties": 21,
+        "losses": 19,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.15384615384615385,
+        "in_claim_accuracy": 0.6609195402298851,
+        "mae": 0.734545378413695,
+        "mse": 0.7998653495616221
+      },
+      "p14": {
+        "days": 25,
+        "possible_pairs": 300,
+        "declared_pairs": 300,
+        "wins": 0,
+        "ties": 300,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": 0.5,
+        "mae": 0.2282497961673873,
+        "mse": 0.05935163718019381
+      },
+      "p15": {
+        "days": 19,
+        "possible_pairs": 171,
+        "declared_pairs": 171,
+        "wins": 37,
+        "ties": 83,
+        "losses": 51,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.04093567251461988,
+        "in_claim_accuracy": 0.4590643274853801,
+        "mae": 0.48158749292407693,
+        "mse": 0.2612438486389735
+      },
+      "p16": {
+        "days": 17,
+        "possible_pairs": 136,
+        "declared_pairs": 136,
+        "wins": 50,
+        "ties": 72,
+        "losses": 14,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.1323529411764706,
+        "in_claim_accuracy": 0.6323529411764706,
+        "mae": 0.3983376144930905,
+        "mse": 0.23955499922541712
+      }
+    }
+  },
+  "test_predictions": [
+    {
+      "id": "p01:2020-03-01:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.051722017134813
+    },
+    {
+      "id": "p01:2020-03-02:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.0826801646475706
+    },
+    {
+      "id": "p01:2020-03-03:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.1191333009991844
+    },
+    {
+      "id": "p01:2020-03-04:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.0983992080115157
+    },
+    {
+      "id": "p01:2020-03-05:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 2.9937893419582338
+    },
+    {
+      "id": "p01:2020-03-06:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.0891271524367134
+    },
+    {
+      "id": "p01:2020-03-07:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.031795322596305
+    },
+    {
+      "id": "p01:2020-03-08:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.0929870750558623
+    },
+    {
+      "id": "p01:2020-03-09:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.1410551132770013
+    },
+    {
+      "id": "p01:2020-03-10:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.0367139905506457
+    },
+    {
+      "id": "p01:2020-03-12:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.0419665098681437
+    },
+    {
+      "id": "p01:2020-03-13:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.1234013765283866
+    },
+    {
+      "id": "p01:2020-03-14:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.1154309806371763
+    },
+    {
+      "id": "p01:2020-03-15:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.0891385099305033
+    },
+    {
+      "id": "p01:2020-03-16:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.066981498768562
+    },
+    {
+      "id": "p01:2020-03-17:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.072896262174954
+    },
+    {
+      "id": "p01:2020-03-18:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.096488658819893
+    },
+    {
+      "id": "p01:2020-03-19:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.078540158593436
+    },
+    {
+      "id": "p01:2020-03-20:original_mood",
+      "participant": "p01",
+      "label": 2,
+      "prediction": 3.117030836008977
+    },
+    {
+      "id": "p01:2020-03-21:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.0867558837499365
+    },
+    {
+      "id": "p01:2020-03-22:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.1167469960082883
+    },
+    {
+      "id": "p01:2020-03-23:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.0863284853185395
+    },
+    {
+      "id": "p01:2020-03-24:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.085769113065374
+    },
+    {
+      "id": "p01:2020-03-25:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.077105066985517
+    },
+    {
+      "id": "p01:2020-03-27:original_mood",
+      "participant": "p01",
+      "label": 2,
+      "prediction": 3.085433868122374
+    },
+    {
+      "id": "p01:2020-03-28:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.0097440140324423
+    },
+    {
+      "id": "p01:2020-03-29:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.0885842057497226
+    },
+    {
+      "id": "p01:2020-03-30:original_mood",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 3.092125525497088
+    },
+    {
+      "id": "p02:2020-02-28:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.086723965282588
+    },
+    {
+      "id": "p02:2020-02-29:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.0439000978102286
+    },
+    {
+      "id": "p02:2020-03-01:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.0561986951122164
+    },
+    {
+      "id": "p02:2020-03-02:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.060443385545393
+    },
+    {
+      "id": "p02:2020-03-03:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.039704709113143
+    },
+    {
+      "id": "p02:2020-03-04:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.07477092502716
+    },
+    {
+      "id": "p02:2020-03-06:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.0441696991341574
+    },
+    {
+      "id": "p02:2020-03-07:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.06133288448048
+    },
+    {
+      "id": "p02:2020-03-08:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.079365871509514
+    },
+    {
+      "id": "p02:2020-03-11:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.0454244412656313
+    },
+    {
+      "id": "p02:2020-03-13:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.0547050341580264
+    },
+    {
+      "id": "p02:2020-03-17:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.227841783824862
+    },
+    {
+      "id": "p02:2020-03-19:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.02925998830529
+    },
+    {
+      "id": "p02:2020-03-20:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.1683711566928414
+    },
+    {
+      "id": "p02:2020-03-21:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.114801187925485
+    },
+    {
+      "id": "p02:2020-03-23:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.0693266624748112
+    },
+    {
+      "id": "p02:2020-03-25:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.0735876787520713
+    },
+    {
+      "id": "p02:2020-03-26:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.094579412419879
+    },
+    {
+      "id": "p02:2020-03-29:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.095020496641276
+    },
+    {
+      "id": "p02:2020-03-30:original_mood",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 3.057563280721438
+    },
+    {
+      "id": "p03:2020-02-14:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.1300964589223783
+    },
+    {
+      "id": "p03:2020-02-15:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.10353993764041
+    },
+    {
+      "id": "p03:2020-02-18:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.109497692668844
+    },
+    {
+      "id": "p03:2020-02-20:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.14560482255582
+    },
+    {
+      "id": "p03:2020-02-21:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.1063510445210514
+    },
+    {
+      "id": "p03:2020-02-23:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.125107755438319
+    },
+    {
+      "id": "p03:2020-02-24:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.1371014837216746
+    },
+    {
+      "id": "p03:2020-02-26:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.1226143086320364
+    },
+    {
+      "id": "p03:2020-03-04:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.10621987463815
+    },
+    {
+      "id": "p03:2020-03-06:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.1154395111882116
+    },
+    {
+      "id": "p03:2020-03-08:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.0996402960907146
+    },
+    {
+      "id": "p03:2020-03-10:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.1146581401782947
+    },
+    {
+      "id": "p03:2020-03-17:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.078194467072573
+    },
+    {
+      "id": "p03:2020-03-19:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.1318997598720326
+    },
+    {
+      "id": "p03:2020-03-24:original_mood",
+      "participant": "p03",
+      "label": 2,
+      "prediction": 3.124049569046532
+    },
+    {
+      "id": "p03:2020-03-30:original_mood",
+      "participant": "p03",
+      "label": 3,
+      "prediction": 3.081983444035664
+    },
+    {
+      "id": "p04:2020-03-01:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.251318652788115
+    },
+    {
+      "id": "p04:2020-03-02:original_mood",
+      "participant": "p04",
+      "label": 2,
+      "prediction": 3.316689448874465
+    },
+    {
+      "id": "p04:2020-03-03:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.2736678066438976
+    },
+    {
+      "id": "p04:2020-03-04:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.330047258924129
+    },
+    {
+      "id": "p04:2020-03-05:original_mood",
+      "participant": "p04",
+      "label": 4,
+      "prediction": 3.328977506611661
+    },
+    {
+      "id": "p04:2020-03-07:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.3310115509985105
+    },
+    {
+      "id": "p04:2020-03-08:original_mood",
+      "participant": "p04",
+      "label": 4,
+      "prediction": 3.27790238276002
+    },
+    {
+      "id": "p04:2020-03-09:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.3339711191043975
+    },
+    {
+      "id": "p04:2020-03-10:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.3562892866762986
+    },
+    {
+      "id": "p04:2020-03-11:original_mood",
+      "participant": "p04",
+      "label": 4,
+      "prediction": 3.277477236455423
+    },
+    {
+      "id": "p04:2020-03-12:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.295018042547017
+    },
+    {
+      "id": "p04:2020-03-13:original_mood",
+      "participant": "p04",
+      "label": 4,
+      "prediction": 3.3187264664405753
+    },
+    {
+      "id": "p04:2020-03-14:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.1535501184312307
+    },
+    {
+      "id": "p04:2020-03-15:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.373828378216612
+    },
+    {
+      "id": "p04:2020-03-16:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.2515154641047967
+    },
+    {
+      "id": "p04:2020-03-17:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.2433603885149203
+    },
+    {
+      "id": "p04:2020-03-18:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.3128857402143117
+    },
+    {
+      "id": "p04:2020-03-19:original_mood",
+      "participant": "p04",
+      "label": 4,
+      "prediction": 3.07182098577522
+    },
+    {
+      "id": "p04:2020-03-20:original_mood",
+      "participant": "p04",
+      "label": 2,
+      "prediction": 3.3377862748925073
+    },
+    {
+      "id": "p04:2020-03-21:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.2519110574126806
+    },
+    {
+      "id": "p04:2020-03-22:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.2320666744682685
+    },
+    {
+      "id": "p04:2020-03-23:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.2176583276334414
+    },
+    {
+      "id": "p04:2020-03-24:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.207082356432643
+    },
+    {
+      "id": "p04:2020-03-25:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.304282692875132
+    },
+    {
+      "id": "p04:2020-03-26:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.3080045149406754
+    },
+    {
+      "id": "p04:2020-03-27:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.308487020379486
+    },
+    {
+      "id": "p04:2020-03-28:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.1856418581974175
+    },
+    {
+      "id": "p04:2020-03-29:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.2727022117833413
+    },
+    {
+      "id": "p04:2020-03-30:original_mood",
+      "participant": "p04",
+      "label": 3,
+      "prediction": 3.148359831795558
+    },
+    {
+      "id": "p05:2020-03-01:original_mood",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 2.9603563840283558
+    },
+    {
+      "id": "p05:2020-03-03:original_mood",
+      "participant": "p05",
+      "label": 4,
+      "prediction": 2.8923076382575945
+    },
+    {
+      "id": "p05:2020-03-04:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.9379935178364627
+    },
+    {
+      "id": "p05:2020-03-05:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 3.050707495388752
+    },
+    {
+      "id": "p05:2020-03-06:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 3.06303830548093
+    },
+    {
+      "id": "p05:2020-03-07:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 3.0530173889102907
+    },
+    {
+      "id": "p05:2020-03-08:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 3.01031713674102
+    },
+    {
+      "id": "p05:2020-03-09:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 3.105475418765101
+    },
+    {
+      "id": "p05:2020-03-10:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 3.0016474156206803
+    },
+    {
+      "id": "p05:2020-03-11:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 3.001757517920738
+    },
+    {
+      "id": "p05:2020-03-12:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.9668387976691037
+    },
+    {
+      "id": "p05:2020-03-13:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 3.0163275466113597
+    },
+    {
+      "id": "p05:2020-03-15:original_mood",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 3.0252255011571076
+    },
+    {
+      "id": "p05:2020-03-16:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 3.0160781811674036
+    },
+    {
+      "id": "p05:2020-03-17:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 3.008175602278136
+    },
+    {
+      "id": "p05:2020-03-18:original_mood",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 3.0079609750776704
+    },
+    {
+      "id": "p05:2020-03-19:original_mood",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 2.8868995175419334
+    },
+    {
+      "id": "p05:2020-03-20:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 3.0114947590182326
+    },
+    {
+      "id": "p05:2020-03-21:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.945371228625047
+    },
+    {
+      "id": "p05:2020-03-22:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 3.0564611792408005
+    },
+    {
+      "id": "p05:2020-03-23:original_mood",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 3.0173127205373484
+    },
+    {
+      "id": "p05:2020-03-24:original_mood",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 2.965695180174877
+    },
+    {
+      "id": "p05:2020-03-25:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.9600412481105214
+    },
+    {
+      "id": "p05:2020-03-27:original_mood",
+      "participant": "p05",
+      "label": 3,
+      "prediction": 2.995461001420284
+    },
+    {
+      "id": "p05:2020-03-28:original_mood",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 3.020569557658644
+    },
+    {
+      "id": "p05:2020-03-29:original_mood",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 2.9943940621584155
+    },
+    {
+      "id": "p05:2020-03-30:original_mood",
+      "participant": "p05",
+      "label": 2,
+      "prediction": 3.002486229426525
+    },
+    {
+      "id": "p06:2020-02-29:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.4842989411203065
+    },
+    {
+      "id": "p06:2020-03-01:original_mood",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 3.4680354222125285
+    },
+    {
+      "id": "p06:2020-03-02:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.6197710159096355
+    },
+    {
+      "id": "p06:2020-03-03:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.5964773571767665
+    },
+    {
+      "id": "p06:2020-03-04:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 2.892966881217356
+    },
+    {
+      "id": "p06:2020-03-05:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.5904366868795563
+    },
+    {
+      "id": "p06:2020-03-06:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.6824943795819833
+    },
+    {
+      "id": "p06:2020-03-07:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.550073142156492
+    },
+    {
+      "id": "p06:2020-03-08:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.44334864290845
+    },
+    {
+      "id": "p06:2020-03-09:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.6216344674740983
+    },
+    {
+      "id": "p06:2020-03-10:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.6732402993828113
+    },
+    {
+      "id": "p06:2020-03-11:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.6056066997106733
+    },
+    {
+      "id": "p06:2020-03-12:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.632205196690107
+    },
+    {
+      "id": "p06:2020-03-13:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.7326721662434545
+    },
+    {
+      "id": "p06:2020-03-14:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.451486169982823
+    },
+    {
+      "id": "p06:2020-03-16:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.7160691659417435
+    },
+    {
+      "id": "p06:2020-03-17:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.6346056924500085
+    },
+    {
+      "id": "p06:2020-03-18:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.5773022759240036
+    },
+    {
+      "id": "p06:2020-03-19:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.6565202389230125
+    },
+    {
+      "id": "p06:2020-03-20:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.664449301752061
+    },
+    {
+      "id": "p06:2020-03-21:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.595195625833827
+    },
+    {
+      "id": "p06:2020-03-22:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.5431653093541176
+    },
+    {
+      "id": "p06:2020-03-23:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.7278554002979964
+    },
+    {
+      "id": "p06:2020-03-24:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.5965233579145557
+    },
+    {
+      "id": "p06:2020-03-25:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.5715084553068848
+    },
+    {
+      "id": "p06:2020-03-26:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.6754471893234224
+    },
+    {
+      "id": "p06:2020-03-27:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.55682937947849
+    },
+    {
+      "id": "p06:2020-03-28:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.4757108932198824
+    },
+    {
+      "id": "p06:2020-03-29:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.488203166010301
+    },
+    {
+      "id": "p06:2020-03-30:original_mood",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 3.6289711685259496
+    },
+    {
+      "id": "p07:2020-02-28:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.162144203285419
+    },
+    {
+      "id": "p07:2020-02-29:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.2083377281653016
+    },
+    {
+      "id": "p07:2020-03-01:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.0148968542524517
+    },
+    {
+      "id": "p07:2020-03-02:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.260878909247943
+    },
+    {
+      "id": "p07:2020-03-03:original_mood",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 3.1444164174538134
+    },
+    {
+      "id": "p07:2020-03-04:original_mood",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 3.182375067736977
+    },
+    {
+      "id": "p07:2020-03-05:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.161548652956342
+    },
+    {
+      "id": "p07:2020-03-06:original_mood",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 3.1329252530422775
+    },
+    {
+      "id": "p07:2020-03-07:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.1270639971458176
+    },
+    {
+      "id": "p07:2020-03-09:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.197912137906165
+    },
+    {
+      "id": "p07:2020-03-10:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.1759812182812692
+    },
+    {
+      "id": "p07:2020-03-11:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.1647861750187922
+    },
+    {
+      "id": "p07:2020-03-12:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.1574042153087363
+    },
+    {
+      "id": "p07:2020-03-13:original_mood",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 3.099895544240383
+    },
+    {
+      "id": "p07:2020-03-14:original_mood",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 3.1056231744973277
+    },
+    {
+      "id": "p07:2020-03-15:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.1293130114739838
+    },
+    {
+      "id": "p07:2020-03-17:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.068942355762241
+    },
+    {
+      "id": "p07:2020-03-18:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.1010308655417136
+    },
+    {
+      "id": "p07:2020-03-19:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.2032686004154534
+    },
+    {
+      "id": "p07:2020-03-20:original_mood",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 3.1191272992184103
+    },
+    {
+      "id": "p07:2020-03-21:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.1133590194598546
+    },
+    {
+      "id": "p07:2020-03-22:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.1052859391477
+    },
+    {
+      "id": "p07:2020-03-24:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.1030197101163997
+    },
+    {
+      "id": "p07:2020-03-25:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.161921180970679
+    },
+    {
+      "id": "p07:2020-03-26:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.13838992019609
+    },
+    {
+      "id": "p07:2020-03-28:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.131456213674749
+    },
+    {
+      "id": "p07:2020-03-29:original_mood",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 3.139352287416476
+    },
+    {
+      "id": "p08:2020-02-27:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.5099652072115157
+    },
+    {
+      "id": "p08:2020-02-28:original_mood",
+      "participant": "p08",
+      "label": 3,
+      "prediction": 3.5601764097148423
+    },
+    {
+      "id": "p08:2020-02-29:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.429404574640206
+    },
+    {
+      "id": "p08:2020-03-02:original_mood",
+      "participant": "p08",
+      "label": 3,
+      "prediction": 3.5291017953007473
+    },
+    {
+      "id": "p08:2020-03-03:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.459238285406413
+    },
+    {
+      "id": "p08:2020-03-04:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.508516981434629
+    },
+    {
+      "id": "p08:2020-03-05:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.572746817450273
+    },
+    {
+      "id": "p08:2020-03-06:original_mood",
+      "participant": "p08",
+      "label": 3,
+      "prediction": 3.5418800802851114
+    },
+    {
+      "id": "p08:2020-03-07:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.50736748890004
+    },
+    {
+      "id": "p08:2020-03-09:original_mood",
+      "participant": "p08",
+      "label": 3,
+      "prediction": 3.700213649148318
+    },
+    {
+      "id": "p08:2020-03-12:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.6585205402775376
+    },
+    {
+      "id": "p08:2020-03-14:original_mood",
+      "participant": "p08",
+      "label": 3,
+      "prediction": 3.073567016951784
+    },
+    {
+      "id": "p08:2020-03-15:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.6208449364091146
+    },
+    {
+      "id": "p08:2020-03-17:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.490288784183778
+    },
+    {
+      "id": "p08:2020-03-19:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.4571753105916403
+    },
+    {
+      "id": "p08:2020-03-20:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.4488166154837443
+    },
+    {
+      "id": "p08:2020-03-21:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.351017214107188
+    },
+    {
+      "id": "p08:2020-03-22:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.594975864943841
+    },
+    {
+      "id": "p08:2020-03-24:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.5501267595372665
+    },
+    {
+      "id": "p08:2020-03-25:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.493114284447979
+    },
+    {
+      "id": "p08:2020-03-27:original_mood",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 3.5502168179125926
+    },
+    {
+      "id": "p09:2020-02-26:original_mood",
+      "participant": "p09",
+      "label": 4,
+      "prediction": 3.0218023000849787
+    },
+    {
+      "id": "p09:2020-02-28:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.080332038600061
+    },
+    {
+      "id": "p09:2020-02-29:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.541482512766646
+    },
+    {
+      "id": "p09:2020-03-01:original_mood",
+      "participant": "p09",
+      "label": 4,
+      "prediction": 3.3301231482337954
+    },
+    {
+      "id": "p09:2020-03-02:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.145824281183774
+    },
+    {
+      "id": "p09:2020-03-03:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.0602928326061214
+    },
+    {
+      "id": "p09:2020-03-04:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.188748237222152
+    },
+    {
+      "id": "p09:2020-03-05:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.1703954268716594
+    },
+    {
+      "id": "p09:2020-03-06:original_mood",
+      "participant": "p09",
+      "label": 2,
+      "prediction": 3.001478149320329
+    },
+    {
+      "id": "p09:2020-03-07:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.633354902919197
+    },
+    {
+      "id": "p09:2020-03-08:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.4880218936928205
+    },
+    {
+      "id": "p09:2020-03-10:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 2.860326833112696
+    },
+    {
+      "id": "p09:2020-03-14:original_mood",
+      "participant": "p09",
+      "label": 2,
+      "prediction": 2.1107375865003712
+    },
+    {
+      "id": "p09:2020-03-17:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.1140143999142915
+    },
+    {
+      "id": "p09:2020-03-19:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.1912639852436935
+    },
+    {
+      "id": "p09:2020-03-20:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.5633430007051183
+    },
+    {
+      "id": "p09:2020-03-21:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.2732606333650316
+    },
+    {
+      "id": "p09:2020-03-24:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 2.712483059975976
+    },
+    {
+      "id": "p09:2020-03-25:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 2.8841545873670276
+    },
+    {
+      "id": "p09:2020-03-26:original_mood",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 3.2012877072772175
+    },
+    {
+      "id": "p09:2020-03-30:original_mood",
+      "participant": "p09",
+      "label": 4,
+      "prediction": 3.079418858540243
+    },
+    {
+      "id": "p10:2020-02-10:original_mood",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 3.118366859087568
+    },
+    {
+      "id": "p10:2020-02-11:original_mood",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 3.178077861749553
+    },
+    {
+      "id": "p10:2020-02-12:original_mood",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 3.161970850707367
+    },
+    {
+      "id": "p10:2020-02-13:original_mood",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 3.2329399772300462
+    },
+    {
+      "id": "p10:2020-02-14:original_mood",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 3.014044943408759
+    },
+    {
+      "id": "p10:2020-02-15:original_mood",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 3.092457347799309
+    },
+    {
+      "id": "p10:2020-02-16:original_mood",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 3.1919688366190777
+    },
+    {
+      "id": "p10:2020-02-17:original_mood",
+      "participant": "p10",
+      "label": 4,
+      "prediction": 3.043533816529983
+    },
+    {
+      "id": "p10:2020-02-18:original_mood",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 3.16264368956108
+    },
+    {
+      "id": "p10:2020-02-19:original_mood",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 3.162355852732883
+    },
+    {
+      "id": "p10:2020-02-20:original_mood",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 3.204690520906689
+    },
+    {
+      "id": "p10:2020-02-21:original_mood",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 3.084805397758145
+    },
+    {
+      "id": "p10:2020-02-23:original_mood",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 3.11456664236303
+    },
+    {
+      "id": "p10:2020-02-24:original_mood",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 3.1295936332408436
+    },
+    {
+      "id": "p10:2020-02-25:original_mood",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 3.229182684161683
+    },
+    {
+      "id": "p10:2020-02-26:original_mood",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 3.1452069127597557
+    },
+    {
+      "id": "p10:2020-02-27:original_mood",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 3.237459973423532
+    },
+    {
+      "id": "p10:2020-02-28:original_mood",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 3.0498869918317633
+    },
+    {
+      "id": "p10:2020-02-29:original_mood",
+      "participant": "p10",
+      "label": 4,
+      "prediction": 3.207106252726074
+    },
+    {
+      "id": "p11:2020-02-19:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.0392465931328223
+    },
+    {
+      "id": "p11:2020-02-20:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.0450637308228017
+    },
+    {
+      "id": "p11:2020-02-21:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.1430573342029455
+    },
+    {
+      "id": "p11:2020-02-22:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.1230128659821905
+    },
+    {
+      "id": "p11:2020-02-23:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.0461185059981113
+    },
+    {
+      "id": "p11:2020-02-24:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.1002876263272117
+    },
+    {
+      "id": "p11:2020-02-25:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.13423645249349
+    },
+    {
+      "id": "p11:2020-02-26:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.0919438963678827
+    },
+    {
+      "id": "p11:2020-02-27:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.0487513361082628
+    },
+    {
+      "id": "p11:2020-02-28:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.1679663536866833
+    },
+    {
+      "id": "p11:2020-03-02:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.1003225048644336
+    },
+    {
+      "id": "p11:2020-03-03:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.091158665199732
+    },
+    {
+      "id": "p11:2020-03-04:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.10106380196994
+    },
+    {
+      "id": "p11:2020-03-05:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.0632451939449727
+    },
+    {
+      "id": "p11:2020-03-06:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.096284783444361
+    },
+    {
+      "id": "p11:2020-03-07:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.092475562034276
+    },
+    {
+      "id": "p11:2020-03-08:original_mood",
+      "participant": "p11",
+      "label": 2,
+      "prediction": 3.0925215776105794
+    },
+    {
+      "id": "p11:2020-03-09:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.142791800622162
+    },
+    {
+      "id": "p11:2020-03-10:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.0940245858146573
+    },
+    {
+      "id": "p11:2020-03-11:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.1278391138673465
+    },
+    {
+      "id": "p11:2020-03-12:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.0219589719649957
+    },
+    {
+      "id": "p11:2020-03-13:original_mood",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 3.134168985420612
+    },
+    {
+      "id": "p12:2020-02-15:original_mood",
+      "participant": "p12",
+      "label": 5,
+      "prediction": 3.1927391184215175
+    },
+    {
+      "id": "p12:2020-02-16:original_mood",
+      "participant": "p12",
+      "label": 4,
+      "prediction": 3.153818105607854
+    },
+    {
+      "id": "p12:2020-02-19:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.1252342846183048
+    },
+    {
+      "id": "p12:2020-02-21:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.1143444587817184
+    },
+    {
+      "id": "p12:2020-02-23:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.1175618370027394
+    },
+    {
+      "id": "p12:2020-02-24:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.1067206975275687
+    },
+    {
+      "id": "p12:2020-02-27:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.102206255035657
+    },
+    {
+      "id": "p12:2020-02-28:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.136370813261039
+    },
+    {
+      "id": "p12:2020-03-02:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.115322431303687
+    },
+    {
+      "id": "p12:2020-03-04:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.0581020021644467
+    },
+    {
+      "id": "p12:2020-03-09:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.1301632765803307
+    },
+    {
+      "id": "p12:2020-03-17:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.134432505754656
+    },
+    {
+      "id": "p12:2020-03-19:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.207603735736991
+    },
+    {
+      "id": "p12:2020-03-21:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.1549170918557103
+    },
+    {
+      "id": "p12:2020-03-22:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.040456940831775
+    },
+    {
+      "id": "p12:2020-03-25:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.2067924379503334
+    },
+    {
+      "id": "p12:2020-03-27:original_mood",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 3.2252031552069096
+    },
+    {
+      "id": "p13:2020-02-11:original_mood",
+      "participant": "p13",
+      "label": 4,
+      "prediction": 2.8060444214325906
+    },
+    {
+      "id": "p13:2020-02-14:original_mood",
+      "participant": "p13",
+      "label": 3,
+      "prediction": 2.948841886822374
+    },
+    {
+      "id": "p13:2020-02-15:original_mood",
+      "participant": "p13",
+      "label": 3,
+      "prediction": 2.8569244480970464
+    },
+    {
+      "id": "p13:2020-02-18:original_mood",
+      "participant": "p13",
+      "label": 5,
+      "prediction": 3.1085663145449276
+    },
+    {
+      "id": "p13:2020-02-23:original_mood",
+      "participant": "p13",
+      "label": 3,
+      "prediction": 2.7903652650858026
+    },
+    {
+      "id": "p13:2020-02-24:original_mood",
+      "participant": "p13",
+      "label": 2,
+      "prediction": 2.7886351315675997
+    },
+    {
+      "id": "p13:2020-02-26:original_mood",
+      "participant": "p13",
+      "label": 4,
+      "prediction": 2.823588554974231
+    },
+    {
+      "id": "p13:2020-02-27:original_mood",
+      "participant": "p13",
+      "label": 2,
+      "prediction": 2.800551196708073
+    },
+    {
+      "id": "p13:2020-02-28:original_mood",
+      "participant": "p13",
+      "label": 2,
+      "prediction": 2.8008639430800835
+    },
+    {
+      "id": "p13:2020-03-02:original_mood",
+      "participant": "p13",
+      "label": 2,
+      "prediction": 2.7886351315675997
+    },
+    {
+      "id": "p13:2020-03-08:original_mood",
+      "participant": "p13",
+      "label": 3,
+      "prediction": 2.7903652650858026
+    },
+    {
+      "id": "p13:2020-03-12:original_mood",
+      "participant": "p13",
+      "label": 3,
+      "prediction": 2.800551196708073
+    },
+    {
+      "id": "p13:2020-03-18:original_mood",
+      "participant": "p13",
+      "label": 2,
+      "prediction": 2.823588554974231
+    },
+    {
+      "id": "p13:2020-03-24:original_mood",
+      "participant": "p13",
+      "label": 4,
+      "prediction": 2.793391307355009
+    },
+    {
+      "id": "p14:2020-03-04:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.1908113285845694
+    },
+    {
+      "id": "p14:2020-03-05:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.307236200565691
+    },
+    {
+      "id": "p14:2020-03-06:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.120610971735087
+    },
+    {
+      "id": "p14:2020-03-07:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.294123086653588
+    },
+    {
+      "id": "p14:2020-03-08:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.051913499445577
+    },
+    {
+      "id": "p14:2020-03-09:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.183900004092947
+    },
+    {
+      "id": "p14:2020-03-10:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.275190711664402
+    },
+    {
+      "id": "p14:2020-03-12:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.3319245714094454
+    },
+    {
+      "id": "p14:2020-03-13:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.1322157872305754
+    },
+    {
+      "id": "p14:2020-03-14:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.1536307271441326
+    },
+    {
+      "id": "p14:2020-03-15:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.190590463682958
+    },
+    {
+      "id": "p14:2020-03-16:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.399377053791639
+    },
+    {
+      "id": "p14:2020-03-17:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.159756390965961
+    },
+    {
+      "id": "p14:2020-03-18:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.257630261429163
+    },
+    {
+      "id": "p14:2020-03-19:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.224522899181582
+    },
+    {
+      "id": "p14:2020-03-20:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.283478650729057
+    },
+    {
+      "id": "p14:2020-03-21:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.2029999308370476
+    },
+    {
+      "id": "p14:2020-03-22:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.3127322621193036
+    },
+    {
+      "id": "p14:2020-03-23:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.148563047528653
+    },
+    {
+      "id": "p14:2020-03-24:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.20537883433829
+    },
+    {
+      "id": "p14:2020-03-25:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.2028844698528207
+    },
+    {
+      "id": "p14:2020-03-26:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.226855435222757
+    },
+    {
+      "id": "p14:2020-03-27:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.134404260749067
+    },
+    {
+      "id": "p14:2020-03-29:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 2.643981180408028
+    },
+    {
+      "id": "p14:2020-03-30:original_mood",
+      "participant": "p14",
+      "label": 3,
+      "prediction": 3.3594952356383967
+    },
+    {
+      "id": "p15:2020-02-19:original_mood",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 3.3567629506965413
+    },
+    {
+      "id": "p15:2020-02-22:original_mood",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 3.3424044295835427
+    },
+    {
+      "id": "p15:2020-02-23:original_mood",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 3.429187702422462
+    },
+    {
+      "id": "p15:2020-02-24:original_mood",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 3.2289843810827255
+    },
+    {
+      "id": "p15:2020-02-26:original_mood",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 3.3445367273653974
+    },
+    {
+      "id": "p15:2020-02-27:original_mood",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 3.2870102227523734
+    },
+    {
+      "id": "p15:2020-02-28:original_mood",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 3.2856955877304013
+    },
+    {
+      "id": "p15:2020-03-01:original_mood",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 3.4373984044555703
+    },
+    {
+      "id": "p15:2020-03-02:original_mood",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 3.2953707391788645
+    },
+    {
+      "id": "p15:2020-03-17:original_mood",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 3.291362978166242
+    },
+    {
+      "id": "p15:2020-03-18:original_mood",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 3.3063262102037596
+    },
+    {
+      "id": "p15:2020-03-20:original_mood",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 3.3278762818930554
+    },
+    {
+      "id": "p15:2020-03-22:original_mood",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 3.434986460687513
+    },
+    {
+      "id": "p15:2020-03-23:original_mood",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 3.3797527247851145
+    },
+    {
+      "id": "p15:2020-03-26:original_mood",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 3.317830785759385
+    },
+    {
+      "id": "p15:2020-03-27:original_mood",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 3.3673387503955947
+    },
+    {
+      "id": "p15:2020-03-28:original_mood",
+      "participant": "p15",
+      "label": 4,
+      "prediction": 3.2628925266002318
+    },
+    {
+      "id": "p15:2020-03-29:original_mood",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 3.4381512688706595
+    },
+    {
+      "id": "p15:2020-03-30:original_mood",
+      "participant": "p15",
+      "label": 3,
+      "prediction": 3.3045001000892906
+    },
+    {
+      "id": "p16:2020-02-11:original_mood",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 3.4911894395925267
+    },
+    {
+      "id": "p16:2020-02-12:original_mood",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 3.2702476666488605
+    },
+    {
+      "id": "p16:2020-02-13:original_mood",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 3.271438169128971
+    },
+    {
+      "id": "p16:2020-02-16:original_mood",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 3.3302500436522022
+    },
+    {
+      "id": "p16:2020-02-17:original_mood",
+      "participant": "p16",
+      "label": 2,
+      "prediction": 3.273739966584858
+    },
+    {
+      "id": "p16:2020-02-18:original_mood",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 3.312617475693073
+    },
+    {
+      "id": "p16:2020-02-20:original_mood",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 3.2947413430490053
+    },
+    {
+      "id": "p16:2020-02-22:original_mood",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 3.198111046126941
+    },
+    {
+      "id": "p16:2020-02-27:original_mood",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 3.2342222073384033
+    },
+    {
+      "id": "p16:2020-02-28:original_mood",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 3.3449669685396124
+    },
+    {
+      "id": "p16:2020-03-05:original_mood",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 3.100679822052601
+    },
+    {
+      "id": "p16:2020-03-06:original_mood",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 3.2830678901537538
+    },
+    {
+      "id": "p16:2020-03-08:original_mood",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 3.178019780840003
+    },
+    {
+      "id": "p16:2020-03-11:original_mood",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 3.228495284255552
+    },
+    {
+      "id": "p16:2020-03-15:original_mood",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 3.3494295883864935
+    },
+    {
+      "id": "p16:2020-03-17:original_mood",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 3.1747043519922635
+    },
+    {
+      "id": "p16:2020-03-18:original_mood",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 3.2934608555965292
+    }
+  ],
+  "checks": {
+    "serialized_model_replay_matches": true,
+    "day_pair_scoring_matches": true
+  },
+  "source": "C:\\Users\\zimux\\Documents\\ChatGPT\\AGENT！\\psych-agent\\studies\\pmdata-cohort\\baselines\\runs\\cart-conventional-20261004-044712\\mood"
+}

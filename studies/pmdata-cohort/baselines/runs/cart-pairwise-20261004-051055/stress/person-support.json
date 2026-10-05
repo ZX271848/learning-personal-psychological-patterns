@@ -1,0 +1,16 @@
+{
+  "target": "stress",
+  "validation_counts": {
+    "positive": 12,
+    "negative": 1,
+    "zero": 3,
+    "no_comparison": 0
+  },
+  "test_counts": {
+    "positive": 9,
+    "negative": 5,
+    "zero": 2,
+    "no_comparison": 0
+  },
+  "note": "Signs of observed net pair excess, not significance. No person-level delivery filter was used."
+}

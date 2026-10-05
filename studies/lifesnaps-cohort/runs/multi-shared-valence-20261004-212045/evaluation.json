@@ -1,0 +1,5681 @@
+{
+ "enter_threshold": 0.5,
+ "judged": {
+  "fitted": {
+   "partition": "validation",
+   "variant": "fitted",
+   "enter_threshold": 0.5,
+   "nodes": {
+    "node_3a4c06546323": {
+     "participants": 22,
+     "mean_effect": 0.006,
+     "mean_effect_sd": 0.025,
+     "p_positive": 0.552,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.546,
+     "share_positive_sign": "10/22",
+     "unit": "day",
+     "participants_with_evidence": 22,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 10,
+     "title": "Days with more walking than the person's own recent week carry less negative mood",
+     "depth": 1
+    },
+    "node_58664bc79188": {
+     "participants": 18,
+     "mean_effect": 0.044,
+     "mean_effect_sd": 0.036,
+     "p_positive": 0.891,
+     "heterogeneity_sd": 0.07,
+     "p_new_participant_positive": 0.729,
+     "share_positive_sign": "11/18",
+     "unit": "day",
+     "participants_with_evidence": 18,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 11,
+     "title": "Weekend days carry less negative mood than weekdays",
+     "depth": 1
+    },
+    "node_608694872bc1": {
+     "participants": 14,
+     "mean_effect": -0.014,
+     "mean_effect_sd": 0.032,
+     "p_positive": 0.285,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.38,
+     "share_positive_sign": "4/14",
+     "unit": "day",
+     "participants_with_evidence": 14,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days with at least half an hour of at-least-moderate activity carry less negative mood",
+     "depth": 1
+    },
+    "node_d2907a66634a": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Tuesday carries more negative mood than the other six days",
+     "depth": 1
+    },
+    "node_df5d07af7c30": {
+     "participants": 9,
+     "mean_effect": -0.011,
+     "mean_effect_sd": 0.047,
+     "p_positive": 0.379,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.416,
+     "share_positive_sign": "3/9",
+     "unit": "day",
+     "participants_with_evidence": 9,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Nights under six hours of sleep carry more negative mood",
+     "depth": 1
+    },
+    "node_df9ef6f267ec": {
+     "participants": 16,
+     "mean_effect": -0.003,
+     "mean_effect_sd": 0.026,
+     "p_positive": 0.414,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.462,
+     "share_positive_sign": "8/16",
+     "unit": "day",
+     "participants_with_evidence": 16,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days with more vigorous activity than the person's own recent week carry less negative mood",
+     "depth": 1
+    },
+    "node_00bdbcaa3331": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Centre of mass of the day's steps later than the person's own recent centre",
+     "depth": 2
+    },
+    "node_03e19324c838": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Tuesday carries more negative mood than the other weekdays",
+     "depth": 2
+    },
+    "node_044b368360be": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Evening heart rate above the person's own recent evening norm",
+     "depth": 2
+    },
+    "node_04b0a6c882a7": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A short night that is longer than the person's own recent week carries more negative mood",
+     "depth": 2
+    },
+    "node_05e6365c224c": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On an exercise day, a weekend day carries the less negative mood than a weekday",
+     "depth": 2
+    },
+    "node_0720a04d61cc": {
+     "participants": 18,
+     "mean_effect": 0.052,
+     "mean_effect_sd": 0.038,
+     "p_positive": 0.918,
+     "heterogeneity_sd": 0.07,
+     "p_new_participant_positive": 0.75,
+     "share_positive_sign": "11/18",
+     "unit": "day",
+     "participants_with_evidence": 18,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 11,
+     "title": "Weekend days carry less negative mood than the remaining weekdays",
+     "depth": 2
+    },
+    "node_0ae8da217a86": {
+     "unit": "day",
+     "participants_with_evidence": 4,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Weekend days carry a more positive check-in balance than weekdays",
+     "depth": 2
+    },
+    "node_13fa3792b542": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On an exercise day, more afternoon steps than the person's own recent week carries the less negative mood",
+     "depth": 2
+    },
+    "node_15aacf3aa686": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Nights of five to six hours carry more negative mood than the very short nights under five hours",
+     "depth": 2
+    },
+    "node_191d63d9e28b": {
+     "participants": 17,
+     "mean_effect": 0.018,
+     "mean_effect_sd": 0.029,
+     "p_positive": 0.705,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.646,
+     "share_positive_sign": "9/17",
+     "unit": "day",
+     "participants_with_evidence": 17,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 9,
+     "title": "Days with more sedentary time than the person's own recent days carry more negative mood",
+     "depth": 2
+    },
+    "node_2363c393677c": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days whose movement is concentrated at midday carry less negative mood",
+     "depth": 2
+    },
+    "node_23d01bd3f54c": {
+     "participants": 6,
+     "mean_effect": 0.073,
+     "mean_effect_sd": 0.067,
+     "p_positive": 0.853,
+     "heterogeneity_sd": 0.05,
+     "p_new_participant_positive": 0.797,
+     "share_positive_sign": "4/6",
+     "unit": "day",
+     "participants_with_evidence": 6,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 4,
+     "title": "Days whose movement is concentrated in the evening carry more negative mood",
+     "depth": 2
+    },
+    "node_25529b09d8c4": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Within above-usual walking days, days that reach the person's own best of the last three days carry a more positive balance",
+     "depth": 2
+    },
+    "node_26d5bc02f117": {
+     "participants": 12,
+     "mean_effect": -0.007,
+     "mean_effect_sd": 0.03,
+     "p_positive": 0.369,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.426,
+     "share_positive_sign": "5/12",
+     "unit": "day",
+     "participants_with_evidence": 12,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Nights shorter than the cohort-typical night carry more negative mood",
+     "depth": 2
+    },
+    "node_2a3dd756f9f5": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Midday distance: a below-usual share of the day's walked distance in the 11-17 window carries the more negative mood",
+     "depth": 2
+    },
+    "node_2bef2340e3b0": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Inside short nights, the working part of the week carries more negative mood than the weekend",
+     "depth": 2
+    },
+    "node_2fe12a21d828": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Within above-usual walking days, non-REM sleeping heart rate above the person's own recent average carries a more positive balance",
+     "depth": 2
+    },
+    "node_318a0c1e38a6": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Weekend days after a night with deep sleep above the person's own 30-day average carry more negative mood",
+     "depth": 2
+    },
+    "node_36d73423116a": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Nights shorter than the person's own recent week carry more negative mood",
+     "depth": 2
+    },
+    "node_36ec2ee4805c": {
+     "participants": 8,
+     "mean_effect": 0.005,
+     "mean_effect_sd": 0.037,
+     "p_positive": 0.517,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.524,
+     "share_positive_sign": "4/8",
+     "unit": "day",
+     "participants_with_evidence": 8,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 4,
+     "title": "Vigorous activity above the person's own recent week",
+     "depth": 2
+    },
+    "node_3d2c0f7d1b14": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Weekend days with fewer steps than the person's own recent week carry more negative mood",
+     "depth": 2
+    },
+    "node_3d436e7bc5f6": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Within above-usual walking days, nights with more awake time than the person's own recent average carry more negative mood",
+     "depth": 2
+    },
+    "node_468d6d702ad3": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days less active than the same weekday a week earlier carry more negative mood",
+     "depth": 2
+    },
+    "node_49ad706159af": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Evening share of the day's steps above the person's own recent evening share",
+     "depth": 2
+    },
+    "node_4bb23f7c0c2f": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Within above-usual walking days, weekend days carry a more positive balance",
+     "depth": 2
+    },
+    "node_4cfd7b49d605": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days with a higher resting heart rate than the person's own recent week carry more negative mood",
+     "depth": 2
+    },
+    "node_60ece4db18e6": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Midday steps: a below-usual share of the day's steps in the 11-17 window carries the more negative mood",
+     "depth": 2
+    },
+    "node_6263ea72d702": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Nights with a higher sleeping heart rate than the person's own recent week carry more negative mood",
+     "depth": 2
+    },
+    "node_63774d018658": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On an exercise day, more light activity than the person's own recent week carries the less negative mood",
+     "depth": 2
+    },
+    "node_67c248d8c81e": {
+     "participants": 20,
+     "mean_effect": 0.001,
+     "mean_effect_sd": 0.022,
+     "p_positive": 0.462,
+     "heterogeneity_sd": 0.02,
+     "p_new_participant_positive": 0.491,
+     "share_positive_sign": "9/20",
+     "unit": "day",
+     "participants_with_evidence": 20,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days with less light activity than the person's own recent days carry more negative mood",
+     "depth": 2
+    },
+    "node_6b1a38a002aa": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A night whose sleeping heart rate is above the person's own recent level carries more negative mood",
+     "depth": 2
+    },
+    "node_7eb72d3d289e": {
+     "participants": 7,
+     "mean_effect": 0.003,
+     "mean_effect_sd": 0.062,
+     "p_positive": 0.502,
+     "heterogeneity_sd": 0.06,
+     "p_new_participant_positive": 0.512,
+     "share_positive_sign": "2/7",
+     "unit": "day",
+     "participants_with_evidence": 7,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 2,
+     "title": "Steps above the person's own recent week",
+     "depth": 2
+    },
+    "node_7ec4f73f5450": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A night with more deep sleep than the person's own 30-day average carries more negative mood",
+     "depth": 2
+    },
+    "node_7ec93978224b": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Mornings with a heart rate above the person's own recent mornings carry more negative mood",
+     "depth": 2
+    },
+    "node_8046bc643f1b": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Nights with lower heart-rate variability than the person's own recent week carry more negative mood",
+     "depth": 2
+    },
+    "node_806f69550e9c": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Weekdays carry more negative mood than weekend days",
+     "depth": 2
+    },
+    "node_8a802855444f": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Nights with less light sleep than the person's own baseline precede more negative mood",
+     "depth": 2
+    },
+    "node_9f07005b8cae": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Within above-usual walking days, mean heart rate above the person's own recent average carries a more positive balance",
+     "depth": 2
+    },
+    "node_a51c67ce3b7e": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Midday calories: a below-usual share of the day's calories in the 11-17 window carries the more negative mood",
+     "depth": 2
+    },
+    "node_af0b90685169": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Nightly skin temperature above the person's own recent nights",
+     "depth": 2
+    },
+    "node_b83d96fd3174": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days whose movement is centred earlier in the day carry less negative mood",
+     "depth": 2
+    },
+    "node_c8a66afb6307": {
+     "participants": 9,
+     "mean_effect": 0.031,
+     "mean_effect_sd": 0.04,
+     "p_positive": 0.769,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.699,
+     "share_positive_sign": "6/9",
+     "unit": "day",
+     "participants_with_evidence": 9,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 6,
+     "title": "Steps below the same weekday one week earlier",
+     "depth": 2
+    },
+    "node_cd316820c15d": {
+     "participants": 7,
+     "mean_effect": -0.002,
+     "mean_effect_sd": 0.042,
+     "p_positive": 0.447,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.477,
+     "share_positive_sign": "3/7",
+     "unit": "day",
+     "participants_with_evidence": 7,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Mean heart rate above the person's own recent week",
+     "depth": 2
+    },
+    "node_ce86e5626421": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Weekend days carry less negative mood than weekdays",
+     "depth": 2
+    },
+    "node_d8503d8c1fcd": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A night with more REM sleep than the person's own 30-day average carries more negative mood",
+     "depth": 2
+    },
+    "node_e4bfa5a74387": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days with almost no movement in the small hours carry more negative mood",
+     "depth": 2
+    },
+    "node_f2d512d9a482": {
+     "unit": "day",
+     "participants_with_evidence": 4,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Nights shorter than the person's own recent nights carry more negative mood",
+     "depth": 2
+    },
+    "node_f8035c2effcd": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Weekend days with more sedentary time than the person's own recent week carry more negative mood",
+     "depth": 2
+    },
+    "node_fa5be0eb3fd4": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Resting heart rate above the person's own recent week carries the more negative mood",
+     "depth": 2
+    }
+   }
+  },
+  "fixed": {
+   "partition": "validation",
+   "variant": "fixed",
+   "enter_threshold": 0.5,
+   "nodes": {
+    "node_3a4c06546323": {
+     "participants": 22,
+     "mean_effect": 0.006,
+     "mean_effect_sd": 0.025,
+     "p_positive": 0.552,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.546,
+     "share_positive_sign": "10/22",
+     "unit": "day",
+     "participants_with_evidence": 22,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 10,
+     "title": "Days with more walking than the person's own recent week carry less negative mood",
+     "depth": 1
+    },
+    "node_58664bc79188": {
+     "participants": 18,
+     "mean_effect": 0.044,
+     "mean_effect_sd": 0.036,
+     "p_positive": 0.891,
+     "heterogeneity_sd": 0.07,
+     "p_new_participant_positive": 0.729,
+     "share_positive_sign": "11/18",
+     "unit": "day",
+     "participants_with_evidence": 18,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 11,
+     "title": "Weekend days carry less negative mood than weekdays",
+     "depth": 1
+    },
+    "node_608694872bc1": {
+     "participants": 14,
+     "mean_effect": -0.014,
+     "mean_effect_sd": 0.032,
+     "p_positive": 0.285,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.38,
+     "share_positive_sign": "4/14",
+     "unit": "day",
+     "participants_with_evidence": 14,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days with at least half an hour of at-least-moderate activity carry less negative mood",
+     "depth": 1
+    },
+    "node_d2907a66634a": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Tuesday carries more negative mood than the other six days",
+     "depth": 1
+    },
+    "node_df5d07af7c30": {
+     "participants": 9,
+     "mean_effect": -0.011,
+     "mean_effect_sd": 0.047,
+     "p_positive": 0.379,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.416,
+     "share_positive_sign": "3/9",
+     "unit": "day",
+     "participants_with_evidence": 9,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Nights under six hours of sleep carry more negative mood",
+     "depth": 1
+    },
+    "node_df9ef6f267ec": {
+     "participants": 16,
+     "mean_effect": -0.003,
+     "mean_effect_sd": 0.026,
+     "p_positive": 0.414,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.462,
+     "share_positive_sign": "8/16",
+     "unit": "day",
+     "participants_with_evidence": 16,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days with more vigorous activity than the person's own recent week carry less negative mood",
+     "depth": 1
+    },
+    "node_00bdbcaa3331": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Centre of mass of the day's steps later than the person's own recent centre",
+     "depth": 2
+    },
+    "node_03e19324c838": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Tuesday carries more negative mood than the other weekdays",
+     "depth": 2
+    },
+    "node_044b368360be": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Evening heart rate above the person's own recent evening norm",
+     "depth": 2
+    },
+    "node_04b0a6c882a7": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A short night that is longer than the person's own recent week carries more negative mood",
+     "depth": 2
+    },
+    "node_05e6365c224c": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On an exercise day, a weekend day carries the less negative mood than a weekday",
+     "depth": 2
+    },
+    "node_0720a04d61cc": {
+     "participants": 18,
+     "mean_effect": 0.052,
+     "mean_effect_sd": 0.038,
+     "p_positive": 0.918,
+     "heterogeneity_sd": 0.07,
+     "p_new_participant_positive": 0.75,
+     "share_positive_sign": "11/18",
+     "unit": "day",
+     "participants_with_evidence": 18,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 11,
+     "title": "Weekend days carry less negative mood than the remaining weekdays",
+     "depth": 2
+    },
+    "node_0ae8da217a86": {
+     "unit": "day",
+     "participants_with_evidence": 4,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Weekend days carry a more positive check-in balance than weekdays",
+     "depth": 2
+    },
+    "node_13fa3792b542": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On an exercise day, more afternoon steps than the person's own recent week carries the less negative mood",
+     "depth": 2
+    },
+    "node_15aacf3aa686": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Nights of five to six hours carry more negative mood than the very short nights under five hours",
+     "depth": 2
+    },
+    "node_191d63d9e28b": {
+     "participants": 17,
+     "mean_effect": 0.018,
+     "mean_effect_sd": 0.029,
+     "p_positive": 0.705,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.646,
+     "share_positive_sign": "9/17",
+     "unit": "day",
+     "participants_with_evidence": 17,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 9,
+     "title": "Days with more sedentary time than the person's own recent days carry more negative mood",
+     "depth": 2
+    },
+    "node_2363c393677c": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days whose movement is concentrated at midday carry less negative mood",
+     "depth": 2
+    },
+    "node_23d01bd3f54c": {
+     "participants": 6,
+     "mean_effect": 0.073,
+     "mean_effect_sd": 0.067,
+     "p_positive": 0.853,
+     "heterogeneity_sd": 0.05,
+     "p_new_participant_positive": 0.797,
+     "share_positive_sign": "4/6",
+     "unit": "day",
+     "participants_with_evidence": 6,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 4,
+     "title": "Days whose movement is concentrated in the evening carry more negative mood",
+     "depth": 2
+    },
+    "node_25529b09d8c4": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Within above-usual walking days, days that reach the person's own best of the last three days carry a more positive balance",
+     "depth": 2
+    },
+    "node_26d5bc02f117": {
+     "participants": 12,
+     "mean_effect": -0.007,
+     "mean_effect_sd": 0.03,
+     "p_positive": 0.369,
+     "heterogeneity_sd": 0.03,
+     "p_new_participant_positive": 0.426,
+     "share_positive_sign": "5/12",
+     "unit": "day",
+     "participants_with_evidence": 12,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Nights shorter than the cohort-typical night carry more negative mood",
+     "depth": 2
+    },
+    "node_2a3dd756f9f5": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Midday distance: a below-usual share of the day's walked distance in the 11-17 window carries the more negative mood",
+     "depth": 2
+    },
+    "node_2bef2340e3b0": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Inside short nights, the working part of the week carries more negative mood than the weekend",
+     "depth": 2
+    },
+    "node_2fe12a21d828": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Within above-usual walking days, non-REM sleeping heart rate above the person's own recent average carries a more positive balance",
+     "depth": 2
+    },
+    "node_318a0c1e38a6": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Weekend days after a night with deep sleep above the person's own 30-day average carry more negative mood",
+     "depth": 2
+    },
+    "node_36d73423116a": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Nights shorter than the person's own recent week carry more negative mood",
+     "depth": 2
+    },
+    "node_36ec2ee4805c": {
+     "participants": 8,
+     "mean_effect": 0.005,
+     "mean_effect_sd": 0.037,
+     "p_positive": 0.517,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.524,
+     "share_positive_sign": "4/8",
+     "unit": "day",
+     "participants_with_evidence": 8,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 4,
+     "title": "Vigorous activity above the person's own recent week",
+     "depth": 2
+    },
+    "node_3d2c0f7d1b14": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Weekend days with fewer steps than the person's own recent week carry more negative mood",
+     "depth": 2
+    },
+    "node_3d436e7bc5f6": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Within above-usual walking days, nights with more awake time than the person's own recent average carry more negative mood",
+     "depth": 2
+    },
+    "node_468d6d702ad3": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days less active than the same weekday a week earlier carry more negative mood",
+     "depth": 2
+    },
+    "node_49ad706159af": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Evening share of the day's steps above the person's own recent evening share",
+     "depth": 2
+    },
+    "node_4bb23f7c0c2f": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Within above-usual walking days, weekend days carry a more positive balance",
+     "depth": 2
+    },
+    "node_4cfd7b49d605": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days with a higher resting heart rate than the person's own recent week carry more negative mood",
+     "depth": 2
+    },
+    "node_60ece4db18e6": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Midday steps: a below-usual share of the day's steps in the 11-17 window carries the more negative mood",
+     "depth": 2
+    },
+    "node_6263ea72d702": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Nights with a higher sleeping heart rate than the person's own recent week carry more negative mood",
+     "depth": 2
+    },
+    "node_63774d018658": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "On an exercise day, more light activity than the person's own recent week carries the less negative mood",
+     "depth": 2
+    },
+    "node_67c248d8c81e": {
+     "participants": 20,
+     "mean_effect": 0.001,
+     "mean_effect_sd": 0.022,
+     "p_positive": 0.462,
+     "heterogeneity_sd": 0.02,
+     "p_new_participant_positive": 0.491,
+     "share_positive_sign": "9/20",
+     "unit": "day",
+     "participants_with_evidence": 20,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Days with less light activity than the person's own recent days carry more negative mood",
+     "depth": 2
+    },
+    "node_6b1a38a002aa": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A night whose sleeping heart rate is above the person's own recent level carries more negative mood",
+     "depth": 2
+    },
+    "node_7eb72d3d289e": {
+     "participants": 7,
+     "mean_effect": 0.003,
+     "mean_effect_sd": 0.062,
+     "p_positive": 0.502,
+     "heterogeneity_sd": 0.06,
+     "p_new_participant_positive": 0.512,
+     "share_positive_sign": "2/7",
+     "unit": "day",
+     "participants_with_evidence": 7,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 2,
+     "title": "Steps above the person's own recent week",
+     "depth": 2
+    },
+    "node_7ec4f73f5450": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A night with more deep sleep than the person's own 30-day average carries more negative mood",
+     "depth": 2
+    },
+    "node_7ec93978224b": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Mornings with a heart rate above the person's own recent mornings carry more negative mood",
+     "depth": 2
+    },
+    "node_8046bc643f1b": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Nights with lower heart-rate variability than the person's own recent week carry more negative mood",
+     "depth": 2
+    },
+    "node_806f69550e9c": {
+     "unit": "day",
+     "participants_with_evidence": 2,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Weekdays carry more negative mood than weekend days",
+     "depth": 2
+    },
+    "node_8a802855444f": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Nights with less light sleep than the person's own baseline precede more negative mood",
+     "depth": 2
+    },
+    "node_9f07005b8cae": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Within above-usual walking days, mean heart rate above the person's own recent average carries a more positive balance",
+     "depth": 2
+    },
+    "node_a51c67ce3b7e": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Midday calories: a below-usual share of the day's calories in the 11-17 window carries the more negative mood",
+     "depth": 2
+    },
+    "node_af0b90685169": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Nightly skin temperature above the person's own recent nights",
+     "depth": 2
+    },
+    "node_b83d96fd3174": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days whose movement is centred earlier in the day carry less negative mood",
+     "depth": 2
+    },
+    "node_c8a66afb6307": {
+     "participants": 9,
+     "mean_effect": 0.031,
+     "mean_effect_sd": 0.04,
+     "p_positive": 0.769,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.699,
+     "share_positive_sign": "6/9",
+     "unit": "day",
+     "participants_with_evidence": 9,
+     "entered": true,
+     "label": "entered",
+     "delivered_to": 6,
+     "title": "Steps below the same weekday one week earlier",
+     "depth": 2
+    },
+    "node_cd316820c15d": {
+     "participants": 7,
+     "mean_effect": -0.002,
+     "mean_effect_sd": 0.042,
+     "p_positive": 0.447,
+     "heterogeneity_sd": 0.04,
+     "p_new_participant_positive": 0.477,
+     "share_positive_sign": "3/7",
+     "unit": "day",
+     "participants_with_evidence": 7,
+     "entered": false,
+     "label": "not entered",
+     "delivered_to": 0,
+     "title": "Mean heart rate above the person's own recent week",
+     "depth": 2
+    },
+    "node_ce86e5626421": {
+     "unit": "day",
+     "participants_with_evidence": 3,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Weekend days carry less negative mood than weekdays",
+     "depth": 2
+    },
+    "node_d8503d8c1fcd": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "A night with more REM sleep than the person's own 30-day average carries more negative mood",
+     "depth": 2
+    },
+    "node_e4bfa5a74387": {
+     "unit": "day",
+     "participants_with_evidence": 1,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Days with almost no movement in the small hours carry more negative mood",
+     "depth": 2
+    },
+    "node_f2d512d9a482": {
+     "unit": "day",
+     "participants_with_evidence": 4,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Nights shorter than the person's own recent nights carry more negative mood",
+     "depth": 2
+    },
+    "node_f8035c2effcd": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Weekend days with more sedentary time than the person's own recent week carry more negative mood",
+     "depth": 2
+    },
+    "node_fa5be0eb3fd4": {
+     "unit": "day",
+     "participants_with_evidence": 0,
+     "label": "undecidable",
+     "entered": false,
+     "delivered_to": 0,
+     "title": "Resting heart rate above the person's own recent week carries the more negative mood",
+     "depth": 2
+    }
+   }
+  }
+ },
+ "test": {
+  "fitted": {
+   "summary": {
+    "nested": {
+     "participants_answered": 20,
+     "participants_total": 33,
+     "positive": 14,
+     "negative": 6,
+     "mean_excess_over_answered": 0.0339,
+     "mean_excess_over_all": 0.0206,
+     "pooled_wins_ties_losses": [
+      294,
+      369,
+      158
+     ],
+     "in_claim_accuracy": 0.583
+    },
+    "flat": {
+     "participants_answered": 20,
+     "participants_total": 33,
+     "positive": 14,
+     "negative": 6,
+     "mean_excess_over_answered": 0.0331,
+     "mean_excess_over_all": 0.0201,
+     "pooled_wins_ties_losses": [
+      294,
+      375,
+      161
+     ],
+     "in_claim_accuracy": 0.58
+    }
+   },
+   "per_node": {
+    "node_3a4c06546323": {
+     "title": "Days with more walking than the person's own recent week carry less negative mood",
+     "label": "entered",
+     "delivered_to": 10,
+     "test_excess_delivered_mean": -0.044,
+     "n_delivered_tested": 8,
+     "test_excess_not_delivered_mean": 0.017,
+     "n_not_delivered_tested": 11,
+     "test_excess_all_with_condition": -0.024,
+     "n_with_condition_tested": 22,
+     "validation_vs_test": [
+      [
+       0.333,
+       0.014
+      ],
+      [
+       0.175,
+       0.042
+      ],
+      [
+       0.15,
+       -0.117
+      ],
+      [
+       0.143,
+       0.1
+      ],
+      [
+       0.104,
+       -0.25
+      ],
+      [
+       0.086,
+       -0.012
+      ],
+      [
+       0.071,
+       -0.125
+      ],
+      [
+       0.06,
+       0.0
+      ],
+      [
+       0.0,
+       0.125
+      ],
+      [
+       0.0,
+       -0.312
+      ],
+      [
+       -0.008,
+       0.264
+      ],
+      [
+       -0.047,
+       0.06
+      ],
+      [
+       -0.054,
+       0.0
+      ],
+      [
+       -0.083,
+       -0.029
+      ],
+      [
+       -0.125,
+       0.278
+      ],
+      [
+       -0.131,
+       -0.15
+      ],
+      [
+       -0.155,
+       0.143
+      ],
+      [
+       -0.208,
+       -0.062
+      ],
+      [
+       -0.23,
+       -0.125
+      ]
+     ]
+    },
+    "node_58664bc79188": {
+     "title": "Weekend days carry less negative mood than weekdays",
+     "label": "entered",
+     "delivered_to": 11,
+     "test_excess_delivered_mean": 0.251,
+     "n_delivered_tested": 8,
+     "test_excess_not_delivered_mean": 0.052,
+     "n_not_delivered_tested": 7,
+     "test_excess_all_with_condition": 0.137,
+     "n_with_condition_tested": 18,
+     "validation_vs_test": [
+      [
+       0.319,
+       0.111
+      ],
+      [
+       0.281,
+       0.167
+      ],
+      [
+       0.278,
+       0.417
+      ],
+      [
+       0.25,
+       0.278
+      ],
+      [
+       0.25,
+       0.111
+      ],
+      [
+       0.139,
+       0.278
+      ],
+      [
+       0.096,
+       0.311
+      ],
+      [
+       0.047,
+       0.333
+      ],
+      [
+       0.0,
+       0.111
+      ],
+      [
+       -0.047,
+       0.0
+      ],
+      [
+       -0.062,
+       0.156
+      ],
+      [
+       -0.062,
+       0.056
+      ],
+      [
+       -0.064,
+       0.142
+      ],
+      [
+       -0.214,
+       -0.047
+      ],
+      [
+       -0.333,
+       -0.056
+      ]
+     ]
+    },
+    "node_608694872bc1": {
+     "title": "Days with at least half an hour of at-least-moderate activity carry less negative mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.076,
+     "n_not_delivered_tested": 12,
+     "test_excess_all_with_condition": 0.051,
+     "n_with_condition_tested": 15,
+     "validation_vs_test": [
+      [
+       0.286,
+       0.037
+      ],
+      [
+       0.222,
+       -0.125
+      ],
+      [
+       0.091,
+       0.133
+      ],
+      [
+       0.0,
+       0.143
+      ],
+      [
+       -0.069,
+       0.095
+      ],
+      [
+       -0.071,
+       -0.014
+      ],
+      [
+       -0.083,
+       -0.024
+      ],
+      [
+       -0.107,
+       -0.179
+      ],
+      [
+       -0.125,
+       0.3
+      ],
+      [
+       -0.167,
+       0.234
+      ],
+      [
+       -0.175,
+       0.312
+      ],
+      [
+       -0.2,
+       0.0
+      ]
+     ]
+    },
+    "node_d2907a66634a": {
+     "title": "Tuesday carries more negative mood than the other six days",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_df5d07af7c30": {
+     "title": "Nights under six hours of sleep carry more negative mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.108,
+     "n_not_delivered_tested": 6,
+     "test_excess_all_with_condition": 0.136,
+     "n_with_condition_tested": 10,
+     "validation_vs_test": [
+      [
+       0.25,
+       -0.069
+      ],
+      [
+       0.222,
+       0.278
+      ],
+      [
+       -0.025,
+       0.4
+      ],
+      [
+       -0.054,
+       0.0
+      ],
+      [
+       -0.062,
+       -0.1
+      ],
+      [
+       -0.15,
+       0.139
+      ]
+     ]
+    },
+    "node_df9ef6f267ec": {
+     "title": "Days with more vigorous activity than the person's own recent week carry less negative mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.028,
+     "n_not_delivered_tested": 11,
+     "test_excess_all_with_condition": 0.006,
+     "n_with_condition_tested": 18,
+     "validation_vs_test": [
+      [
+       0.25,
+       -0.06
+      ],
+      [
+       0.143,
+       0.1
+      ],
+      [
+       0.139,
+       0.125
+      ],
+      [
+       0.093,
+       0.212
+      ],
+      [
+       0.071,
+       -0.083
+      ],
+      [
+       0.033,
+       -0.179
+      ],
+      [
+       -0.062,
+       0.143
+      ],
+      [
+       -0.062,
+       -0.171
+      ],
+      [
+       -0.1,
+       0.024
+      ],
+      [
+       -0.125,
+       0.271
+      ],
+      [
+       -0.219,
+       -0.075
+      ]
+     ]
+    },
+    "node_00bdbcaa3331": {
+     "title": "Centre of mass of the day's steps later than the person's own recent centre",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_03e19324c838": {
+     "title": "Tuesday carries more negative mood than the other weekdays",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_044b368360be": {
+     "title": "Evening heart rate above the person's own recent evening norm",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_04b0a6c882a7": {
+     "title": "A short night that is longer than the person's own recent week carries more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_05e6365c224c": {
+     "title": "On an exercise day, a weekend day carries the less negative mood than a weekday",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_0720a04d61cc": {
+     "title": "Weekend days carry less negative mood than the remaining weekdays",
+     "label": "entered",
+     "delivered_to": 11,
+     "test_excess_delivered_mean": 0.254,
+     "n_delivered_tested": 8,
+     "test_excess_not_delivered_mean": 0.069,
+     "n_not_delivered_tested": 7,
+     "test_excess_all_with_condition": 0.147,
+     "n_with_condition_tested": 18,
+     "validation_vs_test": [
+      [
+       0.339,
+       0.156
+      ],
+      [
+       0.321,
+       0.268
+      ],
+      [
+       0.286,
+       0.406
+      ],
+      [
+       0.271,
+       0.125
+      ],
+      [
+       0.229,
+       0.125
+      ],
+      [
+       0.172,
+       0.286
+      ],
+      [
+       0.091,
+       0.343
+      ],
+      [
+       0.036,
+       0.321
+      ],
+      [
+       0.0,
+       0.143
+      ],
+      [
+       -0.036,
+       0.0
+      ],
+      [
+       -0.054,
+       0.196
+      ],
+      [
+       -0.071,
+       0.071
+      ],
+      [
+       -0.089,
+       0.178
+      ],
+      [
+       -0.2,
+       -0.089
+      ],
+      [
+       -0.286,
+       -0.016
+      ]
+     ]
+    },
+    "node_0ae8da217a86": {
+     "title": "Weekend days carry a more positive check-in balance than weekdays",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_13fa3792b542": {
+     "title": "On an exercise day, more afternoon steps than the person's own recent week carries the less negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_15aacf3aa686": {
+     "title": "Nights of five to six hours carry more negative mood than the very short nights under five hours",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_191d63d9e28b": {
+     "title": "Days with more sedentary time than the person's own recent days carry more negative mood",
+     "label": "entered",
+     "delivered_to": 9,
+     "test_excess_delivered_mean": -0.02,
+     "n_delivered_tested": 8,
+     "test_excess_not_delivered_mean": 0.018,
+     "n_not_delivered_tested": 7,
+     "test_excess_all_with_condition": -0.005,
+     "n_with_condition_tested": 23,
+     "validation_vs_test": [
+      [
+       0.304,
+       0.117
+      ],
+      [
+       0.304,
+       0.094
+      ],
+      [
+       0.3,
+       -0.275
+      ],
+      [
+       0.167,
+       -0.029
+      ],
+      [
+       0.1,
+       -0.057
+      ],
+      [
+       0.083,
+       -0.033
+      ],
+      [
+       0.062,
+       -0.029
+      ],
+      [
+       0.017,
+       0.054
+      ],
+      [
+       0.0,
+       0.111
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -0.025,
+       -0.183
+      ],
+      [
+       -0.029,
+       0.167
+      ],
+      [
+       -0.071,
+       -0.1
+      ],
+      [
+       -0.093,
+       0.134
+      ],
+      [
+       -0.25,
+       0.0
+      ]
+     ]
+    },
+    "node_2363c393677c": {
+     "title": "Days whose movement is concentrated at midday carry less negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_23d01bd3f54c": {
+     "title": "Days whose movement is concentrated in the evening carry more negative mood",
+     "label": "entered",
+     "delivered_to": 4,
+     "test_excess_delivered_mean": -0.083,
+     "n_delivered_tested": 1,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": -0.002,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": [
+      [
+       0.042,
+       -0.083
+      ]
+     ]
+    },
+    "node_25529b09d8c4": {
+     "title": "Within above-usual walking days, days that reach the person's own best of the last three days carry a more positive balance",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_26d5bc02f117": {
+     "title": "Nights shorter than the cohort-typical night carry more negative mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.196,
+     "n_not_delivered_tested": 4,
+     "test_excess_all_with_condition": 0.111,
+     "n_with_condition_tested": 9,
+     "validation_vs_test": [
+      [
+       0.183,
+       0.2
+      ],
+      [
+       0.1,
+       0.214
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -0.089,
+       0.371
+      ]
+     ]
+    },
+    "node_2a3dd756f9f5": {
+     "title": "Midday distance: a below-usual share of the day's walked distance in the 11-17 window carries the more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_2bef2340e3b0": {
+     "title": "Inside short nights, the working part of the week carries more negative mood than the weekend",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_2fe12a21d828": {
+     "title": "Within above-usual walking days, non-REM sleeping heart rate above the person's own recent average carries a more positive balance",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_318a0c1e38a6": {
+     "title": "Weekend days after a night with deep sleep above the person's own 30-day average carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_36d73423116a": {
+     "title": "Nights shorter than the person's own recent week carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_36ec2ee4805c": {
+     "title": "Vigorous activity above the person's own recent week",
+     "label": "entered",
+     "delivered_to": 4,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_3d2c0f7d1b14": {
+     "title": "Weekend days with fewer steps than the person's own recent week carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_3d436e7bc5f6": {
+     "title": "Within above-usual walking days, nights with more awake time than the person's own recent average carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_468d6d702ad3": {
+     "title": "Days less active than the same weekday a week earlier carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_49ad706159af": {
+     "title": "Evening share of the day's steps above the person's own recent evening share",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_4bb23f7c0c2f": {
+     "title": "Within above-usual walking days, weekend days carry a more positive balance",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_4cfd7b49d605": {
+     "title": "Days with a higher resting heart rate than the person's own recent week carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_60ece4db18e6": {
+     "title": "Midday steps: a below-usual share of the day's steps in the 11-17 window carries the more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_6263ea72d702": {
+     "title": "Nights with a higher sleeping heart rate than the person's own recent week carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_63774d018658": {
+     "title": "On an exercise day, more light activity than the person's own recent week carries the less negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_67c248d8c81e": {
+     "title": "Days with less light activity than the person's own recent days carry more negative mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": -0.054,
+     "n_not_delivered_tested": 17,
+     "test_excess_all_with_condition": -0.039,
+     "n_with_condition_tested": 21,
+     "validation_vs_test": [
+      [
+       0.4,
+       0.067
+      ],
+      [
+       0.286,
+       0.161
+      ],
+      [
+       0.232,
+       0.0
+      ],
+      [
+       0.167,
+       -0.171
+      ],
+      [
+       0.15,
+       -0.2
+      ],
+      [
+       0.117,
+       -0.25
+      ],
+      [
+       0.089,
+       -0.056
+      ],
+      [
+       0.054,
+       -0.054
+      ],
+      [
+       0.047,
+       0.233
+      ],
+      [
+       0.0,
+       -0.2
+      ],
+      [
+       -0.067,
+       -0.033
+      ],
+      [
+       -0.071,
+       -0.125
+      ],
+      [
+       -0.083,
+       -0.15
+      ],
+      [
+       -0.12,
+       -0.125
+      ],
+      [
+       -0.156,
+       -0.15
+      ],
+      [
+       -0.18,
+       0.134
+      ],
+      [
+       -0.25,
+       0.0
+      ]
+     ]
+    },
+    "node_6b1a38a002aa": {
+     "title": "A night whose sleeping heart rate is above the person's own recent level carries more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_7eb72d3d289e": {
+     "title": "Steps above the person's own recent week",
+     "label": "entered",
+     "delivered_to": 2,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_7ec4f73f5450": {
+     "title": "A night with more deep sleep than the person's own 30-day average carries more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_7ec93978224b": {
+     "title": "Mornings with a heart rate above the person's own recent mornings carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_8046bc643f1b": {
+     "title": "Nights with lower heart-rate variability than the person's own recent week carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_806f69550e9c": {
+     "title": "Weekdays carry more negative mood than weekend days",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_8a802855444f": {
+     "title": "Nights with less light sleep than the person's own baseline precede more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_9f07005b8cae": {
+     "title": "Within above-usual walking days, mean heart rate above the person's own recent average carries a more positive balance",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_a51c67ce3b7e": {
+     "title": "Midday calories: a below-usual share of the day's calories in the 11-17 window carries the more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_af0b90685169": {
+     "title": "Nightly skin temperature above the person's own recent nights",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_b83d96fd3174": {
+     "title": "Days whose movement is centred earlier in the day carry less negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_c8a66afb6307": {
+     "title": "Steps below the same weekday one week earlier",
+     "label": "entered",
+     "delivered_to": 6,
+     "test_excess_delivered_mean": -0.086,
+     "n_delivered_tested": 4,
+     "test_excess_not_delivered_mean": 0.25,
+     "n_not_delivered_tested": 1,
+     "test_excess_all_with_condition": -0.026,
+     "n_with_condition_tested": 10,
+     "validation_vs_test": [
+      [
+       0.188,
+       -0.219
+      ],
+      [
+       0.067,
+       -0.232
+      ],
+      [
+       0.042,
+       -0.325
+      ],
+      [
+       0.025,
+       0.433
+      ],
+      [
+       0.0,
+       0.25
+      ]
+     ]
+    },
+    "node_cd316820c15d": {
+     "title": "Mean heart rate above the person's own recent week",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.0,
+     "n_not_delivered_tested": 1,
+     "test_excess_all_with_condition": 0.01,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": [
+      [
+       0.125,
+       0.0
+      ]
+     ]
+    },
+    "node_ce86e5626421": {
+     "title": "Weekend days carry less negative mood than weekdays",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_d8503d8c1fcd": {
+     "title": "A night with more REM sleep than the person's own 30-day average carries more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_e4bfa5a74387": {
+     "title": "Days with almost no movement in the small hours carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_f2d512d9a482": {
+     "title": "Nights shorter than the person's own recent nights carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_f8035c2effcd": {
+     "title": "Weekend days with more sedentary time than the person's own recent week carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_fa5be0eb3fd4": {
+     "title": "Resting heart rate above the person's own recent week carries the more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    }
+   },
+   "per_participant": {
+    "621e2e8e67b776a24055b564": {
+     "flat": {
+      "days": 9,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 9,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e2ed667b776a24085d8d1": {
+     "flat": {
+      "days": 10,
+      "declared_pairs": 16,
+      "wins": 2,
+      "ties": 5,
+      "losses": 9,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.07777777777777778,
+      "in_claim_accuracy": 0.28125
+     },
+     "nested": {
+      "days": 10,
+      "declared_pairs": 16,
+      "wins": 2,
+      "ties": 5,
+      "losses": 9,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.07777777777777778,
+      "in_claim_accuracy": 0.28125
+     }
+    },
+    "621e2f1b67b776a240b3d87c": {
+     "flat": {
+      "days": 10,
+      "declared_pairs": 24,
+      "wins": 5,
+      "ties": 16,
+      "losses": 3,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.022222222222222223,
+      "in_claim_accuracy": 0.5416666666666666
+     },
+     "nested": {
+      "days": 10,
+      "declared_pairs": 24,
+      "wins": 5,
+      "ties": 16,
+      "losses": 3,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.022222222222222223,
+      "in_claim_accuracy": 0.5416666666666666
+     }
+    },
+    "621e2f3967b776a240c654db": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e2f7a67b776a240f14425": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 51,
+      "wins": 21,
+      "ties": 23,
+      "losses": 7,
+      "conflict_pairs": 3,
+      "all_pair_excess": 0.08974358974358974,
+      "in_claim_accuracy": 0.6372549019607843
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 51,
+      "wins": 21,
+      "ties": 23,
+      "losses": 7,
+      "conflict_pairs": 3,
+      "all_pair_excess": 0.08974358974358974,
+      "in_claim_accuracy": 0.6372549019607843
+     }
+    },
+    "621e2f9167b776a240011ccb": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 20,
+      "wins": 3,
+      "ties": 1,
+      "losses": 16,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.08333333333333333,
+      "in_claim_accuracy": 0.175
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 20,
+      "wins": 3,
+      "ties": 1,
+      "losses": 16,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.08333333333333333,
+      "in_claim_accuracy": 0.175
+     }
+    },
+    "621e2fb367b776a24015accd": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 49,
+      "wins": 12,
+      "ties": 33,
+      "losses": 4,
+      "conflict_pairs": 6,
+      "all_pair_excess": 0.05128205128205128,
+      "in_claim_accuracy": 0.5816326530612245
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 49,
+      "wins": 12,
+      "ties": 33,
+      "losses": 4,
+      "conflict_pairs": 6,
+      "all_pair_excess": 0.05128205128205128,
+      "in_claim_accuracy": 0.5816326530612245
+     }
+    },
+    "621e2fce67b776a240279baa": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 47,
+      "wins": 25,
+      "ties": 10,
+      "losses": 12,
+      "conflict_pairs": 6,
+      "all_pair_excess": 0.08333333333333333,
+      "in_claim_accuracy": 0.6382978723404256
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 47,
+      "wins": 25,
+      "ties": 10,
+      "losses": 12,
+      "conflict_pairs": 6,
+      "all_pair_excess": 0.08333333333333333,
+      "in_claim_accuracy": 0.6382978723404256
+     }
+    },
+    "621e2ff067b776a2403eb737": {
+     "flat": {
+      "days": 12,
+      "declared_pairs": 41,
+      "wins": 9,
+      "ties": 11,
+      "losses": 21,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.09090909090909091,
+      "in_claim_accuracy": 0.35365853658536583
+     },
+     "nested": {
+      "days": 12,
+      "declared_pairs": 41,
+      "wins": 9,
+      "ties": 11,
+      "losses": 21,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.09090909090909091,
+      "in_claim_accuracy": 0.35365853658536583
+     }
+    },
+    "621e30c867b776a240d4aa6c": {
+     "flat": {
+      "days": 12,
+      "declared_pairs": 32,
+      "wins": 16,
+      "ties": 11,
+      "losses": 5,
+      "conflict_pairs": 4,
+      "all_pair_excess": 0.08333333333333333,
+      "in_claim_accuracy": 0.671875
+     },
+     "nested": {
+      "days": 12,
+      "declared_pairs": 32,
+      "wins": 16,
+      "ties": 11,
+      "losses": 5,
+      "conflict_pairs": 4,
+      "all_pair_excess": 0.08333333333333333,
+      "in_claim_accuracy": 0.671875
+     }
+    },
+    "621e30e267b776a240e5bf90": {
+     "flat": {
+      "days": 11,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 11,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e30e467b776a240e817c7": {
+     "flat": {
+      "days": 9,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 9,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e30f467b776a240f22944": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 51,
+      "wins": 12,
+      "ties": 33,
+      "losses": 6,
+      "conflict_pairs": 4,
+      "all_pair_excess": 0.038461538461538464,
+      "in_claim_accuracy": 0.5588235294117647
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 51,
+      "wins": 12,
+      "ties": 33,
+      "losses": 6,
+      "conflict_pairs": 4,
+      "all_pair_excess": 0.038461538461538464,
+      "in_claim_accuracy": 0.5588235294117647
+     }
+    },
+    "621e310d67b776a24003096d": {
+     "flat": {
+      "days": 10,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 10,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e312a67b776a240164d59": {
+     "flat": {
+      "days": 10,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 10,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e314867b776a24029ebf9": {
+     "flat": {
+      "days": 8,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 8,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e323667b776a240f19134": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e324e67b776a2400191cb": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 40,
+      "wins": 12,
+      "ties": 24,
+      "losses": 4,
+      "conflict_pairs": 8,
+      "all_pair_excess": 0.05128205128205128,
+      "in_claim_accuracy": 0.6
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 40,
+      "wins": 12,
+      "ties": 24,
+      "losses": 4,
+      "conflict_pairs": 8,
+      "all_pair_excess": 0.05128205128205128,
+      "in_claim_accuracy": 0.6
+     }
+    },
+    "621e326767b776a24012e179": {
+     "flat": {
+      "days": 9,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 9,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e329067b776a2402ffad2": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 36,
+      "wins": 0,
+      "ties": 27,
+      "losses": 9,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.057692307692307696,
+      "in_claim_accuracy": 0.375
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 36,
+      "wins": 0,
+      "ties": 27,
+      "losses": 9,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.057692307692307696,
+      "in_claim_accuracy": 0.375
+     }
+    },
+    "621e32af67b776a24045b4cf": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 55,
+      "wins": 29,
+      "ties": 17,
+      "losses": 9,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.1282051282051282,
+      "in_claim_accuracy": 0.6818181818181818
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 51,
+      "wins": 29,
+      "ties": 15,
+      "losses": 7,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.14102564102564102,
+      "in_claim_accuracy": 0.7156862745098039
+     }
+    },
+    "621e32d067b776a2405b7d54": {
+     "flat": {
+      "days": 10,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 10,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e331067b776a24085dd3f": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 49,
+      "wins": 30,
+      "ties": 17,
+      "losses": 2,
+      "conflict_pairs": 4,
+      "all_pair_excess": 0.1794871794871795,
+      "in_claim_accuracy": 0.7857142857142857
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 49,
+      "wins": 30,
+      "ties": 17,
+      "losses": 2,
+      "conflict_pairs": 4,
+      "all_pair_excess": 0.1794871794871795,
+      "in_claim_accuracy": 0.7857142857142857
+     }
+    },
+    "621e335a67b776a240bb12ff": {
+     "flat": {
+      "days": 11,
+      "declared_pairs": 34,
+      "wins": 0,
+      "ties": 18,
+      "losses": 16,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.14545454545454545,
+      "in_claim_accuracy": 0.2647058823529412
+     },
+     "nested": {
+      "days": 11,
+      "declared_pairs": 34,
+      "wins": 0,
+      "ties": 18,
+      "losses": 16,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.14545454545454545,
+      "in_claim_accuracy": 0.2647058823529412
+     }
+    },
+    "621e337667b776a240ce78ab": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 49,
+      "wins": 14,
+      "ties": 24,
+      "losses": 11,
+      "conflict_pairs": 14,
+      "all_pair_excess": 0.019230769230769232,
+      "in_claim_accuracy": 0.5306122448979592
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 49,
+      "wins": 14,
+      "ties": 24,
+      "losses": 11,
+      "conflict_pairs": 14,
+      "all_pair_excess": 0.019230769230769232,
+      "in_claim_accuracy": 0.5306122448979592
+     }
+    },
+    "621e33b067b776a240f39e56": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 44,
+      "wins": 9,
+      "ties": 32,
+      "losses": 3,
+      "conflict_pairs": 15,
+      "all_pair_excess": 0.038461538461538464,
+      "in_claim_accuracy": 0.5681818181818182
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 44,
+      "wins": 9,
+      "ties": 32,
+      "losses": 3,
+      "conflict_pairs": 15,
+      "all_pair_excess": 0.038461538461538464,
+      "in_claim_accuracy": 0.5681818181818182
+     }
+    },
+    "621e33cf67b776a240087de9": {
+     "flat": {
+      "days": 12,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 12,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e340467b776a2402d7982": {
+     "flat": {
+      "days": 8,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 8,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e34ff67b776a240e446d6": {
+     "flat": {
+      "days": 11,
+      "declared_pairs": 31,
+      "wins": 7,
+      "ties": 18,
+      "losses": 6,
+      "conflict_pairs": 14,
+      "all_pair_excess": 0.00909090909090909,
+      "in_claim_accuracy": 0.5161290322580645
+     },
+     "nested": {
+      "days": 11,
+      "declared_pairs": 31,
+      "wins": 7,
+      "ties": 18,
+      "losses": 6,
+      "conflict_pairs": 14,
+      "all_pair_excess": 0.00909090909090909,
+      "in_claim_accuracy": 0.5161290322580645
+     }
+    },
+    "621e351a67b776a240f6204b": {
+     "flat": {
+      "days": 12,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 12,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e362467b776a2404ad513": {
+     "flat": {
+      "days": 17,
+      "declared_pairs": 28,
+      "wins": 0,
+      "ties": 15,
+      "losses": 13,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.04779411764705882,
+      "in_claim_accuracy": 0.26785714285714285
+     },
+     "nested": {
+      "days": 17,
+      "declared_pairs": 28,
+      "wins": 0,
+      "ties": 15,
+      "losses": 13,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.04779411764705882,
+      "in_claim_accuracy": 0.26785714285714285
+     }
+    },
+    "621e366567b776a24076a727": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 36,
+      "wins": 24,
+      "ties": 12,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.15384615384615385,
+      "in_claim_accuracy": 0.8333333333333334
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 36,
+      "wins": 24,
+      "ties": 12,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.15384615384615385,
+      "in_claim_accuracy": 0.8333333333333334
+     }
+    },
+    "621e36f967b776a240e5e7c9": {
+     "flat": {
+      "days": 17,
+      "declared_pairs": 97,
+      "wins": 64,
+      "ties": 28,
+      "losses": 5,
+      "conflict_pairs": 9,
+      "all_pair_excess": 0.21691176470588236,
+      "in_claim_accuracy": 0.8041237113402062
+     },
+     "nested": {
+      "days": 17,
+      "declared_pairs": 92,
+      "wins": 64,
+      "ties": 24,
+      "losses": 4,
+      "conflict_pairs": 9,
+      "all_pair_excess": 0.22058823529411764,
+      "in_claim_accuracy": 0.8260869565217391
+     }
+    }
+   }
+  },
+  "fixed": {
+   "summary": {
+    "nested": {
+     "participants_answered": 20,
+     "participants_total": 33,
+     "positive": 14,
+     "negative": 6,
+     "mean_excess_over_answered": 0.0339,
+     "mean_excess_over_all": 0.0206,
+     "pooled_wins_ties_losses": [
+      294,
+      369,
+      158
+     ],
+     "in_claim_accuracy": 0.583
+    },
+    "flat": {
+     "participants_answered": 20,
+     "participants_total": 33,
+     "positive": 14,
+     "negative": 6,
+     "mean_excess_over_answered": 0.0331,
+     "mean_excess_over_all": 0.0201,
+     "pooled_wins_ties_losses": [
+      294,
+      375,
+      161
+     ],
+     "in_claim_accuracy": 0.58
+    }
+   },
+   "per_node": {
+    "node_3a4c06546323": {
+     "title": "Days with more walking than the person's own recent week carry less negative mood",
+     "label": "entered",
+     "delivered_to": 10,
+     "test_excess_delivered_mean": -0.044,
+     "n_delivered_tested": 8,
+     "test_excess_not_delivered_mean": 0.017,
+     "n_not_delivered_tested": 11,
+     "test_excess_all_with_condition": -0.024,
+     "n_with_condition_tested": 22,
+     "validation_vs_test": [
+      [
+       0.333,
+       0.014
+      ],
+      [
+       0.175,
+       0.042
+      ],
+      [
+       0.15,
+       -0.117
+      ],
+      [
+       0.143,
+       0.1
+      ],
+      [
+       0.104,
+       -0.25
+      ],
+      [
+       0.086,
+       -0.012
+      ],
+      [
+       0.071,
+       -0.125
+      ],
+      [
+       0.06,
+       0.0
+      ],
+      [
+       0.0,
+       0.125
+      ],
+      [
+       0.0,
+       -0.312
+      ],
+      [
+       -0.008,
+       0.264
+      ],
+      [
+       -0.047,
+       0.06
+      ],
+      [
+       -0.054,
+       0.0
+      ],
+      [
+       -0.083,
+       -0.029
+      ],
+      [
+       -0.125,
+       0.278
+      ],
+      [
+       -0.131,
+       -0.15
+      ],
+      [
+       -0.155,
+       0.143
+      ],
+      [
+       -0.208,
+       -0.062
+      ],
+      [
+       -0.23,
+       -0.125
+      ]
+     ]
+    },
+    "node_58664bc79188": {
+     "title": "Weekend days carry less negative mood than weekdays",
+     "label": "entered",
+     "delivered_to": 11,
+     "test_excess_delivered_mean": 0.251,
+     "n_delivered_tested": 8,
+     "test_excess_not_delivered_mean": 0.052,
+     "n_not_delivered_tested": 7,
+     "test_excess_all_with_condition": 0.137,
+     "n_with_condition_tested": 18,
+     "validation_vs_test": [
+      [
+       0.319,
+       0.111
+      ],
+      [
+       0.281,
+       0.167
+      ],
+      [
+       0.278,
+       0.417
+      ],
+      [
+       0.25,
+       0.278
+      ],
+      [
+       0.25,
+       0.111
+      ],
+      [
+       0.139,
+       0.278
+      ],
+      [
+       0.096,
+       0.311
+      ],
+      [
+       0.047,
+       0.333
+      ],
+      [
+       0.0,
+       0.111
+      ],
+      [
+       -0.047,
+       0.0
+      ],
+      [
+       -0.062,
+       0.156
+      ],
+      [
+       -0.062,
+       0.056
+      ],
+      [
+       -0.064,
+       0.142
+      ],
+      [
+       -0.214,
+       -0.047
+      ],
+      [
+       -0.333,
+       -0.056
+      ]
+     ]
+    },
+    "node_608694872bc1": {
+     "title": "Days with at least half an hour of at-least-moderate activity carry less negative mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.076,
+     "n_not_delivered_tested": 12,
+     "test_excess_all_with_condition": 0.051,
+     "n_with_condition_tested": 15,
+     "validation_vs_test": [
+      [
+       0.286,
+       0.037
+      ],
+      [
+       0.222,
+       -0.125
+      ],
+      [
+       0.091,
+       0.133
+      ],
+      [
+       0.0,
+       0.143
+      ],
+      [
+       -0.069,
+       0.095
+      ],
+      [
+       -0.071,
+       -0.014
+      ],
+      [
+       -0.083,
+       -0.024
+      ],
+      [
+       -0.107,
+       -0.179
+      ],
+      [
+       -0.125,
+       0.3
+      ],
+      [
+       -0.167,
+       0.234
+      ],
+      [
+       -0.175,
+       0.312
+      ],
+      [
+       -0.2,
+       0.0
+      ]
+     ]
+    },
+    "node_d2907a66634a": {
+     "title": "Tuesday carries more negative mood than the other six days",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_df5d07af7c30": {
+     "title": "Nights under six hours of sleep carry more negative mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.108,
+     "n_not_delivered_tested": 6,
+     "test_excess_all_with_condition": 0.136,
+     "n_with_condition_tested": 10,
+     "validation_vs_test": [
+      [
+       0.25,
+       -0.069
+      ],
+      [
+       0.222,
+       0.278
+      ],
+      [
+       -0.025,
+       0.4
+      ],
+      [
+       -0.054,
+       0.0
+      ],
+      [
+       -0.062,
+       -0.1
+      ],
+      [
+       -0.15,
+       0.139
+      ]
+     ]
+    },
+    "node_df9ef6f267ec": {
+     "title": "Days with more vigorous activity than the person's own recent week carry less negative mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.028,
+     "n_not_delivered_tested": 11,
+     "test_excess_all_with_condition": 0.006,
+     "n_with_condition_tested": 18,
+     "validation_vs_test": [
+      [
+       0.25,
+       -0.06
+      ],
+      [
+       0.143,
+       0.1
+      ],
+      [
+       0.139,
+       0.125
+      ],
+      [
+       0.093,
+       0.212
+      ],
+      [
+       0.071,
+       -0.083
+      ],
+      [
+       0.033,
+       -0.179
+      ],
+      [
+       -0.062,
+       0.143
+      ],
+      [
+       -0.062,
+       -0.171
+      ],
+      [
+       -0.1,
+       0.024
+      ],
+      [
+       -0.125,
+       0.271
+      ],
+      [
+       -0.219,
+       -0.075
+      ]
+     ]
+    },
+    "node_00bdbcaa3331": {
+     "title": "Centre of mass of the day's steps later than the person's own recent centre",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_03e19324c838": {
+     "title": "Tuesday carries more negative mood than the other weekdays",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_044b368360be": {
+     "title": "Evening heart rate above the person's own recent evening norm",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_04b0a6c882a7": {
+     "title": "A short night that is longer than the person's own recent week carries more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_05e6365c224c": {
+     "title": "On an exercise day, a weekend day carries the less negative mood than a weekday",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_0720a04d61cc": {
+     "title": "Weekend days carry less negative mood than the remaining weekdays",
+     "label": "entered",
+     "delivered_to": 11,
+     "test_excess_delivered_mean": 0.254,
+     "n_delivered_tested": 8,
+     "test_excess_not_delivered_mean": 0.069,
+     "n_not_delivered_tested": 7,
+     "test_excess_all_with_condition": 0.147,
+     "n_with_condition_tested": 18,
+     "validation_vs_test": [
+      [
+       0.339,
+       0.156
+      ],
+      [
+       0.321,
+       0.268
+      ],
+      [
+       0.286,
+       0.406
+      ],
+      [
+       0.271,
+       0.125
+      ],
+      [
+       0.229,
+       0.125
+      ],
+      [
+       0.172,
+       0.286
+      ],
+      [
+       0.091,
+       0.343
+      ],
+      [
+       0.036,
+       0.321
+      ],
+      [
+       0.0,
+       0.143
+      ],
+      [
+       -0.036,
+       0.0
+      ],
+      [
+       -0.054,
+       0.196
+      ],
+      [
+       -0.071,
+       0.071
+      ],
+      [
+       -0.089,
+       0.178
+      ],
+      [
+       -0.2,
+       -0.089
+      ],
+      [
+       -0.286,
+       -0.016
+      ]
+     ]
+    },
+    "node_0ae8da217a86": {
+     "title": "Weekend days carry a more positive check-in balance than weekdays",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_13fa3792b542": {
+     "title": "On an exercise day, more afternoon steps than the person's own recent week carries the less negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_15aacf3aa686": {
+     "title": "Nights of five to six hours carry more negative mood than the very short nights under five hours",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_191d63d9e28b": {
+     "title": "Days with more sedentary time than the person's own recent days carry more negative mood",
+     "label": "entered",
+     "delivered_to": 9,
+     "test_excess_delivered_mean": -0.02,
+     "n_delivered_tested": 8,
+     "test_excess_not_delivered_mean": 0.018,
+     "n_not_delivered_tested": 7,
+     "test_excess_all_with_condition": -0.005,
+     "n_with_condition_tested": 23,
+     "validation_vs_test": [
+      [
+       0.304,
+       0.117
+      ],
+      [
+       0.304,
+       0.094
+      ],
+      [
+       0.3,
+       -0.275
+      ],
+      [
+       0.167,
+       -0.029
+      ],
+      [
+       0.1,
+       -0.057
+      ],
+      [
+       0.083,
+       -0.033
+      ],
+      [
+       0.062,
+       -0.029
+      ],
+      [
+       0.017,
+       0.054
+      ],
+      [
+       0.0,
+       0.111
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -0.025,
+       -0.183
+      ],
+      [
+       -0.029,
+       0.167
+      ],
+      [
+       -0.071,
+       -0.1
+      ],
+      [
+       -0.093,
+       0.134
+      ],
+      [
+       -0.25,
+       0.0
+      ]
+     ]
+    },
+    "node_2363c393677c": {
+     "title": "Days whose movement is concentrated at midday carry less negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_23d01bd3f54c": {
+     "title": "Days whose movement is concentrated in the evening carry more negative mood",
+     "label": "entered",
+     "delivered_to": 4,
+     "test_excess_delivered_mean": -0.083,
+     "n_delivered_tested": 1,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": -0.002,
+     "n_with_condition_tested": 5,
+     "validation_vs_test": [
+      [
+       0.042,
+       -0.083
+      ]
+     ]
+    },
+    "node_25529b09d8c4": {
+     "title": "Within above-usual walking days, days that reach the person's own best of the last three days carry a more positive balance",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_26d5bc02f117": {
+     "title": "Nights shorter than the cohort-typical night carry more negative mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.196,
+     "n_not_delivered_tested": 4,
+     "test_excess_all_with_condition": 0.111,
+     "n_with_condition_tested": 9,
+     "validation_vs_test": [
+      [
+       0.183,
+       0.2
+      ],
+      [
+       0.1,
+       0.214
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -0.089,
+       0.371
+      ]
+     ]
+    },
+    "node_2a3dd756f9f5": {
+     "title": "Midday distance: a below-usual share of the day's walked distance in the 11-17 window carries the more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_2bef2340e3b0": {
+     "title": "Inside short nights, the working part of the week carries more negative mood than the weekend",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_2fe12a21d828": {
+     "title": "Within above-usual walking days, non-REM sleeping heart rate above the person's own recent average carries a more positive balance",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_318a0c1e38a6": {
+     "title": "Weekend days after a night with deep sleep above the person's own 30-day average carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_36d73423116a": {
+     "title": "Nights shorter than the person's own recent week carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_36ec2ee4805c": {
+     "title": "Vigorous activity above the person's own recent week",
+     "label": "entered",
+     "delivered_to": 4,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_3d2c0f7d1b14": {
+     "title": "Weekend days with fewer steps than the person's own recent week carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_3d436e7bc5f6": {
+     "title": "Within above-usual walking days, nights with more awake time than the person's own recent average carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_468d6d702ad3": {
+     "title": "Days less active than the same weekday a week earlier carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_49ad706159af": {
+     "title": "Evening share of the day's steps above the person's own recent evening share",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_4bb23f7c0c2f": {
+     "title": "Within above-usual walking days, weekend days carry a more positive balance",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_4cfd7b49d605": {
+     "title": "Days with a higher resting heart rate than the person's own recent week carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_60ece4db18e6": {
+     "title": "Midday steps: a below-usual share of the day's steps in the 11-17 window carries the more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_6263ea72d702": {
+     "title": "Nights with a higher sleeping heart rate than the person's own recent week carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_63774d018658": {
+     "title": "On an exercise day, more light activity than the person's own recent week carries the less negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_67c248d8c81e": {
+     "title": "Days with less light activity than the person's own recent days carry more negative mood",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": -0.054,
+     "n_not_delivered_tested": 17,
+     "test_excess_all_with_condition": -0.039,
+     "n_with_condition_tested": 21,
+     "validation_vs_test": [
+      [
+       0.4,
+       0.067
+      ],
+      [
+       0.286,
+       0.161
+      ],
+      [
+       0.232,
+       0.0
+      ],
+      [
+       0.167,
+       -0.171
+      ],
+      [
+       0.15,
+       -0.2
+      ],
+      [
+       0.117,
+       -0.25
+      ],
+      [
+       0.089,
+       -0.056
+      ],
+      [
+       0.054,
+       -0.054
+      ],
+      [
+       0.047,
+       0.233
+      ],
+      [
+       0.0,
+       -0.2
+      ],
+      [
+       -0.067,
+       -0.033
+      ],
+      [
+       -0.071,
+       -0.125
+      ],
+      [
+       -0.083,
+       -0.15
+      ],
+      [
+       -0.12,
+       -0.125
+      ],
+      [
+       -0.156,
+       -0.15
+      ],
+      [
+       -0.18,
+       0.134
+      ],
+      [
+       -0.25,
+       0.0
+      ]
+     ]
+    },
+    "node_6b1a38a002aa": {
+     "title": "A night whose sleeping heart rate is above the person's own recent level carries more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_7eb72d3d289e": {
+     "title": "Steps above the person's own recent week",
+     "label": "entered",
+     "delivered_to": 2,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_7ec4f73f5450": {
+     "title": "A night with more deep sleep than the person's own 30-day average carries more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_7ec93978224b": {
+     "title": "Mornings with a heart rate above the person's own recent mornings carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_8046bc643f1b": {
+     "title": "Nights with lower heart-rate variability than the person's own recent week carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_806f69550e9c": {
+     "title": "Weekdays carry more negative mood than weekend days",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_8a802855444f": {
+     "title": "Nights with less light sleep than the person's own baseline precede more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_9f07005b8cae": {
+     "title": "Within above-usual walking days, mean heart rate above the person's own recent average carries a more positive balance",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_a51c67ce3b7e": {
+     "title": "Midday calories: a below-usual share of the day's calories in the 11-17 window carries the more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_af0b90685169": {
+     "title": "Nightly skin temperature above the person's own recent nights",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_b83d96fd3174": {
+     "title": "Days whose movement is centred earlier in the day carry less negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_c8a66afb6307": {
+     "title": "Steps below the same weekday one week earlier",
+     "label": "entered",
+     "delivered_to": 6,
+     "test_excess_delivered_mean": -0.086,
+     "n_delivered_tested": 4,
+     "test_excess_not_delivered_mean": 0.25,
+     "n_not_delivered_tested": 1,
+     "test_excess_all_with_condition": -0.026,
+     "n_with_condition_tested": 10,
+     "validation_vs_test": [
+      [
+       0.188,
+       -0.219
+      ],
+      [
+       0.067,
+       -0.232
+      ],
+      [
+       0.042,
+       -0.325
+      ],
+      [
+       0.025,
+       0.433
+      ],
+      [
+       0.0,
+       0.25
+      ]
+     ]
+    },
+    "node_cd316820c15d": {
+     "title": "Mean heart rate above the person's own recent week",
+     "label": "not entered",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": 0.0,
+     "n_not_delivered_tested": 1,
+     "test_excess_all_with_condition": 0.01,
+     "n_with_condition_tested": 6,
+     "validation_vs_test": [
+      [
+       0.125,
+       0.0
+      ]
+     ]
+    },
+    "node_ce86e5626421": {
+     "title": "Weekend days carry less negative mood than weekdays",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_d8503d8c1fcd": {
+     "title": "A night with more REM sleep than the person's own 30-day average carries more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_e4bfa5a74387": {
+     "title": "Days with almost no movement in the small hours carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_f2d512d9a482": {
+     "title": "Nights shorter than the person's own recent nights carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_f8035c2effcd": {
+     "title": "Weekend days with more sedentary time than the person's own recent week carry more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    },
+    "node_fa5be0eb3fd4": {
+     "title": "Resting heart rate above the person's own recent week carries the more negative mood",
+     "label": "undecidable",
+     "delivered_to": 0,
+     "test_excess_delivered_mean": null,
+     "n_delivered_tested": 0,
+     "test_excess_not_delivered_mean": null,
+     "n_not_delivered_tested": 0,
+     "test_excess_all_with_condition": null,
+     "n_with_condition_tested": 0,
+     "validation_vs_test": []
+    }
+   },
+   "per_participant": {
+    "621e2e8e67b776a24055b564": {
+     "flat": {
+      "days": 9,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 9,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e2ed667b776a24085d8d1": {
+     "flat": {
+      "days": 10,
+      "declared_pairs": 16,
+      "wins": 2,
+      "ties": 5,
+      "losses": 9,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.07777777777777778,
+      "in_claim_accuracy": 0.28125
+     },
+     "nested": {
+      "days": 10,
+      "declared_pairs": 16,
+      "wins": 2,
+      "ties": 5,
+      "losses": 9,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.07777777777777778,
+      "in_claim_accuracy": 0.28125
+     }
+    },
+    "621e2f1b67b776a240b3d87c": {
+     "flat": {
+      "days": 10,
+      "declared_pairs": 24,
+      "wins": 5,
+      "ties": 16,
+      "losses": 3,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.022222222222222223,
+      "in_claim_accuracy": 0.5416666666666666
+     },
+     "nested": {
+      "days": 10,
+      "declared_pairs": 24,
+      "wins": 5,
+      "ties": 16,
+      "losses": 3,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.022222222222222223,
+      "in_claim_accuracy": 0.5416666666666666
+     }
+    },
+    "621e2f3967b776a240c654db": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e2f7a67b776a240f14425": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 51,
+      "wins": 21,
+      "ties": 23,
+      "losses": 7,
+      "conflict_pairs": 3,
+      "all_pair_excess": 0.08974358974358974,
+      "in_claim_accuracy": 0.6372549019607843
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 51,
+      "wins": 21,
+      "ties": 23,
+      "losses": 7,
+      "conflict_pairs": 3,
+      "all_pair_excess": 0.08974358974358974,
+      "in_claim_accuracy": 0.6372549019607843
+     }
+    },
+    "621e2f9167b776a240011ccb": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 20,
+      "wins": 3,
+      "ties": 1,
+      "losses": 16,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.08333333333333333,
+      "in_claim_accuracy": 0.175
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 20,
+      "wins": 3,
+      "ties": 1,
+      "losses": 16,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.08333333333333333,
+      "in_claim_accuracy": 0.175
+     }
+    },
+    "621e2fb367b776a24015accd": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 49,
+      "wins": 12,
+      "ties": 33,
+      "losses": 4,
+      "conflict_pairs": 6,
+      "all_pair_excess": 0.05128205128205128,
+      "in_claim_accuracy": 0.5816326530612245
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 49,
+      "wins": 12,
+      "ties": 33,
+      "losses": 4,
+      "conflict_pairs": 6,
+      "all_pair_excess": 0.05128205128205128,
+      "in_claim_accuracy": 0.5816326530612245
+     }
+    },
+    "621e2fce67b776a240279baa": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 47,
+      "wins": 25,
+      "ties": 10,
+      "losses": 12,
+      "conflict_pairs": 6,
+      "all_pair_excess": 0.08333333333333333,
+      "in_claim_accuracy": 0.6382978723404256
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 47,
+      "wins": 25,
+      "ties": 10,
+      "losses": 12,
+      "conflict_pairs": 6,
+      "all_pair_excess": 0.08333333333333333,
+      "in_claim_accuracy": 0.6382978723404256
+     }
+    },
+    "621e2ff067b776a2403eb737": {
+     "flat": {
+      "days": 12,
+      "declared_pairs": 41,
+      "wins": 9,
+      "ties": 11,
+      "losses": 21,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.09090909090909091,
+      "in_claim_accuracy": 0.35365853658536583
+     },
+     "nested": {
+      "days": 12,
+      "declared_pairs": 41,
+      "wins": 9,
+      "ties": 11,
+      "losses": 21,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.09090909090909091,
+      "in_claim_accuracy": 0.35365853658536583
+     }
+    },
+    "621e30c867b776a240d4aa6c": {
+     "flat": {
+      "days": 12,
+      "declared_pairs": 32,
+      "wins": 16,
+      "ties": 11,
+      "losses": 5,
+      "conflict_pairs": 4,
+      "all_pair_excess": 0.08333333333333333,
+      "in_claim_accuracy": 0.671875
+     },
+     "nested": {
+      "days": 12,
+      "declared_pairs": 32,
+      "wins": 16,
+      "ties": 11,
+      "losses": 5,
+      "conflict_pairs": 4,
+      "all_pair_excess": 0.08333333333333333,
+      "in_claim_accuracy": 0.671875
+     }
+    },
+    "621e30e267b776a240e5bf90": {
+     "flat": {
+      "days": 11,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 11,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e30e467b776a240e817c7": {
+     "flat": {
+      "days": 9,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 9,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e30f467b776a240f22944": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 51,
+      "wins": 12,
+      "ties": 33,
+      "losses": 6,
+      "conflict_pairs": 4,
+      "all_pair_excess": 0.038461538461538464,
+      "in_claim_accuracy": 0.5588235294117647
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 51,
+      "wins": 12,
+      "ties": 33,
+      "losses": 6,
+      "conflict_pairs": 4,
+      "all_pair_excess": 0.038461538461538464,
+      "in_claim_accuracy": 0.5588235294117647
+     }
+    },
+    "621e310d67b776a24003096d": {
+     "flat": {
+      "days": 10,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 10,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e312a67b776a240164d59": {
+     "flat": {
+      "days": 10,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 10,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e314867b776a24029ebf9": {
+     "flat": {
+      "days": 8,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 8,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e323667b776a240f19134": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e324e67b776a2400191cb": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 40,
+      "wins": 12,
+      "ties": 24,
+      "losses": 4,
+      "conflict_pairs": 8,
+      "all_pair_excess": 0.05128205128205128,
+      "in_claim_accuracy": 0.6
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 40,
+      "wins": 12,
+      "ties": 24,
+      "losses": 4,
+      "conflict_pairs": 8,
+      "all_pair_excess": 0.05128205128205128,
+      "in_claim_accuracy": 0.6
+     }
+    },
+    "621e326767b776a24012e179": {
+     "flat": {
+      "days": 9,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 9,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e329067b776a2402ffad2": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 36,
+      "wins": 0,
+      "ties": 27,
+      "losses": 9,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.057692307692307696,
+      "in_claim_accuracy": 0.375
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 36,
+      "wins": 0,
+      "ties": 27,
+      "losses": 9,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.057692307692307696,
+      "in_claim_accuracy": 0.375
+     }
+    },
+    "621e32af67b776a24045b4cf": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 55,
+      "wins": 29,
+      "ties": 17,
+      "losses": 9,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.1282051282051282,
+      "in_claim_accuracy": 0.6818181818181818
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 51,
+      "wins": 29,
+      "ties": 15,
+      "losses": 7,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.14102564102564102,
+      "in_claim_accuracy": 0.7156862745098039
+     }
+    },
+    "621e32d067b776a2405b7d54": {
+     "flat": {
+      "days": 10,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 10,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e331067b776a24085dd3f": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 49,
+      "wins": 30,
+      "ties": 17,
+      "losses": 2,
+      "conflict_pairs": 4,
+      "all_pair_excess": 0.1794871794871795,
+      "in_claim_accuracy": 0.7857142857142857
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 49,
+      "wins": 30,
+      "ties": 17,
+      "losses": 2,
+      "conflict_pairs": 4,
+      "all_pair_excess": 0.1794871794871795,
+      "in_claim_accuracy": 0.7857142857142857
+     }
+    },
+    "621e335a67b776a240bb12ff": {
+     "flat": {
+      "days": 11,
+      "declared_pairs": 34,
+      "wins": 0,
+      "ties": 18,
+      "losses": 16,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.14545454545454545,
+      "in_claim_accuracy": 0.2647058823529412
+     },
+     "nested": {
+      "days": 11,
+      "declared_pairs": 34,
+      "wins": 0,
+      "ties": 18,
+      "losses": 16,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.14545454545454545,
+      "in_claim_accuracy": 0.2647058823529412
+     }
+    },
+    "621e337667b776a240ce78ab": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 49,
+      "wins": 14,
+      "ties": 24,
+      "losses": 11,
+      "conflict_pairs": 14,
+      "all_pair_excess": 0.019230769230769232,
+      "in_claim_accuracy": 0.5306122448979592
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 49,
+      "wins": 14,
+      "ties": 24,
+      "losses": 11,
+      "conflict_pairs": 14,
+      "all_pair_excess": 0.019230769230769232,
+      "in_claim_accuracy": 0.5306122448979592
+     }
+    },
+    "621e33b067b776a240f39e56": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 44,
+      "wins": 9,
+      "ties": 32,
+      "losses": 3,
+      "conflict_pairs": 15,
+      "all_pair_excess": 0.038461538461538464,
+      "in_claim_accuracy": 0.5681818181818182
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 44,
+      "wins": 9,
+      "ties": 32,
+      "losses": 3,
+      "conflict_pairs": 15,
+      "all_pair_excess": 0.038461538461538464,
+      "in_claim_accuracy": 0.5681818181818182
+     }
+    },
+    "621e33cf67b776a240087de9": {
+     "flat": {
+      "days": 12,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 12,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e340467b776a2402d7982": {
+     "flat": {
+      "days": 8,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 8,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e34ff67b776a240e446d6": {
+     "flat": {
+      "days": 11,
+      "declared_pairs": 31,
+      "wins": 7,
+      "ties": 18,
+      "losses": 6,
+      "conflict_pairs": 14,
+      "all_pair_excess": 0.00909090909090909,
+      "in_claim_accuracy": 0.5161290322580645
+     },
+     "nested": {
+      "days": 11,
+      "declared_pairs": 31,
+      "wins": 7,
+      "ties": 18,
+      "losses": 6,
+      "conflict_pairs": 14,
+      "all_pair_excess": 0.00909090909090909,
+      "in_claim_accuracy": 0.5161290322580645
+     }
+    },
+    "621e351a67b776a240f6204b": {
+     "flat": {
+      "days": 12,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     },
+     "nested": {
+      "days": 12,
+      "declared_pairs": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.0,
+      "in_claim_accuracy": null
+     }
+    },
+    "621e362467b776a2404ad513": {
+     "flat": {
+      "days": 17,
+      "declared_pairs": 28,
+      "wins": 0,
+      "ties": 15,
+      "losses": 13,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.04779411764705882,
+      "in_claim_accuracy": 0.26785714285714285
+     },
+     "nested": {
+      "days": 17,
+      "declared_pairs": 28,
+      "wins": 0,
+      "ties": 15,
+      "losses": 13,
+      "conflict_pairs": 0,
+      "all_pair_excess": -0.04779411764705882,
+      "in_claim_accuracy": 0.26785714285714285
+     }
+    },
+    "621e366567b776a24076a727": {
+     "flat": {
+      "days": 13,
+      "declared_pairs": 36,
+      "wins": 24,
+      "ties": 12,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.15384615384615385,
+      "in_claim_accuracy": 0.8333333333333334
+     },
+     "nested": {
+      "days": 13,
+      "declared_pairs": 36,
+      "wins": 24,
+      "ties": 12,
+      "losses": 0,
+      "conflict_pairs": 0,
+      "all_pair_excess": 0.15384615384615385,
+      "in_claim_accuracy": 0.8333333333333334
+     }
+    },
+    "621e36f967b776a240e5e7c9": {
+     "flat": {
+      "days": 17,
+      "declared_pairs": 97,
+      "wins": 64,
+      "ties": 28,
+      "losses": 5,
+      "conflict_pairs": 9,
+      "all_pair_excess": 0.21691176470588236,
+      "in_claim_accuracy": 0.8041237113402062
+     },
+     "nested": {
+      "days": 17,
+      "declared_pairs": 92,
+      "wins": 64,
+      "ties": 24,
+      "losses": 4,
+      "conflict_pairs": 9,
+      "all_pair_excess": 0.22058823529411764,
+      "in_claim_accuracy": 0.8260869565217391
+     }
+    }
+   }
+  }
+ },
+ "sweep": {
+  "0.0|own_direction": {
+   "threshold": 0.0,
+   "delivery": "own_direction",
+   "cards_entered": 14,
+   "participants_answered": 20,
+   "positive": 12,
+   "negative": 8,
+   "mean_excess_over_answered": 0.0304,
+   "pooled_wins_ties_losses": [
+    307,
+    428,
+    191
+   ],
+   "in_claim_accuracy": 0.563,
+   "per_node": {
+    "node_3a4c06546323": [
+     -0.044,
+     8,
+     0.017,
+     11
+    ],
+    "node_58664bc79188": [
+     0.251,
+     8,
+     0.052,
+     7
+    ],
+    "node_608694872bc1": [
+     0.015,
+     3,
+     0.097,
+     9
+    ],
+    "node_df5d07af7c30": [
+     0.104,
+     2,
+     0.11,
+     4
+    ],
+    "node_df9ef6f267ec": [
+     0.019,
+     6,
+     0.038,
+     5
+    ],
+    "node_0720a04d61cc": [
+     0.254,
+     8,
+     0.069,
+     7
+    ],
+    "node_191d63d9e28b": [
+     -0.02,
+     8,
+     0.018,
+     7
+    ],
+    "node_23d01bd3f54c": [
+     -0.083,
+     1,
+     null,
+     0
+    ],
+    "node_26d5bc02f117": [
+     0.207,
+     2,
+     0.186,
+     2
+    ],
+    "node_36ec2ee4805c": [
+     null,
+     0,
+     null,
+     0
+    ],
+    "node_67c248d8c81e": [
+     -0.03,
+     9,
+     -0.081,
+     8
+    ],
+    "node_7eb72d3d289e": [
+     null,
+     0,
+     null,
+     0
+    ],
+    "node_c8a66afb6307": [
+     -0.086,
+     4,
+     0.25,
+     1
+    ],
+    "node_cd316820c15d": [
+     0.0,
+     1,
+     null,
+     0
+    ]
+   }
+  },
+  "0.0|everyone": {
+   "threshold": 0.0,
+   "delivery": "everyone",
+   "cards_entered": 14,
+   "participants_answered": 26,
+   "positive": 14,
+   "negative": 9,
+   "mean_excess_over_answered": 0.0261,
+   "pooled_wins_ties_losses": [
+    331,
+    545,
+    205
+   ],
+   "in_claim_accuracy": 0.558,
+   "per_node": {
+    "node_3a4c06546323": [
+     -0.008,
+     19,
+     null,
+     0
+    ],
+    "node_58664bc79188": [
+     0.158,
+     15,
+     null,
+     0
+    ],
+    "node_608694872bc1": [
+     0.076,
+     12,
+     null,
+     0
+    ],
+    "node_df5d07af7c30": [
+     0.108,
+     6,
+     null,
+     0
+    ],
+    "node_df9ef6f267ec": [
+     0.028,
+     11,
+     null,
+     0
+    ],
+    "node_0720a04d61cc": [
+     0.168,
+     15,
+     null,
+     0
+    ],
+    "node_191d63d9e28b": [
+     -0.002,
+     15,
+     null,
+     0
+    ],
+    "node_23d01bd3f54c": [
+     -0.083,
+     1,
+     null,
+     0
+    ],
+    "node_26d5bc02f117": [
+     0.196,
+     4,
+     null,
+     0
+    ],
+    "node_36ec2ee4805c": [
+     null,
+     0,
+     null,
+     0
+    ],
+    "node_67c248d8c81e": [
+     -0.054,
+     17,
+     null,
+     0
+    ],
+    "node_7eb72d3d289e": [
+     null,
+     0,
+     null,
+     0
+    ],
+    "node_c8a66afb6307": [
+     -0.019,
+     5,
+     null,
+     0
+    ],
+    "node_cd316820c15d": [
+     0.0,
+     1,
+     null,
+     0
+    ]
+   }
+  },
+  "0.5|own_direction": {
+   "threshold": 0.5,
+   "delivery": "own_direction",
+   "cards_entered": 8,
+   "participants_answered": 20,
+   "positive": 14,
+   "negative": 6,
+   "mean_excess_over_answered": 0.0339,
+   "pooled_wins_ties_losses": [
+    294,
+    369,
+    158
+   ],
+   "in_claim_accuracy": 0.583,
+   "per_node": {
+    "node_3a4c06546323": [
+     -0.044,
+     8,
+     0.017,
+     11
+    ],
+    "node_58664bc79188": [
+     0.251,
+     8,
+     0.052,
+     7
+    ],
+    "node_0720a04d61cc": [
+     0.254,
+     8,
+     0.069,
+     7
+    ],
+    "node_191d63d9e28b": [
+     -0.02,
+     8,
+     0.018,
+     7
+    ],
+    "node_23d01bd3f54c": [
+     -0.083,
+     1,
+     null,
+     0
+    ],
+    "node_36ec2ee4805c": [
+     null,
+     0,
+     null,
+     0
+    ],
+    "node_7eb72d3d289e": [
+     null,
+     0,
+     null,
+     0
+    ],
+    "node_c8a66afb6307": [
+     -0.086,
+     4,
+     0.25,
+     1
+    ]
+   }
+  },
+  "0.5|everyone": {
+   "threshold": 0.5,
+   "delivery": "everyone",
+   "cards_entered": 8,
+   "participants_answered": 24,
+   "positive": 15,
+   "negative": 7,
+   "mean_excess_over_answered": 0.0317,
+   "pooled_wins_ties_losses": [
+    359,
+    565,
+    207
+   ],
+   "in_claim_accuracy": 0.567,
+   "per_node": {
+    "node_3a4c06546323": [
+     -0.008,
+     19,
+     null,
+     0
+    ],
+    "node_58664bc79188": [
+     0.158,
+     15,
+     null,
+     0
+    ],
+    "node_0720a04d61cc": [
+     0.168,
+     15,
+     null,
+     0
+    ],
+    "node_191d63d9e28b": [
+     -0.002,
+     15,
+     null,
+     0
+    ],
+    "node_23d01bd3f54c": [
+     -0.083,
+     1,
+     null,
+     0
+    ],
+    "node_36ec2ee4805c": [
+     null,
+     0,
+     null,
+     0
+    ],
+    "node_7eb72d3d289e": [
+     null,
+     0,
+     null,
+     0
+    ],
+    "node_c8a66afb6307": [
+     -0.019,
+     5,
+     null,
+     0
+    ]
+   }
+  },
+  "0.6|own_direction": {
+   "threshold": 0.6,
+   "delivery": "own_direction",
+   "cards_entered": 5,
+   "participants_answered": 18,
+   "positive": 12,
+   "negative": 6,
+   "mean_excess_over_answered": 0.0479,
+   "pooled_wins_ties_losses": [
+    271,
+    284,
+    112
+   ],
+   "in_claim_accuracy": 0.619,
+   "per_node": {
+    "node_58664bc79188": [
+     0.251,
+     8,
+     0.052,
+     7
+    ],
+    "node_0720a04d61cc": [
+     0.254,
+     8,
+     0.069,
+     7
+    ],
+    "node_191d63d9e28b": [
+     -0.02,
+     8,
+     0.018,
+     7
+    ],
+    "node_23d01bd3f54c": [
+     -0.083,
+     1,
+     null,
+     0
+    ],
+    "node_c8a66afb6307": [
+     -0.086,
+     4,
+     0.25,
+     1
+    ]
+   }
+  },
+  "0.6|everyone": {
+   "threshold": 0.6,
+   "delivery": "everyone",
+   "cards_entered": 5,
+   "participants_answered": 23,
+   "positive": 15,
+   "negative": 6,
+   "mean_excess_over_answered": 0.046,
+   "pooled_wins_ties_losses": [
+    347,
+    455,
+    152
+   ],
+   "in_claim_accuracy": 0.602,
+   "per_node": {
+    "node_58664bc79188": [
+     0.158,
+     15,
+     null,
+     0
+    ],
+    "node_0720a04d61cc": [
+     0.168,
+     15,
+     null,
+     0
+    ],
+    "node_191d63d9e28b": [
+     -0.002,
+     15,
+     null,
+     0
+    ],
+    "node_23d01bd3f54c": [
+     -0.083,
+     1,
+     null,
+     0
+    ],
+    "node_c8a66afb6307": [
+     -0.019,
+     5,
+     null,
+     0
+    ]
+   }
+  },
+  "0.7|own_direction": {
+   "threshold": 0.7,
+   "delivery": "own_direction",
+   "cards_entered": 5,
+   "participants_answered": 18,
+   "positive": 12,
+   "negative": 6,
+   "mean_excess_over_answered": 0.0479,
+   "pooled_wins_ties_losses": [
+    271,
+    284,
+    112
+   ],
+   "in_claim_accuracy": 0.619,
+   "per_node": {
+    "node_58664bc79188": [
+     0.251,
+     8,
+     0.052,
+     7
+    ],
+    "node_0720a04d61cc": [
+     0.254,
+     8,
+     0.069,
+     7
+    ],
+    "node_191d63d9e28b": [
+     -0.02,
+     8,
+     0.018,
+     7
+    ],
+    "node_23d01bd3f54c": [
+     -0.083,
+     1,
+     null,
+     0
+    ],
+    "node_c8a66afb6307": [
+     -0.086,
+     4,
+     0.25,
+     1
+    ]
+   }
+  },
+  "0.7|everyone": {
+   "threshold": 0.7,
+   "delivery": "everyone",
+   "cards_entered": 5,
+   "participants_answered": 23,
+   "positive": 15,
+   "negative": 6,
+   "mean_excess_over_answered": 0.046,
+   "pooled_wins_ties_losses": [
+    347,
+    455,
+    152
+   ],
+   "in_claim_accuracy": 0.602,
+   "per_node": {
+    "node_58664bc79188": [
+     0.158,
+     15,
+     null,
+     0
+    ],
+    "node_0720a04d61cc": [
+     0.168,
+     15,
+     null,
+     0
+    ],
+    "node_191d63d9e28b": [
+     -0.002,
+     15,
+     null,
+     0
+    ],
+    "node_23d01bd3f54c": [
+     -0.083,
+     1,
+     null,
+     0
+    ],
+    "node_c8a66afb6307": [
+     -0.019,
+     5,
+     null,
+     0
+    ]
+   }
+  },
+  "0.8|own_direction": {
+   "threshold": 0.8,
+   "delivery": "own_direction",
+   "cards_entered": 3,
+   "participants_answered": 11,
+   "positive": 10,
+   "negative": 1,
+   "mean_excess_over_answered": 0.09,
+   "pooled_wins_ties_losses": [
+    208,
+    173,
+    39
+   ],
+   "in_claim_accuracy": 0.701,
+   "per_node": {
+    "node_58664bc79188": [
+     0.251,
+     8,
+     0.052,
+     7
+    ],
+    "node_0720a04d61cc": [
+     0.254,
+     8,
+     0.069,
+     7
+    ],
+    "node_23d01bd3f54c": [
+     -0.083,
+     1,
+     null,
+     0
+    ]
+   }
+  },
+  "0.8|everyone": {
+   "threshold": 0.8,
+   "delivery": "everyone",
+   "cards_entered": 3,
+   "participants_answered": 18,
+   "positive": 14,
+   "negative": 3,
+   "mean_excess_over_answered": 0.0642,
+   "pooled_wins_ties_losses": [
+    274,
+    343,
+    73
+   ],
+   "in_claim_accuracy": 0.646,
+   "per_node": {
+    "node_58664bc79188": [
+     0.158,
+     15,
+     null,
+     0
+    ],
+    "node_0720a04d61cc": [
+     0.168,
+     15,
+     null,
+     0
+    ],
+    "node_23d01bd3f54c": [
+     -0.083,
+     1,
+     null,
+     0
+    ]
+   }
+  },
+  "0.9|own_direction": {
+   "threshold": 0.9,
+   "delivery": "own_direction",
+   "cards_entered": 1,
+   "participants_answered": 11,
+   "positive": 10,
+   "negative": 1,
+   "mean_excess_over_answered": 0.078,
+   "pooled_wins_ties_losses": [
+    175,
+    130,
+    25
+   ],
+   "in_claim_accuracy": 0.727,
+   "per_node": {
+    "node_0720a04d61cc": [
+     0.254,
+     8,
+     0.069,
+     7
+    ]
+   }
+  },
+  "0.9|everyone": {
+   "threshold": 0.9,
+   "delivery": "everyone",
+   "cards_entered": 1,
+   "participants_answered": 18,
+   "positive": 14,
+   "negative": 3,
+   "mean_excess_over_answered": 0.0574,
+   "pooled_wins_ties_losses": [
+    235,
+    260,
+    52
+   ],
+   "in_claim_accuracy": 0.667,
+   "per_node": {
+    "node_0720a04d61cc": [
+     0.168,
+     15,
+     null,
+     0
+    ]
+   }
+  }
+ }
+}

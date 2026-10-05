@@ -1,0 +1,1937 @@
+{
+  "rows": [
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "CART regression",
+      "participants_total": 16,
+      "participants_answered": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero_answered": 0,
+      "macro_in_claim_accuracy": null,
+      "pooled_in_claim_accuracy": null,
+      "pair_coverage": 0.0,
+      "macro_pair_coverage": 0.0,
+      "mean_excess_over_all": 0.0,
+      "pooled_wins_ties_losses": [
+        0,
+        0,
+        0
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 0.42121028931709126,
+      "macro_mae": 0.46426810502673255,
+      "source": "pmdata-cohort\\baselines\\runs\\cart-conventional-20261004-044712\\stress\\evaluation.json",
+      "source_sha256": "e9a55e08282eeb42e63e1f8fdcd739662100c922ff6dd10f0fa5b4521e2e9154"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "Ridge regression",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 9,
+      "negative": 6,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5296765270611119,
+      "pooled_in_claim_accuracy": 0.5296162760751996,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.02972389348778868,
+      "pooled_wins_ties_losses": [
+        965,
+        2183,
+        735
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 0.40748230423147314,
+      "macro_mae": 0.4592662684161537,
+      "selection": {
+        "configuration": {
+          "lambda_global": 10.0
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 0.37779176289929783
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-stress\\ridge-regression\\evaluation.json",
+      "source_sha256": "a4306d0437eceab24cdd3e0889ffcd59059c58bac7fe423b60507474a22937c8"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "Multilevel ridge regression",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 11,
+      "negative": 4,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.537363725377447,
+      "pooled_in_claim_accuracy": 0.5319340715941282,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.03731635895077032,
+      "pooled_wins_ties_losses": [
+        974,
+        2183,
+        726
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 0.39086570592996783,
+      "macro_mae": 0.4500473652908389,
+      "selection": {
+        "configuration": {
+          "lambda_global": 10.0,
+          "lambda_personal": 100.0
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 0.36859259305908965
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-stress\\hierarchical_ridge-regression\\evaluation.json",
+      "source_sha256": "d742927c047b326ba9e38c75f98cc6dd921b0a7fc532ae27aafe025a0cd5c306"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "APFL regression",
+      "participants_total": 16,
+      "participants_answered": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero_answered": 0,
+      "macro_in_claim_accuracy": null,
+      "pooled_in_claim_accuracy": null,
+      "pair_coverage": 0.0,
+      "macro_pair_coverage": 0.0,
+      "mean_excess_over_all": 0.0,
+      "pooled_wins_ties_losses": [
+        0,
+        0,
+        0
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 0.42121028931709126,
+      "macro_mae": 0.46426810502673255,
+      "selection": {
+        "configuration": {
+          "null": true
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 0.3830029068459734
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-stress\\apfl-regression\\evaluation.json",
+      "source_sha256": "933ddab06b6713e760ab40a2b1b1b2a8dd9cad1218041fc034b83e56eeccbbd3"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "CART pairwise",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 9,
+      "negative": 5,
+      "zero_answered": 2,
+      "macro_in_claim_accuracy": 0.5033230315077446,
+      "pooled_in_claim_accuracy": 0.5257580217839269,
+      "pair_coverage": 0.8739387702598405,
+      "macro_pair_coverage": 0.8433677299437748,
+      "mean_excess_over_all": 0.01037245155702906,
+      "pooled_wins_ties_losses": [
+        831,
+        1910,
+        656
+      ],
+      "possible_pairs": 3887,
+      "source": "pmdata-cohort\\baselines\\runs\\cart-pairwise-20261004-051055\\stress\\evaluation.json",
+      "source_sha256": "ccc518d6da84a36bcb6e8f80503e61776d31f740c86f784578808c6efef1b4a4"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "Ridge pairwise",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 7,
+      "negative": 7,
+      "zero_answered": 2,
+      "macro_in_claim_accuracy": 0.5104781607882753,
+      "pooled_in_claim_accuracy": 0.5177697656451198,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.01058868245052122,
+      "pooled_wins_ties_losses": [
+        919,
+        2183,
+        781
+      ],
+      "possible_pairs": 3887,
+      "selection": {
+        "configuration": {
+          "lambda_global": 1.0
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 16,
+          "participants_answered": 16,
+          "positive": 10,
+          "negative": 3,
+          "zero_answered": 3,
+          "macro_in_claim_accuracy": 0.5455574960189065,
+          "pooled_in_claim_accuracy": 0.5389420520999468,
+          "pair_coverage": 1.0,
+          "macro_pair_coverage": 1.0,
+          "mean_excess_over_all": 0.04555749601890642,
+          "pooled_wins_ties_losses": [
+            934,
+            2187,
+            641
+          ],
+          "possible_pairs": 3762
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-stress\\ridge-pairwise\\evaluation.json",
+      "source_sha256": "40973ee019e7fea2509edb3e2c0fc23854b0e8b54ba546781b95431f102c1f15"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "Multilevel ridge pairwise",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 9,
+      "negative": 6,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5212944133455469,
+      "pooled_in_claim_accuracy": 0.5265258820499614,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.021373357390008268,
+      "pooled_wins_ties_losses": [
+        953,
+        2183,
+        747
+      ],
+      "possible_pairs": 3887,
+      "selection": {
+        "configuration": {
+          "lambda_global": 1.0,
+          "lambda_personal": 100.0
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 16,
+          "participants_answered": 16,
+          "positive": 10,
+          "negative": 3,
+          "zero_answered": 3,
+          "macro_in_claim_accuracy": 0.5420232305532929,
+          "pooled_in_claim_accuracy": 0.5333599149388623,
+          "pair_coverage": 1.0,
+          "macro_pair_coverage": 1.0,
+          "mean_excess_over_all": 0.04202323055329288,
+          "pooled_wins_ties_losses": [
+            913,
+            2187,
+            662
+          ],
+          "possible_pairs": 3762
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-stress\\hierarchical_ridge-pairwise\\evaluation.json",
+      "source_sha256": "b08029c4f7f3a214ef1366d64dbd3481884742c52e3926c26ee89f1efa4d83ac"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "APFL pairwise",
+      "participants_total": 16,
+      "participants_answered": 15,
+      "positive": 8,
+      "negative": 6,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5255792331005847,
+      "pooled_in_claim_accuracy": 0.5178621267094613,
+      "pair_coverage": 0.9217905839979419,
+      "macro_pair_coverage": 0.9347527472527473,
+      "mean_excess_over_all": 0.023933164605121342,
+      "pooled_wins_ties_losses": [
+        864,
+        1983,
+        736
+      ],
+      "possible_pairs": 3887,
+      "selection": {
+        "configuration": {
+          "learning_rate": 0.01,
+          "weight_decay": 0.001,
+          "round": 200,
+          "hidden": 16
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 16,
+          "participants_answered": 16,
+          "positive": 10,
+          "negative": 3,
+          "zero_answered": 3,
+          "macro_in_claim_accuracy": 0.5458727368711055,
+          "pooled_in_claim_accuracy": 0.5506718924972005,
+          "pair_coverage": 0.9494949494949495,
+          "macro_pair_coverage": 0.9604166666666667,
+          "mean_excess_over_all": 0.04371364596201457,
+          "pooled_wins_ties_losses": [
+            915,
+            2104,
+            553
+          ],
+          "possible_pairs": 3762
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-stress\\apfl-pairwise\\evaluation.json",
+      "source_sha256": "af7aa5a5119514ecb64ca04ae8b956f487d216d746f7f602822ce62eb51acbc0"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "Agent (explanations)",
+      "participants_total": 16,
+      "participants_answered": 13,
+      "positive": 9,
+      "negative": 3,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5534394129296246,
+      "pooled_in_claim_accuracy": 0.5489130434782609,
+      "pair_coverage": 0.4260355029585799,
+      "macro_pair_coverage": 0.40409851217116755,
+      "mean_excess_over_all": 0.018568145522980316,
+      "pooled_wins_ties_losses": [
+        477,
+        864,
+        315
+      ],
+      "possible_pairs": 3887,
+      "source": "analysis\\agent-cart-train-validation-positive-phenomenon-comparison-20261004\\stress-without-phenomenon.json",
+      "source_sha256": "2efdafc8d52bc5f00429b368aa8097acca95933e107185861e1349f8638d2939"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "CART regression",
+      "participants_total": 16,
+      "participants_answered": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero_answered": 0,
+      "macro_in_claim_accuracy": null,
+      "pooled_in_claim_accuracy": null,
+      "pair_coverage": 0.0,
+      "macro_pair_coverage": 0.0,
+      "mean_excess_over_all": 0.0,
+      "pooled_wins_ties_losses": [
+        0,
+        0,
+        0
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 0.3084967696880056,
+      "macro_mae": 0.415651209445319,
+      "source": "pmdata-cohort\\baselines\\runs\\cart-conventional-20261004-044712\\mood\\evaluation.json",
+      "source_sha256": "a733e4a040b432d1da79801b4c2c06eabfc86da75af3e95fa36682049f3daead"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "Ridge regression",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 7,
+      "negative": 7,
+      "zero_answered": 2,
+      "macro_in_claim_accuracy": 0.5079501066696808,
+      "pooled_in_claim_accuracy": 0.5027040947720834,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.007981684287465221,
+      "pooled_wins_ties_losses": [
+        558,
+        2788,
+        537
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 0.3006755467191922,
+      "macro_mae": 0.40598173815035105,
+      "selection": {
+        "configuration": {
+          "lambda_global": 10.0
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 0.32856425144329937
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-mood\\ridge-regression\\evaluation.json",
+      "source_sha256": "bafb40b7bc1f61bad2f5d576888ff06375c8bbcf39026b7876a100ce1cbbf9c7"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "Multilevel ridge regression",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 7,
+      "negative": 7,
+      "zero_answered": 2,
+      "macro_in_claim_accuracy": 0.511063860920572,
+      "pooled_in_claim_accuracy": 0.5003862992531548,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.010621774271588781,
+      "pooled_wins_ties_losses": [
+        549,
+        2788,
+        546
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 0.24078216255208879,
+      "macro_mae": 0.347546944293636,
+      "selection": {
+        "configuration": {
+          "lambda_global": 100.0,
+          "lambda_personal": 10.0
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 0.2842573444014428
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-mood\\hierarchical_ridge-regression\\evaluation.json",
+      "source_sha256": "98396fc1ab402684fac0886771da2c77a4d5cd6c0ce41f3222aec361af117238"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "APFL regression",
+      "participants_total": 16,
+      "participants_answered": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero_answered": 0,
+      "macro_in_claim_accuracy": null,
+      "pooled_in_claim_accuracy": null,
+      "pair_coverage": 0.0,
+      "macro_pair_coverage": 0.0,
+      "mean_excess_over_all": 0.0,
+      "pooled_wins_ties_losses": [
+        0,
+        0,
+        0
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 0.3084967696880056,
+      "macro_mae": 0.415651209445319,
+      "selection": {
+        "configuration": {
+          "null": true
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 0.33357805608644475
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-mood\\apfl-regression\\evaluation.json",
+      "source_sha256": "eab1fe6177da25cf8c989b9d9114aa0c3517949f2d697e7e8d1616cac3be8578"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "CART pairwise",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 10,
+      "negative": 3,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.5119808901437713,
+      "pooled_in_claim_accuracy": 0.5126239855725879,
+      "pair_coverage": 0.570620015436069,
+      "macro_pair_coverage": 0.5621394001568083,
+      "mean_excess_over_all": 0.006074486638484585,
+      "pooled_wins_ties_losses": [
+        330,
+        1614,
+        274
+      ],
+      "possible_pairs": 3887,
+      "source": "pmdata-cohort\\baselines\\runs\\cart-pairwise-20261004-051055\\mood\\evaluation.json",
+      "source_sha256": "1f577811cb820abc2553817de882b2c8fe63550c572e3a22b6809db96eca722b"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "Ridge pairwise",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 7,
+      "negative": 6,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.4935907162935894,
+      "pooled_in_claim_accuracy": 0.4936904455318053,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": -0.00593561943964287,
+      "pooled_wins_ties_losses": [
+        523,
+        2788,
+        572
+      ],
+      "possible_pairs": 3887,
+      "selection": {
+        "configuration": {
+          "lambda_global": 100.0
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 16,
+          "participants_answered": 16,
+          "positive": 9,
+          "negative": 5,
+          "zero_answered": 2,
+          "macro_in_claim_accuracy": 0.5221061387388654,
+          "pooled_in_claim_accuracy": 0.5140882509303561,
+          "pair_coverage": 1.0,
+          "macro_pair_coverage": 1.0,
+          "mean_excess_over_all": 0.022106138738865334,
+          "pooled_wins_ties_losses": [
+            654,
+            2560,
+            548
+          ],
+          "possible_pairs": 3762
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-mood\\ridge-pairwise\\evaluation.json",
+      "source_sha256": "16d5cd271f79d0d14711beee491db94f98e6099a21a202c0c9d6fff87559ea98"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "Multilevel ridge pairwise",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 7,
+      "negative": 7,
+      "zero_answered": 2,
+      "macro_in_claim_accuracy": 0.4995128646357695,
+      "pooled_in_claim_accuracy": 0.4967808395570435,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": -0.0004239801286614565,
+      "pooled_wins_ties_losses": [
+        535,
+        2788,
+        560
+      ],
+      "possible_pairs": 3887,
+      "selection": {
+        "configuration": {
+          "lambda_global": 1.0,
+          "lambda_personal": 10.0
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 16,
+          "participants_answered": 16,
+          "positive": 12,
+          "negative": 2,
+          "zero_answered": 2,
+          "macro_in_claim_accuracy": 0.5319085917364448,
+          "pooled_in_claim_accuracy": 0.5241892610313663,
+          "pair_coverage": 1.0,
+          "macro_pair_coverage": 1.0,
+          "mean_excess_over_all": 0.031908591736444836,
+          "pooled_wins_ties_losses": [
+            692,
+            2560,
+            510
+          ],
+          "possible_pairs": 3762
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-mood\\hierarchical_ridge-pairwise\\evaluation.json",
+      "source_sha256": "372b803e0e04eceb3fa2d178633ef8dc216e7eb3232d9800d1e5eefa832864b2"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "APFL pairwise",
+      "participants_total": 16,
+      "participants_answered": 15,
+      "positive": 7,
+      "negative": 6,
+      "zero_answered": 2,
+      "macro_in_claim_accuracy": 0.4986875755928459,
+      "pooled_in_claim_accuracy": 0.4981858777560703,
+      "pair_coverage": 0.9217905839979419,
+      "macro_pair_coverage": 0.9347527472527473,
+      "mean_excess_over_all": -0.0012303978817069985,
+      "pooled_wins_ties_losses": [
+        541,
+        2488,
+        554
+      ],
+      "possible_pairs": 3887,
+      "selection": {
+        "configuration": {
+          "learning_rate": 0.05,
+          "weight_decay": 0.01,
+          "round": 100,
+          "hidden": 16
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 16,
+          "participants_answered": 16,
+          "positive": 11,
+          "negative": 3,
+          "zero_answered": 2,
+          "macro_in_claim_accuracy": 0.5278975305569666,
+          "pooled_in_claim_accuracy": 0.5233294930875576,
+          "pair_coverage": 0.9229133439659756,
+          "macro_pair_coverage": 0.9395833333333333,
+          "mean_excess_over_all": 0.02789753055696661,
+          "pooled_wins_ties_losses": [
+            682,
+            2270,
+            520
+          ],
+          "possible_pairs": 3762
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-mood\\apfl-pairwise\\evaluation.json",
+      "source_sha256": "1f5820c9bdba5af0840fab697f2ac8e7f8990e8ff8fbb0dc13e16f842785f9c1"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "Agent (explanations)",
+      "participants_total": 16,
+      "participants_answered": 13,
+      "positive": 8,
+      "negative": 4,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5395239986039025,
+      "pooled_in_claim_accuracy": 0.5203432930705658,
+      "pair_coverage": 0.40468227424749165,
+      "macro_pair_coverage": 0.38621606480129084,
+      "mean_excess_over_all": 0.009902125128868617,
+      "pooled_wins_ties_losses": [
+        254,
+        1129,
+        190
+      ],
+      "possible_pairs": 3887,
+      "source": "analysis\\agent-cart-train-validation-positive-phenomenon-comparison-20261004\\mood-without-phenomenon.json",
+      "source_sha256": "c64545ca72c5c961054b6d9d1d9e3a58391ad1172d7c0572aabb0d230d425992"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "CART regression",
+      "participants_total": 16,
+      "participants_answered": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero_answered": 0,
+      "macro_in_claim_accuracy": null,
+      "pooled_in_claim_accuracy": null,
+      "pair_coverage": 0.0,
+      "macro_pair_coverage": 0.0,
+      "mean_excess_over_all": 0.0,
+      "pooled_wins_ties_losses": [
+        0,
+        0,
+        0
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 3.252563094140857,
+      "macro_mae": 1.3462338425629023,
+      "source": "pmdata-cohort\\baselines\\runs\\cart-conventional-20261004-044712\\readiness\\evaluation.json",
+      "source_sha256": "76d78300aafa06feb461174c51f6292e303f304cf2b7a34b73651081d26f7d84"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "Ridge regression",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 8,
+      "negative": 7,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5528756798807408,
+      "pooled_in_claim_accuracy": 0.5638681431882565,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.052749369409602814,
+      "pooled_wins_ties_losses": [
+        1547,
+        1285,
+        1051
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 3.2401217228875945,
+      "macro_mae": 1.3457680626009485,
+      "selection": {
+        "configuration": {
+          "lambda_global": 100.0
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 2.968235263303413
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-readiness\\ridge-regression\\evaluation.json",
+      "source_sha256": "c6085a074feaf6ea41340c76c14bccef2d9794721ee7bd0454bc2fe32eef1e52"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "Multilevel ridge regression",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 10,
+      "negative": 5,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5346902717779366,
+      "pooled_in_claim_accuracy": 0.5342518671130569,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.034500806071229496,
+      "pooled_wins_ties_losses": [
+        1432,
+        1285,
+        1166
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 2.6249489922709444,
+      "macro_mae": 1.2371036038362,
+      "selection": {
+        "configuration": {
+          "lambda_global": 100.0,
+          "lambda_personal": 10.0
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 2.221726408451948
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-readiness\\hierarchical_ridge-regression\\evaluation.json",
+      "source_sha256": "f69c5e501485697fe89ad811f07c0e51b2cccfe3d9fa84c001f136a34823d807"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "APFL regression",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 7,
+      "negative": 8,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5346184586183886,
+      "pooled_in_claim_accuracy": 0.5339943342776204,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.03442899291168147,
+      "pooled_wins_ties_losses": [
+        1431,
+        1285,
+        1167
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 25.967974026730396,
+      "macro_mae": 1.5777018890795542,
+      "selection": {
+        "configuration": {
+          "learning_rate": 0.01,
+          "weight_decay": 0.01,
+          "round": 100,
+          "hidden": 16
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 2.6807216162198158
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-readiness\\apfl-regression\\evaluation.json",
+      "source_sha256": "32ac866069694fa1c1ea9d60150954d2a2533fe21458509f51b7fc7cc1ad719f"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "CART pairwise",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 11,
+      "negative": 4,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5506556762076052,
+      "pooled_in_claim_accuracy": 0.557183983250458,
+      "pair_coverage": 0.9830203241574479,
+      "macro_pair_coverage": 0.9582236591586237,
+      "mean_excess_over_all": 0.05217462040270837,
+      "pooled_wins_ties_losses": [
+        1492,
+        1274,
+        1055
+      ],
+      "possible_pairs": 3887,
+      "source": "pmdata-cohort\\baselines\\runs\\cart-pairwise-20261004-051055\\readiness\\evaluation.json",
+      "source_sha256": "2a59dc323d754e846237a5f192a8ed65940e43341b093f2279347141511f8f11"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "Ridge pairwise",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 10,
+      "negative": 5,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5534287104304019,
+      "pooled_in_claim_accuracy": 0.5607777491630183,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.053302399959263815,
+      "pooled_wins_ties_losses": [
+        1535,
+        1285,
+        1063
+      ],
+      "possible_pairs": 3887,
+      "selection": {
+        "configuration": {
+          "lambda_global": 100.0
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 16,
+          "participants_answered": 16,
+          "positive": 14,
+          "negative": 1,
+          "zero_answered": 1,
+          "macro_in_claim_accuracy": 0.6004914548652538,
+          "pooled_in_claim_accuracy": 0.5933136412459721,
+          "pair_coverage": 1.0,
+          "macro_pair_coverage": 1.0,
+          "mean_excess_over_all": 0.10049145486525383,
+          "pooled_wins_ties_losses": [
+            1580,
+            1259,
+            885
+          ],
+          "possible_pairs": 3724
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-readiness\\ridge-pairwise\\evaluation.json",
+      "source_sha256": "6454a8474eab22798d921c11c4761dfd9566ae69ddc32de9defabffe6ddaf5ce"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "Multilevel ridge pairwise",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 10,
+      "negative": 5,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5578829991369525,
+      "pooled_in_claim_accuracy": 0.5651558073654391,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.05785142151916799,
+      "pooled_wins_ties_losses": [
+        1552,
+        1285,
+        1046
+      ],
+      "possible_pairs": 3887,
+      "selection": {
+        "configuration": {
+          "lambda_global": 100.0,
+          "lambda_personal": 100.0
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 16,
+          "participants_answered": 16,
+          "positive": 14,
+          "negative": 1,
+          "zero_answered": 1,
+          "macro_in_claim_accuracy": 0.6108679870396201,
+          "pooled_in_claim_accuracy": 0.6072771213748658,
+          "pair_coverage": 1.0,
+          "macro_pair_coverage": 1.0,
+          "mean_excess_over_all": 0.11086798703962017,
+          "pooled_wins_ties_losses": [
+            1632,
+            1259,
+            833
+          ],
+          "possible_pairs": 3724
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-readiness\\hierarchical_ridge-pairwise\\evaluation.json",
+      "source_sha256": "f21fabf55e46529544c13d2c4741c4bf7a16ab058150bc08085f9f8bddb30bcc"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "APFL pairwise",
+      "participants_total": 16,
+      "participants_answered": 15,
+      "positive": 10,
+      "negative": 4,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5575009139144758,
+      "pooled_in_claim_accuracy": 0.5569355288864081,
+      "pair_coverage": 0.9217905839979419,
+      "macro_pair_coverage": 0.9347527472527473,
+      "mean_excess_over_all": 0.05378079632368292,
+      "pooled_wins_ties_losses": [
+        1409,
+        1173,
+        1001
+      ],
+      "possible_pairs": 3887,
+      "selection": {
+        "configuration": {
+          "learning_rate": 0.01,
+          "weight_decay": 0.01,
+          "round": 200,
+          "hidden": 16
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 16,
+          "participants_answered": 16,
+          "positive": 13,
+          "negative": 1,
+          "zero_answered": 2,
+          "macro_in_claim_accuracy": 0.6023903097350439,
+          "pooled_in_claim_accuracy": 0.6124053581828771,
+          "pair_coverage": 0.9221267454350162,
+          "macro_pair_coverage": 0.9395833333333333,
+          "mean_excess_over_all": 0.10239030973504391,
+          "pooled_wins_ties_losses": [
+            1532,
+            1142,
+            760
+          ],
+          "possible_pairs": 3724
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\pmdata-readiness\\apfl-pairwise\\evaluation.json",
+      "source_sha256": "a4e8aabb3036db0a2033d8ee6878c25fea277c5135423557138fe1373565f8c2"
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "Agent (explanations)",
+      "participants_total": 16,
+      "participants_answered": 15,
+      "positive": 10,
+      "negative": 5,
+      "zero_answered": 0,
+      "macro_in_claim_accuracy": 0.566598338741893,
+      "pooled_in_claim_accuracy": 0.5745887691435054,
+      "pair_coverage": 0.453563159248778,
+      "macro_pair_coverage": 0.42914048150579986,
+      "mean_excess_over_all": 0.029269667516287966,
+      "pooled_wins_ties_losses": [
+        724,
+        578,
+        461
+      ],
+      "possible_pairs": 3887,
+      "source": "analysis\\agent-cart-train-validation-positive-phenomenon-comparison-20261004\\readiness-without-phenomenon.json",
+      "source_sha256": "43d91a985d4e358fe24594edb9d9cb8be3d456a7392e2fed58fdaff6c8a14f81"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "CART regression",
+      "participants_total": 33,
+      "participants_answered": 16,
+      "positive": 9,
+      "negative": 4,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.586331507034632,
+      "pooled_in_claim_accuracy": 0.5570776255707762,
+      "pair_coverage": 0.20073327222731438,
+      "macro_pair_coverage": 0.2055863625382342,
+      "mean_excess_over_all": 0.017051449738615516,
+      "pooled_wins_ties_losses": [
+        129,
+        230,
+        79
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.5254583055884446,
+      "macro_mae": 0.6275816173095792,
+      "source": "lifesnaps-cohort\\baselines\\runs\\cart-comparison-20261004-054700\\regression\\valence\\evaluation.json",
+      "source_sha256": "9d2a273851696ca03f67ed62c5e64f8173b84b1a5707d18e64ef8ea3fb310a34"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "Ridge regression",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 18,
+      "negative": 12,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.5321761230711414,
+      "pooled_in_claim_accuracy": 0.5463133640552995,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.03227927746644323,
+      "pooled_wins_ties_losses": [
+        639,
+        1093,
+        438
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.5378364161570118,
+      "macro_mae": 0.6255309257699009,
+      "selection": {
+        "configuration": {
+          "lambda_global": 1.0
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 0.5484760196704263
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\lifesnaps-valence\\ridge-regression\\evaluation.json",
+      "source_sha256": "78bb7f21b478c2be785d5d8ab93dc4ce66b5a96dfd6327a9ff23c2821ee890d1"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "Multilevel ridge regression",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 21,
+      "negative": 10,
+      "zero_answered": 2,
+      "macro_in_claim_accuracy": 0.5229049830302291,
+      "pooled_in_claim_accuracy": 0.5283410138248847,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.022816186586240062,
+      "pooled_wins_ties_losses": [
+        600,
+        1093,
+        477
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.5322888413623754,
+      "macro_mae": 0.6159813976910479,
+      "selection": {
+        "configuration": {
+          "lambda_global": 1.0,
+          "lambda_personal": 10.0
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 0.5142496885561446
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\lifesnaps-valence\\hierarchical_ridge-regression\\evaluation.json",
+      "source_sha256": "0f661aab03d97c78213835f5b348a558eef3e3a6230122c658697c52f65cb8bf"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "APFL regression",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 17,
+      "negative": 12,
+      "zero_answered": 4,
+      "macro_in_claim_accuracy": 0.5031306746125209,
+      "pooled_in_claim_accuracy": 0.4990787655458314,
+      "pair_coverage": 0.9949587534372135,
+      "macro_pair_coverage": 0.9943844034753125,
+      "mean_excess_over_all": 0.0033903608769918912,
+      "pooled_wins_ties_losses": [
+        537,
+        1093,
+        541
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.5249784192193209,
+      "macro_mae": 0.6095225287073663,
+      "selection": {
+        "configuration": {
+          "learning_rate": 0.01,
+          "weight_decay": 0.01,
+          "round": 25,
+          "hidden": 16
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 0.5278706228391502
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\lifesnaps-valence\\apfl-regression\\evaluation.json",
+      "source_sha256": "add009ab29c62c71ceb6c67e81b577e0d1fbe587da5c9ea6308245ed7facaa14"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "CART pairwise",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 22,
+      "negative": 9,
+      "zero_answered": 2,
+      "macro_in_claim_accuracy": 0.6105947082946924,
+      "pooled_in_claim_accuracy": 0.6178403755868545,
+      "pair_coverage": 0.4880843263061412,
+      "macro_pair_coverage": 0.47381174480104965,
+      "mean_excess_over_all": 0.05105264115959302,
+      "pooled_wins_ties_losses": [
+        398,
+        520,
+        147
+      ],
+      "possible_pairs": 2182,
+      "source": "lifesnaps-cohort\\baselines\\runs\\cart-comparison-20261004-054700\\pairwise\\valence\\evaluation.json",
+      "source_sha256": "293e1ffb823004c0ed5a2b528481c73af80ecfd72a3570fccc23039ecfaa943c"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "Ridge pairwise",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 20,
+      "negative": 10,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.5299334048278601,
+      "pooled_in_claim_accuracy": 0.5347926267281106,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.029641085790818412,
+      "pooled_wins_ties_losses": [
+        614,
+        1093,
+        463
+      ],
+      "possible_pairs": 2182,
+      "selection": {
+        "configuration": {
+          "lambda_global": 1.0
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 33,
+          "participants_answered": 33,
+          "positive": 21,
+          "negative": 10,
+          "zero_answered": 2,
+          "macro_in_claim_accuracy": 0.5605884099065916,
+          "pooled_in_claim_accuracy": 0.5475237618809404,
+          "pair_coverage": 0.9975049900199601,
+          "macro_pair_coverage": 0.9972451790633609,
+          "mean_excess_over_all": 0.060423120650393375,
+          "pooled_wins_ties_losses": [
+            561,
+            1067,
+            371
+          ],
+          "possible_pairs": 2004
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\lifesnaps-valence\\ridge-pairwise\\evaluation.json",
+      "source_sha256": "8d0a0d8271d9ef23699bd26da44906a762d50e317ae67cfb83efa9e5d788230f"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "Multilevel ridge pairwise",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 21,
+      "negative": 10,
+      "zero_answered": 2,
+      "macro_in_claim_accuracy": 0.5316006480515347,
+      "pooled_in_claim_accuracy": 0.537557603686636,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.03131855270892704,
+      "pooled_wins_ties_losses": [
+        620,
+        1093,
+        457
+      ],
+      "possible_pairs": 2182,
+      "selection": {
+        "configuration": {
+          "lambda_global": 1.0,
+          "lambda_personal": 100.0
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 33,
+          "participants_answered": 33,
+          "positive": 21,
+          "negative": 9,
+          "zero_answered": 3,
+          "macro_in_claim_accuracy": 0.5580217351474036,
+          "pooled_in_claim_accuracy": 0.5460230115057528,
+          "pair_coverage": 0.9975049900199601,
+          "macro_pair_coverage": 0.9972451790633609,
+          "mean_excess_over_all": 0.05785644589120525,
+          "pooled_wins_ties_losses": [
+            558,
+            1067,
+            374
+          ],
+          "possible_pairs": 2004
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\lifesnaps-valence\\hierarchical_ridge-pairwise\\evaluation.json",
+      "source_sha256": "910ae4235217733cf7e4b250bf7185d9007e7f7c09920a283f09f9403abc3486"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "APFL pairwise",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 15,
+      "negative": 15,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.48836116219313513,
+      "pooled_in_claim_accuracy": 0.5006912442396313,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": -0.011494788633826069,
+      "pooled_wins_ties_losses": [
+        540,
+        1093,
+        537
+      ],
+      "possible_pairs": 2182,
+      "selection": {
+        "configuration": {
+          "learning_rate": 0.01,
+          "weight_decay": 0.01,
+          "round": 100,
+          "hidden": 16
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 33,
+          "participants_answered": 33,
+          "positive": 20,
+          "negative": 11,
+          "zero_answered": 2,
+          "macro_in_claim_accuracy": 0.5350334291377071,
+          "pooled_in_claim_accuracy": 0.5300150075037519,
+          "pair_coverage": 0.9975049900199601,
+          "macro_pair_coverage": 0.9972451790633609,
+          "mean_excess_over_all": 0.035143621975172776,
+          "pooled_wins_ties_losses": [
+            526,
+            1067,
+            406
+          ],
+          "possible_pairs": 2004
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\lifesnaps-valence\\apfl-pairwise\\evaluation.json",
+      "source_sha256": "48fa06c0d04794b23d2900b856e18628b0b5cd04ea40ae79c29ba54aaf831703"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "Agent (explanations)",
+      "participants_total": 33,
+      "participants_answered": 17,
+      "positive": 13,
+      "negative": 3,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.6070830473165769,
+      "pooled_in_claim_accuracy": 0.6434294871794872,
+      "pair_coverage": 0.2859761686526123,
+      "macro_pair_coverage": 0.24374950658373118,
+      "mean_excess_over_all": 0.031272844307603666,
+      "pooled_wins_ties_losses": [
+        258,
+        287,
+        79
+      ],
+      "possible_pairs": 2182,
+      "source": "analysis\\agent-cart-train-validation-positive-phenomenon-comparison-20261004\\valence-without-phenomenon.json",
+      "source_sha256": "2b7afcbd27517d565c7169f829460681ce566836cf839c0c35979a13ec914705"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "CART regression",
+      "participants_total": 33,
+      "participants_answered": 17,
+      "positive": 5,
+      "negative": 12,
+      "zero_answered": 0,
+      "macro_in_claim_accuracy": 0.40217460055550974,
+      "pooled_in_claim_accuracy": 0.4088050314465409,
+      "pair_coverage": 0.1457378551787351,
+      "macro_pair_coverage": 0.1486266407389402,
+      "mean_excess_over_all": -0.01821507369635712,
+      "pooled_wins_ties_losses": [
+        42,
+        176,
+        100
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.24854565650515997,
+      "macro_mae": 0.4849396366307419,
+      "source": "lifesnaps-cohort\\baselines\\runs\\cart-comparison-20261004-054700\\regression\\tiredness\\evaluation.json",
+      "source_sha256": "5df021c10c9dd428274598c7efa4a9322181cb856a5ad34d50e6cd4031f0aa4c"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "Ridge regression",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 19,
+      "negative": 9,
+      "zero_answered": 5,
+      "macro_in_claim_accuracy": 0.526098092575717,
+      "pooled_in_claim_accuracy": 0.528110599078341,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.025553937051263256,
+      "pooled_wins_ties_losses": [
+        528,
+        1236,
+        406
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.23162998214429076,
+      "macro_mae": 0.476218811080433,
+      "selection": {
+        "configuration": {
+          "lambda_global": 10.0
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 0.2338428158881782
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\lifesnaps-tiredness\\ridge-regression\\evaluation.json",
+      "source_sha256": "112192752509bdcb59d23e3456b3478e05e12f87463400cae5c77581bcde22d7"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "Multilevel ridge regression",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 16,
+      "negative": 14,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.4995404418891613,
+      "pooled_in_claim_accuracy": 0.5064516129032258,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": -0.0009856651567881523,
+      "pooled_wins_ties_losses": [
+        481,
+        1236,
+        453
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.2290736414337626,
+      "macro_mae": 0.47135521570588146,
+      "selection": {
+        "configuration": {
+          "lambda_global": 100.0,
+          "lambda_personal": 100.0
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 0.22984017151504713
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\lifesnaps-tiredness\\hierarchical_ridge-regression\\evaluation.json",
+      "source_sha256": "0847ef7fafe1fd05ad2216a5086e8f31376a4aab595636d05712b204e11dcea3"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "APFL regression",
+      "participants_total": 33,
+      "participants_answered": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero_answered": 0,
+      "macro_in_claim_accuracy": null,
+      "pooled_in_claim_accuracy": null,
+      "pair_coverage": 0.0,
+      "macro_pair_coverage": 0.0,
+      "mean_excess_over_all": 0.0,
+      "pooled_wins_ties_losses": [
+        0,
+        0,
+        0
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.23550484309890804,
+      "macro_mae": 0.48105078971086185,
+      "selection": {
+        "configuration": {
+          "null": true
+        },
+        "margin": null,
+        "validation": {
+          "macro_mse": 0.23447079851768024
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\lifesnaps-tiredness\\apfl-regression\\evaluation.json",
+      "source_sha256": "9bb4305bcecd152b604518a62cd8c74e91a76d064d781ef844f8fe8358846f1e"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "CART pairwise",
+      "participants_total": 33,
+      "participants_answered": 30,
+      "positive": 15,
+      "negative": 13,
+      "zero_answered": 2,
+      "macro_in_claim_accuracy": 0.5167825997382272,
+      "pooled_in_claim_accuracy": 0.5112697220135237,
+      "pair_coverage": 0.6099908340971586,
+      "macro_pair_coverage": 0.5775076478285034,
+      "mean_excess_over_all": 0.008508994471561317,
+      "pooled_wins_ties_losses": [
+        297,
+        767,
+        267
+      ],
+      "possible_pairs": 2182,
+      "source": "lifesnaps-cohort\\baselines\\runs\\cart-comparison-20261004-054700\\pairwise\\tiredness\\evaluation.json",
+      "source_sha256": "dafdd25444494a46072f89ea100631f23c4b807912c5f4ecb14a856b926b90d1"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "Ridge pairwise",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 20,
+      "negative": 10,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.5336870578004831,
+      "pooled_in_claim_accuracy": 0.5341013824884793,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.03305156914782583,
+      "pooled_wins_ties_losses": [
+        541,
+        1236,
+        393
+      ],
+      "possible_pairs": 2182,
+      "selection": {
+        "configuration": {
+          "lambda_global": 100.0
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 33,
+          "participants_answered": 33,
+          "positive": 19,
+          "negative": 9,
+          "zero_answered": 5,
+          "macro_in_claim_accuracy": 0.5319570610613391,
+          "pooled_in_claim_accuracy": 0.5292646323161581,
+          "pair_coverage": 0.9975049900199601,
+          "macro_pair_coverage": 0.9972451790633609,
+          "mean_excess_over_all": 0.03201215748007191,
+          "pooled_wins_ties_losses": [
+            461,
+            1194,
+            344
+          ],
+          "possible_pairs": 2004
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\lifesnaps-tiredness\\ridge-pairwise\\evaluation.json",
+      "source_sha256": "512410ba95016a4de086bc5ed6390f866a39d3564ee654daed09cbf2a2236000"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "Multilevel ridge pairwise",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 16,
+      "negative": 14,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.5082628652372531,
+      "pooled_in_claim_accuracy": 0.5138248847926268,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.007671190959961012,
+      "pooled_wins_ties_losses": [
+        497,
+        1236,
+        437
+      ],
+      "possible_pairs": 2182,
+      "selection": {
+        "configuration": {
+          "lambda_global": 100.0,
+          "lambda_personal": 100.0
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 33,
+          "participants_answered": 33,
+          "positive": 19,
+          "negative": 7,
+          "zero_answered": 7,
+          "macro_in_claim_accuracy": 0.5257773465393786,
+          "pooled_in_claim_accuracy": 0.5302651325662832,
+          "pair_coverage": 0.9975049900199601,
+          "macro_pair_coverage": 0.9972451790633609,
+          "mean_excess_over_all": 0.02599773221430975,
+          "pooled_wins_ties_losses": [
+            463,
+            1194,
+            342
+          ],
+          "possible_pairs": 2004
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\lifesnaps-tiredness\\hierarchical_ridge-pairwise\\evaluation.json",
+      "source_sha256": "fee553bc9795d398ff9cd8a86b1c926815c8da42dbb65ddd018bab436e7647b1"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "APFL pairwise",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 19,
+      "negative": 11,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.5033386514247759,
+      "pooled_in_claim_accuracy": 0.5129032258064516,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.0031302773281382886,
+      "pooled_wins_ties_losses": [
+        495,
+        1236,
+        439
+      ],
+      "possible_pairs": 2182,
+      "selection": {
+        "configuration": {
+          "learning_rate": 0.05,
+          "weight_decay": 0.01,
+          "round": 25,
+          "hidden": 16
+        },
+        "margin": 0.0,
+        "validation": {
+          "participants_total": 33,
+          "participants_answered": 33,
+          "positive": 19,
+          "negative": 9,
+          "zero_answered": 5,
+          "macro_in_claim_accuracy": 0.5334771996670392,
+          "pooled_in_claim_accuracy": 0.5397698849424712,
+          "pair_coverage": 0.9975049900199601,
+          "macro_pair_coverage": 0.9972451790633609,
+          "mean_excess_over_all": 0.03364248892323758,
+          "pooled_wins_ties_losses": [
+            482,
+            1194,
+            323
+          ],
+          "possible_pairs": 2004
+        }
+      },
+      "source": "analysis\\extended-baselines-20261004\\lifesnaps-tiredness\\apfl-pairwise\\evaluation.json",
+      "source_sha256": "4ed1a2e10a6a57ad9a6c4047289ed11b692132f92671472d73bdad5f1d7c1541"
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "Agent (explanations)",
+      "participants_total": 33,
+      "participants_answered": 19,
+      "positive": 9,
+      "negative": 7,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.5197035686763773,
+      "pooled_in_claim_accuracy": 0.5059790732436472,
+      "pair_coverage": 0.3065994500458295,
+      "macro_pair_coverage": 0.26587941668155574,
+      "mean_excess_over_all": 0.002438134256316075,
+      "pooled_wins_ties_losses": [
+        134,
+        409,
+        126
+      ],
+      "possible_pairs": 2182,
+      "source": "analysis\\agent-cart-train-validation-positive-phenomenon-comparison-20261004\\tiredness-without-phenomenon.json",
+      "source_sha256": "d0ba683676923bd5841cd16ed91628110a61af0d66ab1b9ba2d54d5e180c23c2"
+    }
+  ],
+  "checks": [
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "ridge",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "hierarchical_ridge",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "apfl",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "ridge",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "hierarchical_ridge",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "stress",
+      "method": "apfl",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "ridge",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "hierarchical_ridge",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "apfl",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "ridge",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "hierarchical_ridge",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "mood",
+      "method": "apfl",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "ridge",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "hierarchical_ridge",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "apfl",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "ridge",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "hierarchical_ridge",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    },
+    {
+      "dataset": "pmdata",
+      "target": "readiness",
+      "method": "apfl",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "ridge",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "hierarchical_ridge",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "apfl",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "ridge",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "hierarchical_ridge",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "valence",
+      "method": "apfl",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "ridge",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "hierarchical_ridge",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "apfl",
+      "objective": "regression",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "day_pair_scoring_matches": true
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "ridge",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "hierarchical_ridge",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    },
+    {
+      "dataset": "lifesnaps",
+      "target": "tiredness",
+      "method": "apfl",
+      "objective": "pairwise",
+      "prediction_counts_recomputed": true,
+      "validation_selected_optimum": true,
+      "frozen_hash_matches": true,
+      "serialized_model_replay_matches": true,
+      "order_antisymmetry": true
+    }
+  ]
+}

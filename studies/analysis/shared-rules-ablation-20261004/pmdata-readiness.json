@@ -1,0 +1,3122 @@
+{
+  "dataset": "pmdata-cohort",
+  "target": "readiness",
+  "run": "multi-shared-readiness-20261004-205710",
+  "cohort_settings": {
+    "PSY_MIN_LABEL_DAYS": "40",
+    "PSY_MIN_GROUP_DAYS": "4"
+  },
+  "threshold": null,
+  "population_gate": false,
+  "strict_greater_than": false,
+  "delivery": "own_direction",
+  "reference_sweep_key": "0.0|own_direction",
+  "reference_sweep_summary": {
+    "nested": {
+      "participants_total": 16,
+      "participants_answered": 15,
+      "positive": 8,
+      "negative": 6,
+      "zero_answered": 1,
+      "no_comparison": 1,
+      "pooled_wins_ties_losses": [
+        838,
+        635,
+        585
+      ],
+      "macro_in_claim_accuracy": 0.5438923818653725,
+      "pooled_in_claim_accuracy": 0.5614674441205053,
+      "mean_excess_over_all": 0.02807036746615187,
+      "mean_excess_over_answered": 0.02994172529722866
+    },
+    "flat": {
+      "participants_total": 16,
+      "participants_answered": 15,
+      "positive": 10,
+      "negative": 5,
+      "zero_answered": 0,
+      "no_comparison": 1,
+      "pooled_wins_ties_losses": [
+        695,
+        502,
+        433
+      ],
+      "macro_in_claim_accuracy": 0.5567766402207476,
+      "pooled_in_claim_accuracy": 0.5803680981595092,
+      "mean_excess_over_all": 0.03005157115431216,
+      "mean_excess_over_answered": 0.0320550092312663
+    }
+  },
+  "zero_probability_nodes_added": [],
+  "exclude_phenomenon": true,
+  "excluded_entered_phenomenon_nodes": [
+    "node_52785b918b06",
+    "node_1f1f96052ba7",
+    "node_477260a1ad99",
+    "node_a4dd015e6192",
+    "node_a6a6d332197c"
+  ],
+  "removed_phenomenon_deliveries": {
+    "node_52785b918b06": 7,
+    "node_1f1f96052ba7": 5,
+    "node_477260a1ad99": 2,
+    "node_a4dd015e6192": 5,
+    "node_a6a6d332197c": 1
+  },
+  "before_exclusion_summary": {
+    "nested": {
+      "participants_total": 16,
+      "participants_answered": 15,
+      "positive": 8,
+      "negative": 6,
+      "zero_answered": 1,
+      "no_comparison": 1,
+      "pooled_wins_ties_losses": [
+        838,
+        635,
+        585
+      ],
+      "macro_in_claim_accuracy": 0.5438923818653725,
+      "pooled_in_claim_accuracy": 0.5614674441205053,
+      "mean_excess_over_all": 0.02807036746615187,
+      "mean_excess_over_answered": 0.02994172529722866
+    },
+    "flat": {
+      "participants_total": 16,
+      "participants_answered": 15,
+      "positive": 10,
+      "negative": 5,
+      "zero_answered": 0,
+      "no_comparison": 1,
+      "pooled_wins_ties_losses": [
+        695,
+        502,
+        433
+      ],
+      "macro_in_claim_accuracy": 0.5567766402207476,
+      "pooled_in_claim_accuracy": 0.5803680981595092,
+      "mean_excess_over_all": 0.03005157115431216,
+      "mean_excess_over_answered": 0.0320550092312663
+    }
+  },
+  "require_training_positive": true,
+  "training_evidence_definition": "Frozen fit cross_fitted.excess for this person and this card in its ancestor context.",
+  "training_gate_counts": {
+    "both_positive": 268,
+    "training_negative": 66,
+    "training_zero": 2,
+    "missing_training_evidence": 0
+  },
+  "training_gate_evidence": {
+    "node_0309ca4d9a61": {
+      "p04": {
+        "training_cross_fitted_excess": 0.03698435277382646,
+        "validation_excess": 0.06009615384615385,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.13133903133903133,
+        "validation_excess": 0.03869047619047619,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.1275992438563327,
+        "validation_excess": 0.07,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.14205955334987594,
+        "validation_excess": 0.08888888888888889,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.11568409343715239,
+        "validation_excess": 0.045454545454545456,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_11cb79f36191": {
+      "p01": {
+        "training_cross_fitted_excess": 0.1234375,
+        "validation_excess": 0.05102040816326531,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": -0.017241379310344827,
+        "validation_excess": 0.0380952380952381,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.14723320158102768,
+        "validation_excess": 0.13636363636363635,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.04294871794871795,
+        "validation_excess": 0.18333333333333332,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.0986328125,
+        "validation_excess": 0.09615384615384616,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p12": {
+        "training_cross_fitted_excess": 0.17162698412698413,
+        "validation_excess": 0.25,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.023637820512820512,
+        "validation_excess": 0.21875,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.23397435897435898,
+        "validation_excess": 0.08035714285714286,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_12a03dd1ce72": {
+      "p01": {
+        "training_cross_fitted_excess": 0.22827868852459016,
+        "validation_excess": 0.2894736842105263,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.04818840579710145,
+        "validation_excess": 0.08,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.1511627906976744,
+        "validation_excess": 0.13636363636363635,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": -0.027205882352941177,
+        "validation_excess": 0.028409090909090908,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.07285714285714286,
+        "validation_excess": 0.11029411764705882,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.0824561403508772,
+        "validation_excess": 0.15104166666666666,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.15465465465465467,
+        "validation_excess": 0.21875,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_1bb970006238": {
+      "p01": {
+        "training_cross_fitted_excess": 0.1908068783068783,
+        "validation_excess": 0.2309941520467836,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.17976190476190476,
+        "validation_excess": 0.1414141414141414,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.0005963029218843172,
+        "validation_excess": 0.14646464646464646,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.029106029106029108,
+        "validation_excess": 0.08579881656804733,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.09881422924901186,
+        "validation_excess": 0.24444444444444444,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.13880742913000976,
+        "validation_excess": 0.4777777777777778,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p12": {
+        "training_cross_fitted_excess": 0.23063973063973064,
+        "validation_excess": 0.4236111111111111,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": -0.009861212563915266,
+        "validation_excess": 0.1736111111111111,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.1615497076023392,
+        "validation_excess": 0.2625,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_28cc38e30ad5": {
+      "p02": {
+        "training_cross_fitted_excess": 0.1036036036036036,
+        "validation_excess": 0.18686868686868688,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.04261548471047495,
+        "validation_excess": 0.14722222222222223,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.07563025210084033,
+        "validation_excess": 0.04395604395604396,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.06165540540540541,
+        "validation_excess": 0.08823529411764706,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.02536997885835095,
+        "validation_excess": 0.021875,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.04595588235294118,
+        "validation_excess": 0.085,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.08997844827586207,
+        "validation_excess": 0.07738095238095238,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.05078125,
+        "validation_excess": 0.005952380952380952,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": -0.10295566502463054,
+        "validation_excess": 0.18055555555555555,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p12": {
+        "training_cross_fitted_excess": 0.10353535353535354,
+        "validation_excess": 0.18571428571428572,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": -0.10015003750937734,
+        "validation_excess": 0.056666666666666664,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.1324728260869565,
+        "validation_excess": 0.05555555555555555,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p16": {
+        "training_cross_fitted_excess": 0.05351170568561873,
+        "validation_excess": 0.05555555555555555,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_36ae9564c9c0": {
+      "p01": {
+        "training_cross_fitted_excess": 0.11414473684210526,
+        "validation_excess": 0.07653061224489796,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.16203703703703703,
+        "validation_excess": 0.195,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": -0.017276422764227643,
+        "validation_excess": 0.18509615384615385,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p05": {
+        "training_cross_fitted_excess": -0.02275960170697013,
+        "validation_excess": 0.09090909090909091,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.10698447893569844,
+        "validation_excess": 0.14285714285714285,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": -0.05128205128205128,
+        "validation_excess": 0.09090909090909091,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.09861111111111111,
+        "validation_excess": 0.12121212121212122,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.032795698924731186,
+        "validation_excess": 0.10606060606060606,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.09959893048128342,
+        "validation_excess": 0.2833333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.00360082304526749,
+        "validation_excess": 0.09615384615384616,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p12": {
+        "training_cross_fitted_excess": 0.15674603174603174,
+        "validation_excess": 0.4236111111111111,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": -0.0012254901960784314,
+        "validation_excess": 0.1958041958041958,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_44c91bbcfb5a": {
+      "p01": {
+        "training_cross_fitted_excess": 0.10625,
+        "validation_excess": 0.195906432748538,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": -0.017241379310344827,
+        "validation_excess": 0.06168831168831169,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.027813299232736573,
+        "validation_excess": 0.08333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.2317829457364341,
+        "validation_excess": 0.0857843137254902,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.03939393939393939,
+        "validation_excess": 0.0703125,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.1938534278959811,
+        "validation_excess": 0.14772727272727273,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.2857900318133616,
+        "validation_excess": 0.4777777777777778,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p12": {
+        "training_cross_fitted_excess": 0.2293103448275862,
+        "validation_excess": 0.4236111111111111,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": -0.022127329192546584,
+        "validation_excess": 0.18,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_a73318135e97": {
+      "p02": {
+        "training_cross_fitted_excess": 0.022941176470588236,
+        "validation_excess": 0.195,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.02412280701754386,
+        "validation_excess": 0.0707070707070707,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.05803571428571429,
+        "validation_excess": 0.07142857142857142,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.03359683794466403,
+        "validation_excess": 0.27564102564102566,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.08385416666666666,
+        "validation_excess": 0.22272727272727272,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": -0.0756578947368421,
+        "validation_excess": 0.1323529411764706,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_e6c759228919": {
+      "p01": {
+        "training_cross_fitted_excess": 0.11397058823529412,
+        "validation_excess": 0.20918367346938777,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.3958333333333333,
+        "validation_excess": 0.020833333333333332,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": -0.02142857142857143,
+        "validation_excess": 0.075,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.07560975609756097,
+        "validation_excess": 0.01775147928994083,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.18137254901960784,
+        "validation_excess": 0.0234375,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.09893048128342247,
+        "validation_excess": 0.08333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.24615384615384617,
+        "validation_excess": 0.125,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p16": {
+        "training_cross_fitted_excess": -0.043478260869565216,
+        "validation_excess": 0.08333333333333333,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_00e6c07fc073": {
+      "p05": {
+        "training_cross_fitted_excess": 0.125,
+        "validation_excess": 0.125,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": -0.017080745341614908,
+        "validation_excess": 0.2976190476190476,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.03273809523809524,
+        "validation_excess": 0.40625,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p16": {
+        "training_cross_fitted_excess": 0.029166666666666667,
+        "validation_excess": 0.15,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_0b3e926a69bf": {
+      "p01": {
+        "training_cross_fitted_excess": 0.08541666666666667,
+        "validation_excess": 0.15,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": -0.041666666666666664,
+        "validation_excess": 0.25,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.10661764705882353,
+        "validation_excess": 0.03968253968253968,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_14d58c42de63": {
+      "p01": {
+        "training_cross_fitted_excess": 0.13368983957219252,
+        "validation_excess": 0.195,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.15350877192982457,
+        "validation_excess": 0.20408163265306123,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": -0.08096590909090909,
+        "validation_excess": 0.336734693877551,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p05": {
+        "training_cross_fitted_excess": -0.023809523809523808,
+        "validation_excess": 0.0625,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.13471177944862156,
+        "validation_excess": 0.3111111111111111,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": -0.03188405797101449,
+        "validation_excess": 0.08333333333333333,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.11388888888888889,
+        "validation_excess": 0.08163265306122448,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.09848484848484848,
+        "validation_excess": 0.16071428571428573,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.11956521739130435,
+        "validation_excess": 0.21875,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": -0.019668737060041408,
+        "validation_excess": 0.058333333333333334,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p12": {
+        "training_cross_fitted_excess": 0.21153846153846154,
+        "validation_excess": 0.46938775510204084,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.04454022988505747,
+        "validation_excess": 0.11728395061728394,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.06388888888888888,
+        "validation_excess": 0.025,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_1c2cdfada262": {
+      "p01": {
+        "training_cross_fitted_excess": 0.3018575851393189,
+        "validation_excess": 0.2857142857142857,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": -0.0521978021978022,
+        "validation_excess": 0.1111111111111111,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.16428571428571428,
+        "validation_excess": 0.07291666666666667,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.15,
+        "validation_excess": 0.14285714285714285,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_1de7b9ed7976": {
+      "p01": {
+        "training_cross_fitted_excess": 0.09027777777777778,
+        "validation_excess": 0.2833333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.0625,
+        "validation_excess": 0.07692307692307693,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.12727272727272726,
+        "validation_excess": 0.10714285714285714,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.11153846153846154,
+        "validation_excess": 0.16,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p16": {
+        "training_cross_fitted_excess": -0.05588235294117647,
+        "validation_excess": 0.05,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_1fa34f367353": {
+      "p01": {
+        "training_cross_fitted_excess": 0.06818181818181818,
+        "validation_excess": 0.14583333333333334,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_206ac88dc264": {
+      "p01": {
+        "training_cross_fitted_excess": 0.165625,
+        "validation_excess": 0.15,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.0992063492063492,
+        "validation_excess": 0.075,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_207d72b2a6c7": {
+      "p01": {
+        "training_cross_fitted_excess": 0.05615942028985507,
+        "validation_excess": 0.11458333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": -0.10101010101010101,
+        "validation_excess": 0.2,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.03823529411764706,
+        "validation_excess": 0.038461538461538464,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_2483f664beb3": {
+      "p01": {
+        "training_cross_fitted_excess": 0.1537037037037037,
+        "validation_excess": 0.10416666666666667,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.3611111111111111,
+        "validation_excess": 0.02857142857142857,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.09791666666666667,
+        "validation_excess": 0.05448717948717949,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": -0.025,
+        "validation_excess": 0.1,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p14": {
+        "training_cross_fitted_excess": -0.0375,
+        "validation_excess": 0.1,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_24f8307a17f1": {
+      "p02": {
+        "training_cross_fitted_excess": 0.12,
+        "validation_excess": 0.30357142857142855,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": -0.022608695652173914,
+        "validation_excess": 0.2109375,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.10442260442260443,
+        "validation_excess": 0.20833333333333334,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": -0.028846153846153848,
+        "validation_excess": 0.14583333333333334,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.08854166666666667,
+        "validation_excess": 0.28125,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.05176470588235294,
+        "validation_excess": 0.2857142857142857,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_255040168f7b": {
+      "p01": {
+        "training_cross_fitted_excess": 0.19618055555555555,
+        "validation_excess": 0.3,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.125,
+        "validation_excess": 0.01098901098901099,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.18931159420289856,
+        "validation_excess": 0.0625,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.06818181818181818,
+        "validation_excess": 0.16666666666666666,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.13194444444444445,
+        "validation_excess": 0.008333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.09285714285714286,
+        "validation_excess": 0.275,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.15476190476190477,
+        "validation_excess": 0.3125,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_28a25f50812f": {
+      "p06": {
+        "training_cross_fitted_excess": 0.19223484848484848,
+        "validation_excess": 0.05555555555555555,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": -0.05,
+        "validation_excess": 0.16666666666666666,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.1393939393939394,
+        "validation_excess": 0.031746031746031744,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.1868421052631579,
+        "validation_excess": 0.13095238095238096,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_2ac051287fb4": {
+      "p04": {
+        "training_cross_fitted_excess": 0.014616935483870967,
+        "validation_excess": 0.1357142857142857,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p16": {
+        "training_cross_fitted_excess": -0.08526315789473685,
+        "validation_excess": 0.3,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_2d6f4d3fa52d": {
+      "p01": {
+        "training_cross_fitted_excess": 0.10551075268817205,
+        "validation_excess": 0.2875,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.0,
+        "validation_excess": 0.10714285714285714,
+        "delivered": false,
+        "reason": "training_zero"
+      }
+    },
+    "node_2ec39198cd5a": {
+      "p01": {
+        "training_cross_fitted_excess": 0.13671875,
+        "validation_excess": 0.235,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.35714285714285715,
+        "validation_excess": 0.10204081632653061,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.0625,
+        "validation_excess": 0.03571428571428571,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.01221264367816092,
+        "validation_excess": 0.022727272727272728,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.19607843137254902,
+        "validation_excess": 0.0375,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.08055555555555556,
+        "validation_excess": 0.21875,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_3edb69e4f9fb": {
+      "p01": {
+        "training_cross_fitted_excess": 0.046703296703296704,
+        "validation_excess": 0.0125,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": -0.03636363636363636,
+        "validation_excess": 0.0625,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.15072463768115943,
+        "validation_excess": 0.25,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.24581939799331104,
+        "validation_excess": 0.1875,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p12": {
+        "training_cross_fitted_excess": 0.25,
+        "validation_excess": 0.025,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_3edfaf676731": {
+      "p01": {
+        "training_cross_fitted_excess": 0.16785714285714284,
+        "validation_excess": 0.3541666666666667,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.13636363636363635,
+        "validation_excess": 0.1111111111111111,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": -0.025,
+        "validation_excess": 0.1111111111111111,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.020066889632107024,
+        "validation_excess": 0.05448717948717949,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.03225806451612903,
+        "validation_excess": 0.2,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_4222a87cb156": {
+      "p01": {
+        "training_cross_fitted_excess": 0.190625,
+        "validation_excess": 0.2375,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.12393162393162394,
+        "validation_excess": 0.22,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": -0.030303030303030304,
+        "validation_excess": 0.2692307692307692,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.1660839160839161,
+        "validation_excess": 0.2916666666666667,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_476dc6183318": {
+      "p06": {
+        "training_cross_fitted_excess": 0.018207282913165267,
+        "validation_excess": 0.10606060606060606,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.006578947368421052,
+        "validation_excess": 0.07142857142857142,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": -0.021367521367521368,
+        "validation_excess": 0.16666666666666666,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.16,
+        "validation_excess": 0.016666666666666666,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.021875,
+        "validation_excess": 0.25,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_49ae8f7f4c37": {
+      "p01": {
+        "training_cross_fitted_excess": 0.15542328042328044,
+        "validation_excess": 0.285,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.035919540229885055,
+        "validation_excess": 0.02403846153846154,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.16125,
+        "validation_excess": 0.26666666666666666,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.08134920634920635,
+        "validation_excess": 0.18333333333333332,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.11272141706924316,
+        "validation_excess": 0.13636363636363635,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_4df5921d0a8a": {
+      "p02": {
+        "training_cross_fitted_excess": 0.059065934065934064,
+        "validation_excess": 0.21428571428571427,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": -0.010796221322537112,
+        "validation_excess": 0.34558823529411764,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.0746376811594203,
+        "validation_excess": 0.0625,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.05388471177944862,
+        "validation_excess": 0.15816326530612246,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.055952380952380955,
+        "validation_excess": 0.04081632653061224,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.083710407239819,
+        "validation_excess": 0.018518518518518517,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": -0.12643678160919541,
+        "validation_excess": 0.17424242424242425,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p12": {
+        "training_cross_fitted_excess": 0.06851851851851852,
+        "validation_excess": 0.23958333333333334,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": -0.025659824046920823,
+        "validation_excess": 0.005952380952380952,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.08543417366946779,
+        "validation_excess": 0.14285714285714285,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p16": {
+        "training_cross_fitted_excess": 0.1015625,
+        "validation_excess": 0.3,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_56aa59be7176": {
+      "p04": {
+        "training_cross_fitted_excess": -0.15166666666666667,
+        "validation_excess": 0.08333333333333333,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.04,
+        "validation_excess": 0.13425925925925927,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.11965811965811966,
+        "validation_excess": 0.08333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_5d816b41fa2e": {
+      "p04": {
+        "training_cross_fitted_excess": 0.1282051282051282,
+        "validation_excess": 0.020833333333333332,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.13125,
+        "validation_excess": 0.041666666666666664,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.0625,
+        "validation_excess": 0.3392857142857143,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_6a52022e9e7e": {
+      "p01": {
+        "training_cross_fitted_excess": 0.14347826086956522,
+        "validation_excess": 0.09183673469387756,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.0057692307692307696,
+        "validation_excess": 0.1,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_71104fc2cf87": {
+      "p01": {
+        "training_cross_fitted_excess": 0.083710407239819,
+        "validation_excess": 0.09722222222222222,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.1875,
+        "validation_excess": 0.14285714285714285,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.08,
+        "validation_excess": 0.08333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.18344155844155843,
+        "validation_excess": 0.078125,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.026515151515151516,
+        "validation_excess": 0.16666666666666666,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.1038961038961039,
+        "validation_excess": 0.3333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.06904761904761905,
+        "validation_excess": 0.21666666666666667,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_7538386dda5a": {
+      "p01": {
+        "training_cross_fitted_excess": 0.17901234567901234,
+        "validation_excess": 0.044642857142857144,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.1622222222222222,
+        "validation_excess": 0.30357142857142855,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": -0.022608695652173914,
+        "validation_excess": 0.27380952380952384,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.21578947368421053,
+        "validation_excess": 0.20833333333333334,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": -0.028846153846153848,
+        "validation_excess": 0.14583333333333334,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.1953125,
+        "validation_excess": 0.28125,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.10588235294117647,
+        "validation_excess": 0.2857142857142857,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_761d29528b55": {
+      "p14": {
+        "training_cross_fitted_excess": 0.10555555555555556,
+        "validation_excess": 0.16666666666666666,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_7942890407f8": {
+      "p02": {
+        "training_cross_fitted_excess": 0.05555555555555555,
+        "validation_excess": 0.03333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.0022222222222222222,
+        "validation_excess": 0.09259259259259259,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.10748792270531402,
+        "validation_excess": 0.1,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": -0.023109243697478993,
+        "validation_excess": 0.05952380952380952,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.061764705882352944,
+        "validation_excess": 0.15476190476190477,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.05844155844155844,
+        "validation_excess": 0.16666666666666666,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.04201680672268908,
+        "validation_excess": 0.225,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": -0.020676691729323307,
+        "validation_excess": 0.05,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p16": {
+        "training_cross_fitted_excess": 0.029239766081871343,
+        "validation_excess": 0.05,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_7de598c76fee": {
+      "p01": {
+        "training_cross_fitted_excess": 0.12633689839572193,
+        "validation_excess": 0.24479166666666666,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.17676767676767677,
+        "validation_excess": 0.3541666666666667,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.00857843137254902,
+        "validation_excess": 0.1590909090909091,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.0698005698005698,
+        "validation_excess": 0.045454545454545456,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.07386363636363637,
+        "validation_excess": 0.0625,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.042899408284023666,
+        "validation_excess": 0.21875,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.18947368421052632,
+        "validation_excess": 0.4666666666666667,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p12": {
+        "training_cross_fitted_excess": 0.3037037037037037,
+        "validation_excess": 0.4166666666666667,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.10642857142857143,
+        "validation_excess": 0.022727272727272728,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.13846153846153847,
+        "validation_excess": 0.27380952380952384,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_82fd3fbfeaf2": {
+      "p01": {
+        "training_cross_fitted_excess": 0.21006944444444445,
+        "validation_excess": 0.14,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.1259259259259259,
+        "validation_excess": 0.23333333333333334,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.025714285714285714,
+        "validation_excess": 0.10101010101010101,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.12352941176470589,
+        "validation_excess": 0.21428571428571427,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.03571428571428571,
+        "validation_excess": 0.475,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.13541666666666666,
+        "validation_excess": 0.25,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_85b90bbb67dc": {
+      "p01": {
+        "training_cross_fitted_excess": -0.031135531135531136,
+        "validation_excess": 0.1,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.1780185758513932,
+        "validation_excess": 0.07142857142857142,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.3229166666666667,
+        "validation_excess": 0.10416666666666667,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_88c041d7b5fe": {
+      "p01": {
+        "training_cross_fitted_excess": 0.13111111111111112,
+        "validation_excess": 0.04,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": -0.05917159763313609,
+        "validation_excess": 0.1,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.03333333333333333,
+        "validation_excess": 0.16666666666666666,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p16": {
+        "training_cross_fitted_excess": -0.1640625,
+        "validation_excess": 0.03125,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_8bee6c9a6cad": {
+      "p01": {
+        "training_cross_fitted_excess": -0.07051282051282051,
+        "validation_excess": 0.125,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.07421875,
+        "validation_excess": 0.13541666666666666,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.011111111111111112,
+        "validation_excess": 0.19642857142857142,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.096875,
+        "validation_excess": 0.04487179487179487,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.04241071428571429,
+        "validation_excess": 0.02,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_8cf944ba1a90": {
+      "p01": {
+        "training_cross_fitted_excess": 0.029411764705882353,
+        "validation_excess": 0.25555555555555554,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": -0.025,
+        "validation_excess": 0.125,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.1231203007518797,
+        "validation_excess": 0.11666666666666667,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.2777777777777778,
+        "validation_excess": 0.125,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_96ebda3ba610": {
+      "p01": {
+        "training_cross_fitted_excess": 0.2692307692307692,
+        "validation_excess": 0.375,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.03498985801217039,
+        "validation_excess": 0.04195804195804196,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.0,
+        "validation_excess": 0.027777777777777776,
+        "delivered": false,
+        "reason": "training_zero"
+      }
+    },
+    "node_9988a3e89611": {
+      "p01": {
+        "training_cross_fitted_excess": 0.22545454545454546,
+        "validation_excess": 0.22448979591836735,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": -0.12081339712918661,
+        "validation_excess": 0.03819444444444445,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_9ad282f1927b": {
+      "p01": {
+        "training_cross_fitted_excess": 0.16458333333333333,
+        "validation_excess": 0.10119047619047619,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.00625,
+        "validation_excess": 0.07142857142857142,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.08773291925465838,
+        "validation_excess": 0.16666666666666666,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.0625,
+        "validation_excess": 0.08333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.03804347826086957,
+        "validation_excess": 0.22,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_9b98318605f9": {
+      "p01": {
+        "training_cross_fitted_excess": 0.1475095785440613,
+        "validation_excess": 0.1111111111111111,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": -0.07301587301587302,
+        "validation_excess": 0.023333333333333334,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.11805555555555555,
+        "validation_excess": 0.025,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.07004830917874397,
+        "validation_excess": 0.07142857142857142,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_9b99726aa6cf": {
+      "p02": {
+        "training_cross_fitted_excess": -0.12,
+        "validation_excess": 0.25,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.07188703465982028,
+        "validation_excess": 0.13095238095238096,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": -0.03321256038647343,
+        "validation_excess": 0.057692307692307696,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.053643724696356275,
+        "validation_excess": 0.1,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.1388888888888889,
+        "validation_excess": 0.1111111111111111,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_a133e5f90808": {
+      "p02": {
+        "training_cross_fitted_excess": -0.033950617283950615,
+        "validation_excess": 0.25,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.18951612903225806,
+        "validation_excess": 0.09259259259259259,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.1111111111111111,
+        "validation_excess": 0.4,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_a42f23e77fe8": {
+      "p04": {
+        "training_cross_fitted_excess": -0.04081632653061224,
+        "validation_excess": 0.006944444444444444,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p05": {
+        "training_cross_fitted_excess": -0.03276353276353276,
+        "validation_excess": 0.1111111111111111,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p16": {
+        "training_cross_fitted_excess": -0.09316770186335403,
+        "validation_excess": 0.1111111111111111,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_a4df4a4771de": {
+      "p01": {
+        "training_cross_fitted_excess": 0.15931034482758621,
+        "validation_excess": 0.25308641975308643,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.08125,
+        "validation_excess": 0.11666666666666667,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.14868421052631578,
+        "validation_excess": 0.06875,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.07307692307692308,
+        "validation_excess": 0.3333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_c7b57a55c728": {
+      "p01": {
+        "training_cross_fitted_excess": 0.15217391304347827,
+        "validation_excess": 0.1875,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.001388888888888889,
+        "validation_excess": 0.08333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": -0.11666666666666667,
+        "validation_excess": 0.1,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.13782051282051283,
+        "validation_excess": 0.14285714285714285,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_d7cb0c8f2c4f": {
+      "p05": {
+        "training_cross_fitted_excess": 0.20676691729323307,
+        "validation_excess": 0.1,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.1234610123119015,
+        "validation_excess": 0.05714285714285714,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.08333333333333333,
+        "validation_excess": 0.26666666666666666,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.2638888888888889,
+        "validation_excess": 0.34375,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": -0.09,
+        "validation_excess": 0.0763888888888889,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_da9e43a99eb6": {
+      "p01": {
+        "training_cross_fitted_excess": 0.23020833333333332,
+        "validation_excess": 0.10416666666666667,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.11076923076923077,
+        "validation_excess": 0.05714285714285714,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.4166666666666667,
+        "validation_excess": 0.25396825396825395,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.1484848484848485,
+        "validation_excess": 0.12987012987012986,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.21895424836601307,
+        "validation_excess": 0.1875,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_daad429f8e87": {
+      "p02": {
+        "training_cross_fitted_excess": 0.06190476190476191,
+        "validation_excess": 0.07142857142857142,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.17532467532467533,
+        "validation_excess": 0.19047619047619047,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.21515151515151515,
+        "validation_excess": 0.225,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": 0.19642857142857142,
+        "validation_excess": 0.3125,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p16": {
+        "training_cross_fitted_excess": -0.003105590062111801,
+        "validation_excess": 0.25,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_db4459afb7ba": {
+      "p01": {
+        "training_cross_fitted_excess": 0.30923076923076925,
+        "validation_excess": 0.1875,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.1103448275862069,
+        "validation_excess": 0.09090909090909091,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": -0.007575757575757576,
+        "validation_excess": 0.25,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p12": {
+        "training_cross_fitted_excess": 0.109375,
+        "validation_excess": 0.09375,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.04567307692307692,
+        "validation_excess": 0.125,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_de6720af8dc1": {
+      "p01": {
+        "training_cross_fitted_excess": 0.09313725490196079,
+        "validation_excess": 0.225,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.3611111111111111,
+        "validation_excess": 0.10416666666666667,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": -0.09741379310344828,
+        "validation_excess": 0.125,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.047619047619047616,
+        "validation_excess": 0.07777777777777778,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": -0.023333333333333334,
+        "validation_excess": 0.18333333333333332,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_def84d08d7f9": {
+      "p01": {
+        "training_cross_fitted_excess": 0.14886363636363636,
+        "validation_excess": 0.25,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": -0.16666666666666666,
+        "validation_excess": 0.16666666666666666,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.14565217391304347,
+        "validation_excess": 0.14583333333333334,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p16": {
+        "training_cross_fitted_excess": -0.15,
+        "validation_excess": 0.25,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_e1f087d455bd": {
+      "p02": {
+        "training_cross_fitted_excess": 0.15384615384615385,
+        "validation_excess": 0.030303030303030304,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.18209876543209877,
+        "validation_excess": 0.10795454545454546,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.09782608695652174,
+        "validation_excess": 0.017045454545454544,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_e2b1ea870e2f": {
+      "p01": {
+        "training_cross_fitted_excess": 0.06607142857142857,
+        "validation_excess": 0.05102040816326531,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.34375,
+        "validation_excess": 0.22857142857142856,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p05": {
+        "training_cross_fitted_excess": 0.08333333333333333,
+        "validation_excess": 0.13690476190476192,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p06": {
+        "training_cross_fitted_excess": 0.17399267399267399,
+        "validation_excess": 0.12857142857142856,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.07125603864734299,
+        "validation_excess": 0.125,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.13636363636363635,
+        "validation_excess": 0.0873015873015873,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p15": {
+        "training_cross_fitted_excess": 0.010101010101010102,
+        "validation_excess": 0.03125,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p16": {
+        "training_cross_fitted_excess": -0.06923076923076923,
+        "validation_excess": 0.22,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_e78ba696ea22": {
+      "p02": {
+        "training_cross_fitted_excess": 0.06666666666666667,
+        "validation_excess": 0.22448979591836735,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": -0.01568627450980392,
+        "validation_excess": 0.1258741258741259,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.03375,
+        "validation_excess": 0.08333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": -0.009259259259259259,
+        "validation_excess": 0.4,
+        "delivered": false,
+        "reason": "training_negative"
+      }
+    },
+    "node_f13cbd9a2934": {
+      "p02": {
+        "training_cross_fitted_excess": 0.06433823529411764,
+        "validation_excess": 0.14583333333333334,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p04": {
+        "training_cross_fitted_excess": 0.014746543778801843,
+        "validation_excess": 0.1259259259259259,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.08095238095238096,
+        "validation_excess": 0.06,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.092,
+        "validation_excess": 0.08333333333333333,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p14": {
+        "training_cross_fitted_excess": 0.040740740740740744,
+        "validation_excess": 0.2857142857142857,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_f31a26632f8e": {
+      "p06": {
+        "training_cross_fitted_excess": 0.11982248520710059,
+        "validation_excess": 0.03636363636363636,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.10555555555555556,
+        "validation_excess": 0.06,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_fa4591e4d2b0": {
+      "p01": {
+        "training_cross_fitted_excess": 0.11,
+        "validation_excess": 0.25555555555555554,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p08": {
+        "training_cross_fitted_excess": 0.11333333333333333,
+        "validation_excess": 0.15,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p09": {
+        "training_cross_fitted_excess": 0.12834224598930483,
+        "validation_excess": 0.175,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p10": {
+        "training_cross_fitted_excess": -0.006172839506172839,
+        "validation_excess": 0.2,
+        "delivered": false,
+        "reason": "training_negative"
+      },
+      "p11": {
+        "training_cross_fitted_excess": 0.14035087719298245,
+        "validation_excess": 0.19047619047619047,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p16": {
+        "training_cross_fitted_excess": 0.19747899159663865,
+        "validation_excess": 0.175,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    },
+    "node_fd3d6552a71f": {
+      "p01": {
+        "training_cross_fitted_excess": 0.1648148148148148,
+        "validation_excess": 0.225,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p02": {
+        "training_cross_fitted_excess": 0.3611111111111111,
+        "validation_excess": 0.02857142857142857,
+        "delivered": true,
+        "reason": "both_positive"
+      },
+      "p07": {
+        "training_cross_fitted_excess": 0.08755760368663594,
+        "validation_excess": 0.01775147928994083,
+        "delivered": true,
+        "reason": "both_positive"
+      }
+    }
+  },
+  "before_training_gate_summary": {
+    "nested": {
+      "participants_total": 16,
+      "participants_answered": 14,
+      "positive": 9,
+      "negative": 5,
+      "zero_answered": 0,
+      "no_comparison": 2,
+      "pooled_wins_ties_losses": [
+        839,
+        633,
+        573
+      ],
+      "macro_in_claim_accuracy": 0.551860073628503,
+      "pooled_in_claim_accuracy": 0.5650366748166259,
+      "mean_excess_over_all": 0.02992603427531233,
+      "mean_excess_over_answered": 0.03420118202892838
+    },
+    "flat": {
+      "participants_total": 16,
+      "participants_answered": 14,
+      "positive": 9,
+      "negative": 5,
+      "zero_answered": 0,
+      "no_comparison": 2,
+      "pooled_wins_ties_losses": [
+        753,
+        564,
+        484
+      ],
+      "macro_in_claim_accuracy": 0.5613472381860312,
+      "pooled_in_claim_accuracy": 0.5746807329261522,
+      "mean_excess_over_all": 0.031090776852660325,
+      "mean_excess_over_answered": 0.03553231640304037
+    }
+  },
+  "before_training_gate_per_participant": {
+    "p01": {
+      "flat": {
+        "days": 28,
+        "declared_pairs": 191,
+        "wins": 70,
+        "ties": 53,
+        "losses": 68,
+        "conflict_pairs": 183,
+        "all_pair_excess": 0.0026455026455026454,
+        "in_claim_accuracy": 0.5052356020942408
+      },
+      "nested": {
+        "days": 28,
+        "declared_pairs": 206,
+        "wins": 75,
+        "ties": 57,
+        "losses": 74,
+        "conflict_pairs": 162,
+        "all_pair_excess": 0.0013227513227513227,
+        "in_claim_accuracy": 0.5024271844660194
+      }
+    },
+    "p02": {
+      "flat": {
+        "days": 20,
+        "declared_pairs": 122,
+        "wins": 79,
+        "ties": 28,
+        "losses": 15,
+        "conflict_pairs": 59,
+        "all_pair_excess": 0.16842105263157894,
+        "in_claim_accuracy": 0.7622950819672131
+      },
+      "nested": {
+        "days": 20,
+        "declared_pairs": 124,
+        "wins": 80,
+        "ties": 29,
+        "losses": 15,
+        "conflict_pairs": 56,
+        "all_pair_excess": 0.17105263157894737,
+        "in_claim_accuracy": 0.7620967741935484
+      }
+    },
+    "p03": {
+      "flat": {
+        "days": 16,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      },
+      "nested": {
+        "days": 16,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      }
+    },
+    "p04": {
+      "flat": {
+        "days": 29,
+        "declared_pairs": 157,
+        "wins": 74,
+        "ties": 50,
+        "losses": 33,
+        "conflict_pairs": 245,
+        "all_pair_excess": 0.050492610837438424,
+        "in_claim_accuracy": 0.6305732484076433
+      },
+      "nested": {
+        "days": 29,
+        "declared_pairs": 190,
+        "wins": 90,
+        "ties": 60,
+        "losses": 40,
+        "conflict_pairs": 210,
+        "all_pair_excess": 0.06157635467980296,
+        "in_claim_accuracy": 0.631578947368421
+      }
+    },
+    "p05": {
+      "flat": {
+        "days": 27,
+        "declared_pairs": 166,
+        "wins": 0,
+        "ties": 131,
+        "losses": 35,
+        "conflict_pairs": 177,
+        "all_pair_excess": -0.04985754985754986,
+        "in_claim_accuracy": 0.39457831325301207
+      },
+      "nested": {
+        "days": 27,
+        "declared_pairs": 174,
+        "wins": 0,
+        "ties": 136,
+        "losses": 38,
+        "conflict_pairs": 164,
+        "all_pair_excess": -0.05413105413105413,
+        "in_claim_accuracy": 0.39080459770114945
+      }
+    },
+    "p06": {
+      "flat": {
+        "days": 30,
+        "declared_pairs": 223,
+        "wins": 130,
+        "ties": 41,
+        "losses": 52,
+        "conflict_pairs": 202,
+        "all_pair_excess": 0.0896551724137931,
+        "in_claim_accuracy": 0.6748878923766816
+      },
+      "nested": {
+        "days": 30,
+        "declared_pairs": 229,
+        "wins": 125,
+        "ties": 40,
+        "losses": 64,
+        "conflict_pairs": 186,
+        "all_pair_excess": 0.07011494252873564,
+        "in_claim_accuracy": 0.6331877729257642
+      }
+    },
+    "p07": {
+      "flat": {
+        "days": 27,
+        "declared_pairs": 167,
+        "wins": 68,
+        "ties": 63,
+        "losses": 36,
+        "conflict_pairs": 180,
+        "all_pair_excess": 0.045584045584045586,
+        "in_claim_accuracy": 0.5958083832335329
+      },
+      "nested": {
+        "days": 27,
+        "declared_pairs": 204,
+        "wins": 87,
+        "ties": 77,
+        "losses": 40,
+        "conflict_pairs": 139,
+        "all_pair_excess": 0.06695156695156695,
+        "in_claim_accuracy": 0.6151960784313726
+      }
+    },
+    "p08": {
+      "flat": {
+        "days": 21,
+        "declared_pairs": 91,
+        "wins": 32,
+        "ties": 15,
+        "losses": 44,
+        "conflict_pairs": 113,
+        "all_pair_excess": -0.02857142857142857,
+        "in_claim_accuracy": 0.4340659340659341
+      },
+      "nested": {
+        "days": 21,
+        "declared_pairs": 110,
+        "wins": 39,
+        "ties": 21,
+        "losses": 50,
+        "conflict_pairs": 90,
+        "all_pair_excess": -0.02619047619047619,
+        "in_claim_accuracy": 0.45
+      }
+    },
+    "p09": {
+      "flat": {
+        "days": 21,
+        "declared_pairs": 107,
+        "wins": 50,
+        "ties": 27,
+        "losses": 30,
+        "conflict_pairs": 89,
+        "all_pair_excess": 0.047619047619047616,
+        "in_claim_accuracy": 0.5934579439252337
+      },
+      "nested": {
+        "days": 21,
+        "declared_pairs": 130,
+        "wins": 56,
+        "ties": 34,
+        "losses": 40,
+        "conflict_pairs": 62,
+        "all_pair_excess": 0.0380952380952381,
+        "in_claim_accuracy": 0.5615384615384615
+      }
+    },
+    "p10": {
+      "flat": {
+        "days": 19,
+        "declared_pairs": 65,
+        "wins": 18,
+        "ties": 11,
+        "losses": 36,
+        "conflict_pairs": 103,
+        "all_pair_excess": -0.05263157894736842,
+        "in_claim_accuracy": 0.36153846153846153
+      },
+      "nested": {
+        "days": 19,
+        "declared_pairs": 88,
+        "wins": 25,
+        "ties": 14,
+        "losses": 49,
+        "conflict_pairs": 71,
+        "all_pair_excess": -0.07017543859649122,
+        "in_claim_accuracy": 0.36363636363636365
+      }
+    },
+    "p11": {
+      "flat": {
+        "days": 22,
+        "declared_pairs": 85,
+        "wins": 48,
+        "ties": 12,
+        "losses": 25,
+        "conflict_pairs": 146,
+        "all_pair_excess": 0.049783549783549784,
+        "in_claim_accuracy": 0.6352941176470588
+      },
+      "nested": {
+        "days": 22,
+        "declared_pairs": 132,
+        "wins": 63,
+        "ties": 18,
+        "losses": 51,
+        "conflict_pairs": 96,
+        "all_pair_excess": 0.025974025974025976,
+        "in_claim_accuracy": 0.5454545454545454
+      }
+    },
+    "p12": {
+      "flat": {
+        "days": 17,
+        "declared_pairs": 94,
+        "wins": 62,
+        "ties": 11,
+        "losses": 21,
+        "conflict_pairs": 8,
+        "all_pair_excess": 0.15073529411764705,
+        "in_claim_accuracy": 0.7180851063829787
+      },
+      "nested": {
+        "days": 17,
+        "declared_pairs": 93,
+        "wins": 62,
+        "ties": 11,
+        "losses": 20,
+        "conflict_pairs": 8,
+        "all_pair_excess": 0.15441176470588236,
+        "in_claim_accuracy": 0.7258064516129032
+      }
+    },
+    "p13": {
+      "flat": {
+        "days": 14,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      },
+      "nested": {
+        "days": 14,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      }
+    },
+    "p14": {
+      "flat": {
+        "days": 25,
+        "declared_pairs": 161,
+        "wins": 76,
+        "ties": 64,
+        "losses": 21,
+        "conflict_pairs": 135,
+        "all_pair_excess": 0.09166666666666666,
+        "in_claim_accuracy": 0.6708074534161491
+      },
+      "nested": {
+        "days": 25,
+        "declared_pairs": 186,
+        "wins": 89,
+        "ties": 75,
+        "losses": 22,
+        "conflict_pairs": 97,
+        "all_pair_excess": 0.11166666666666666,
+        "in_claim_accuracy": 0.6801075268817204
+      }
+    },
+    "p15": {
+      "flat": {
+        "days": 19,
+        "declared_pairs": 108,
+        "wins": 29,
+        "ties": 33,
+        "losses": 46,
+        "conflict_pairs": 38,
+        "all_pair_excess": -0.049707602339181284,
+        "in_claim_accuracy": 0.4212962962962963
+      },
+      "nested": {
+        "days": 19,
+        "declared_pairs": 121,
+        "wins": 36,
+        "ties": 37,
+        "losses": 48,
+        "conflict_pairs": 25,
+        "all_pair_excess": -0.03508771929824561,
+        "in_claim_accuracy": 0.45041322314049587
+      }
+    },
+    "p16": {
+      "flat": {
+        "days": 17,
+        "declared_pairs": 64,
+        "wins": 17,
+        "ties": 25,
+        "losses": 22,
+        "conflict_pairs": 65,
+        "all_pair_excess": -0.01838235294117647,
+        "in_claim_accuracy": 0.4609375
+      },
+      "nested": {
+        "days": 17,
+        "declared_pairs": 58,
+        "wins": 12,
+        "ties": 24,
+        "losses": 22,
+        "conflict_pairs": 64,
+        "all_pair_excess": -0.03676470588235294,
+        "in_claim_accuracy": 0.41379310344827586
+      }
+    }
+  },
+  "eligibility": "Retain the existing person/day evidence requirements; deliver only if both individual cross-fitted training and validation excess are positive.",
+  "cards_entered": 65,
+  "cards_with_deliveries": 64,
+  "entered_node_ids": [
+    "node_0309ca4d9a61",
+    "node_11cb79f36191",
+    "node_12a03dd1ce72",
+    "node_1bb970006238",
+    "node_28cc38e30ad5",
+    "node_36ae9564c9c0",
+    "node_44c91bbcfb5a",
+    "node_a73318135e97",
+    "node_e6c759228919",
+    "node_00e6c07fc073",
+    "node_0b3e926a69bf",
+    "node_14d58c42de63",
+    "node_1c2cdfada262",
+    "node_1de7b9ed7976",
+    "node_1fa34f367353",
+    "node_206ac88dc264",
+    "node_207d72b2a6c7",
+    "node_2483f664beb3",
+    "node_24f8307a17f1",
+    "node_255040168f7b",
+    "node_28a25f50812f",
+    "node_2ac051287fb4",
+    "node_2d6f4d3fa52d",
+    "node_2ec39198cd5a",
+    "node_3edb69e4f9fb",
+    "node_3edfaf676731",
+    "node_4222a87cb156",
+    "node_476dc6183318",
+    "node_49ae8f7f4c37",
+    "node_4df5921d0a8a",
+    "node_56aa59be7176",
+    "node_5d816b41fa2e",
+    "node_6a52022e9e7e",
+    "node_71104fc2cf87",
+    "node_7538386dda5a",
+    "node_761d29528b55",
+    "node_7942890407f8",
+    "node_7de598c76fee",
+    "node_82fd3fbfeaf2",
+    "node_85b90bbb67dc",
+    "node_88c041d7b5fe",
+    "node_8bee6c9a6cad",
+    "node_8cf944ba1a90",
+    "node_96ebda3ba610",
+    "node_9988a3e89611",
+    "node_9ad282f1927b",
+    "node_9b98318605f9",
+    "node_9b99726aa6cf",
+    "node_a133e5f90808",
+    "node_a42f23e77fe8",
+    "node_a4df4a4771de",
+    "node_c7b57a55c728",
+    "node_d7cb0c8f2c4f",
+    "node_da9e43a99eb6",
+    "node_daad429f8e87",
+    "node_db4459afb7ba",
+    "node_de6720af8dc1",
+    "node_def84d08d7f9",
+    "node_e1f087d455bd",
+    "node_e2b1ea870e2f",
+    "node_e78ba696ea22",
+    "node_f13cbd9a2934",
+    "node_f31a26632f8e",
+    "node_fa4591e4d2b0",
+    "node_fd3d6552a71f"
+  ],
+  "summary": {
+    "nested": {
+      "participants_total": 16,
+      "participants_answered": 14,
+      "positive": 8,
+      "negative": 6,
+      "zero_answered": 0,
+      "no_comparison": 2,
+      "pooled_wins_ties_losses": [
+        850,
+        653,
+        651
+      ],
+      "macro_in_claim_accuracy": 0.5321766814362896,
+      "pooled_in_claim_accuracy": 0.5461931290622098,
+      "mean_excess_over_all": 0.019844143733329173,
+      "mean_excess_over_answered": 0.022679021409519055
+    },
+    "flat": {
+      "participants_total": 16,
+      "participants_answered": 14,
+      "positive": 8,
+      "negative": 5,
+      "zero_answered": 1,
+      "no_comparison": 2,
+      "pooled_wins_ties_losses": [
+        789,
+        618,
+        555
+      ],
+      "macro_in_claim_accuracy": 0.5433755100468073,
+      "pooled_in_claim_accuracy": 0.5596330275229358,
+      "mean_excess_over_all": 0.023888151740202156,
+      "mean_excess_over_answered": 0.027300744845945323
+    }
+  },
+  "per_participant": {
+    "p01": {
+      "flat": {
+        "days": 28,
+        "declared_pairs": 195,
+        "wins": 71,
+        "ties": 53,
+        "losses": 71,
+        "conflict_pairs": 179,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": 0.5
+      },
+      "nested": {
+        "days": 28,
+        "declared_pairs": 210,
+        "wins": 76,
+        "ties": 57,
+        "losses": 77,
+        "conflict_pairs": 158,
+        "all_pair_excess": -0.0013227513227513227,
+        "in_claim_accuracy": 0.4976190476190476
+      }
+    },
+    "p02": {
+      "flat": {
+        "days": 20,
+        "declared_pairs": 124,
+        "wins": 83,
+        "ties": 26,
+        "losses": 15,
+        "conflict_pairs": 55,
+        "all_pair_excess": 0.17894736842105263,
+        "in_claim_accuracy": 0.7741935483870968
+      },
+      "nested": {
+        "days": 20,
+        "declared_pairs": 126,
+        "wins": 84,
+        "ties": 27,
+        "losses": 15,
+        "conflict_pairs": 52,
+        "all_pair_excess": 0.18157894736842106,
+        "in_claim_accuracy": 0.7738095238095238
+      }
+    },
+    "p03": {
+      "flat": {
+        "days": 16,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      },
+      "nested": {
+        "days": 16,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      }
+    },
+    "p04": {
+      "flat": {
+        "days": 29,
+        "declared_pairs": 172,
+        "wins": 77,
+        "ties": 52,
+        "losses": 43,
+        "conflict_pairs": 227,
+        "all_pair_excess": 0.04187192118226601,
+        "in_claim_accuracy": 0.5988372093023255
+      },
+      "nested": {
+        "days": 29,
+        "declared_pairs": 205,
+        "wins": 92,
+        "ties": 59,
+        "losses": 54,
+        "conflict_pairs": 185,
+        "all_pair_excess": 0.046798029556650245,
+        "in_claim_accuracy": 0.5926829268292683
+      }
+    },
+    "p05": {
+      "flat": {
+        "days": 27,
+        "declared_pairs": 201,
+        "wins": 2,
+        "ties": 156,
+        "losses": 43,
+        "conflict_pairs": 122,
+        "all_pair_excess": -0.0584045584045584,
+        "in_claim_accuracy": 0.39800995024875624
+      },
+      "nested": {
+        "days": 27,
+        "declared_pairs": 192,
+        "wins": 0,
+        "ties": 150,
+        "losses": 42,
+        "conflict_pairs": 120,
+        "all_pair_excess": -0.05982905982905983,
+        "in_claim_accuracy": 0.390625
+      }
+    },
+    "p06": {
+      "flat": {
+        "days": 30,
+        "declared_pairs": 238,
+        "wins": 143,
+        "ties": 42,
+        "losses": 53,
+        "conflict_pairs": 187,
+        "all_pair_excess": 0.10344827586206896,
+        "in_claim_accuracy": 0.6890756302521008
+      },
+      "nested": {
+        "days": 30,
+        "declared_pairs": 241,
+        "wins": 138,
+        "ties": 38,
+        "losses": 65,
+        "conflict_pairs": 173,
+        "all_pair_excess": 0.0839080459770115,
+        "in_claim_accuracy": 0.6514522821576764
+      }
+    },
+    "p07": {
+      "flat": {
+        "days": 27,
+        "declared_pairs": 205,
+        "wins": 86,
+        "ties": 79,
+        "losses": 40,
+        "conflict_pairs": 131,
+        "all_pair_excess": 0.06552706552706553,
+        "in_claim_accuracy": 0.6121951219512195
+      },
+      "nested": {
+        "days": 27,
+        "declared_pairs": 265,
+        "wins": 111,
+        "ties": 96,
+        "losses": 58,
+        "conflict_pairs": 47,
+        "all_pair_excess": 0.0754985754985755,
+        "in_claim_accuracy": 0.6
+      }
+    },
+    "p08": {
+      "flat": {
+        "days": 21,
+        "declared_pairs": 91,
+        "wins": 32,
+        "ties": 15,
+        "losses": 44,
+        "conflict_pairs": 113,
+        "all_pair_excess": -0.02857142857142857,
+        "in_claim_accuracy": 0.4340659340659341
+      },
+      "nested": {
+        "days": 21,
+        "declared_pairs": 110,
+        "wins": 39,
+        "ties": 21,
+        "losses": 50,
+        "conflict_pairs": 90,
+        "all_pair_excess": -0.02619047619047619,
+        "in_claim_accuracy": 0.45
+      }
+    },
+    "p09": {
+      "flat": {
+        "days": 21,
+        "declared_pairs": 110,
+        "wins": 53,
+        "ties": 26,
+        "losses": 31,
+        "conflict_pairs": 84,
+        "all_pair_excess": 0.05238095238095238,
+        "in_claim_accuracy": 0.6
+      },
+      "nested": {
+        "days": 21,
+        "declared_pairs": 128,
+        "wins": 55,
+        "ties": 33,
+        "losses": 40,
+        "conflict_pairs": 62,
+        "all_pair_excess": 0.03571428571428571,
+        "in_claim_accuracy": 0.55859375
+      }
+    },
+    "p10": {
+      "flat": {
+        "days": 19,
+        "declared_pairs": 68,
+        "wins": 19,
+        "ties": 12,
+        "losses": 37,
+        "conflict_pairs": 100,
+        "all_pair_excess": -0.05263157894736842,
+        "in_claim_accuracy": 0.36764705882352944
+      },
+      "nested": {
+        "days": 19,
+        "declared_pairs": 92,
+        "wins": 24,
+        "ties": 17,
+        "losses": 51,
+        "conflict_pairs": 69,
+        "all_pair_excess": -0.07894736842105263,
+        "in_claim_accuracy": 0.3532608695652174
+      }
+    },
+    "p11": {
+      "flat": {
+        "days": 22,
+        "declared_pairs": 98,
+        "wins": 54,
+        "ties": 14,
+        "losses": 30,
+        "conflict_pairs": 131,
+        "all_pair_excess": 0.05194805194805195,
+        "in_claim_accuracy": 0.6224489795918368
+      },
+      "nested": {
+        "days": 22,
+        "declared_pairs": 138,
+        "wins": 66,
+        "ties": 18,
+        "losses": 54,
+        "conflict_pairs": 88,
+        "all_pair_excess": 0.025974025974025976,
+        "in_claim_accuracy": 0.5434782608695652
+      }
+    },
+    "p12": {
+      "flat": {
+        "days": 17,
+        "declared_pairs": 94,
+        "wins": 62,
+        "ties": 11,
+        "losses": 21,
+        "conflict_pairs": 8,
+        "all_pair_excess": 0.15073529411764705,
+        "in_claim_accuracy": 0.7180851063829787
+      },
+      "nested": {
+        "days": 17,
+        "declared_pairs": 93,
+        "wins": 62,
+        "ties": 11,
+        "losses": 20,
+        "conflict_pairs": 8,
+        "all_pair_excess": 0.15441176470588236,
+        "in_claim_accuracy": 0.7258064516129032
+      }
+    },
+    "p13": {
+      "flat": {
+        "days": 14,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      },
+      "nested": {
+        "days": 14,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null
+      }
+    },
+    "p14": {
+      "flat": {
+        "days": 25,
+        "declared_pairs": 179,
+        "wins": 71,
+        "ties": 68,
+        "losses": 40,
+        "conflict_pairs": 62,
+        "all_pair_excess": 0.051666666666666666,
+        "in_claim_accuracy": 0.5865921787709497
+      },
+      "nested": {
+        "days": 25,
+        "declared_pairs": 154,
+        "wins": 60,
+        "ties": 58,
+        "losses": 36,
+        "conflict_pairs": 54,
+        "all_pair_excess": 0.04,
+        "in_claim_accuracy": 0.577922077922078
+      }
+    },
+    "p15": {
+      "flat": {
+        "days": 19,
+        "declared_pairs": 108,
+        "wins": 29,
+        "ties": 33,
+        "losses": 46,
+        "conflict_pairs": 38,
+        "all_pair_excess": -0.049707602339181284,
+        "in_claim_accuracy": 0.4212962962962963
+      },
+      "nested": {
+        "days": 19,
+        "declared_pairs": 121,
+        "wins": 36,
+        "ties": 37,
+        "losses": 48,
+        "conflict_pairs": 25,
+        "all_pair_excess": -0.03508771929824561,
+        "in_claim_accuracy": 0.45041322314049587
+      }
+    },
+    "p16": {
+      "flat": {
+        "days": 17,
+        "declared_pairs": 79,
+        "wins": 7,
+        "ties": 31,
+        "losses": 41,
+        "conflict_pairs": 7,
+        "all_pair_excess": -0.125,
+        "in_claim_accuracy": 0.2848101265822785
+      },
+      "nested": {
+        "days": 17,
+        "declared_pairs": 79,
+        "wins": 7,
+        "ties": 31,
+        "losses": 41,
+        "conflict_pairs": 7,
+        "all_pair_excess": -0.125,
+        "in_claim_accuracy": 0.2848101265822785
+      }
+    }
+  },
+  "source_hashes": {
+    "/home/zimu/psy/pmdata-cohort/runs/multi-shared-readiness-20261004-205710/evaluation.json": "cd81df5ea950c19a1e3aaa2b9c73a0e0dc7a5f1de2c8cfe9b108e7bfb8be2539",
+    "/home/zimu/psy/pmdata-cohort/runs/multi-shared-readiness-20261004-205710/judged-validation-fitted.json": "b414d4c697a7cacf714e1d4aae6afdcb2f7d905a9eb009d346466f005aba227a",
+    "/home/zimu/psy/pmdata-cohort/runs/multi-shared-readiness-20261004-205710/env/tree.json": "b0577e2e1420c978b529053ea66fef6fd5eeeff08b3b7c2be4b616cedca86fb6",
+    "/home/zimu/psy/pmdata-cohort/runs/multi-shared-readiness-20261004-205710/env/measurements.json": "12c84aca17a11bd4de92c38b92a5fc864f523fb6278ecb54ff78960702de69de",
+    "/home/zimu/psy/pmdata-cohort/runs/multi-shared-readiness-20261004-205710/env/fits.json": "bdb4a217452f5bdbcce37bf4f7130dc1327e4dbf7d4ac0e160ffbca891c90e36"
+  },
+  "checks": {
+    "matches_saved_threshold_sweep": true,
+    "original_artifacts_unchanged": true,
+    "cached_measurements_only": true,
+    "new_fits": 0,
+    "new_model_calls": 0
+  }
+}

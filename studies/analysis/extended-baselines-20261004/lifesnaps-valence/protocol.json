@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-10-04T19:54:27.858934+00:00",
+  "dataset": "lifesnaps",
+  "target": "valence",
+  "source": {
+    "source": "C:\\Users\\zimux\\Documents\\ChatGPT\\AGENT！\\psych-agent\\studies\\lifesnaps-cohort\\baselines\\runs\\cart-comparison-20261004-054700\\regression\\valence",
+    "source_pairwise": "C:\\Users\\zimux\\Documents\\ChatGPT\\AGENT！\\psych-agent\\studies\\lifesnaps-cohort\\baselines\\runs\\cart-comparison-20261004-054700\\pairwise\\valence",
+    "source_sha256": {
+      "protocol.json": "a1c190fe6d774a17dd9d0f1557a8cbde0a35586030cc93a7c2608990455ae77f",
+      "split.json": "4827ef01fe463fe428988c0965126d9706f1317a730158483a8c316b030fa54f",
+      "frozen-model.json": "1790a7238a16f1f8416621029af91e0e3278795f9433b96ce28b2cc505970d1a",
+      "evaluation.json": "9d2a273851696ca03f67ed62c5e64f8173b84b1a5707d18e64ef8ea3fb310a34"
+    },
+    "feature_sha256": "76315ed5591ecf383e039d34c26dcee949b42b25da32bcc89b2d2a92d2301374",
+    "changed_harness_hashes": {
+      "harness/cohort_env.py": {
+        "old": "b75c9abbd84530b4c093ac6224d63d05f72279de7370dbc7756328511fe2fd0d",
+        "current": "442d820f125e314938145a094e31fa090728006814402a73aa786cc86a30f094"
+      }
+    },
+    "train_label_sha256": "840984c113c4b44ea916a0fab0a5a21a8ea1201cbfc1a99ecadf31de4c88a6c9",
+    "validation_label_sha256": "45c50a8d81e306b1e3d4329606c05070044a4afb4c1f3a3c5494bae872860ff7",
+    "train_matrix_sha256": "8bb63e93af5e34221c171762e10a8ca56f9bd5d8aba8a33dd1324a6495ba052f",
+    "validation_matrix_sha256": "80e66a5d918642232f1f9b2e147ffb3cb18228c018b67dc4f6c2b5f9cfdf0bdf",
+    "participants": 33,
+    "feature_count": 113,
+    "checks": {
+      "source_data_hashes_unchanged": true,
+      "split_reused_exactly": true,
+      "encoder_reused_exactly": true,
+      "train_encoder_refit_matches": true
+    }
+  },
+  "cpu": {
+    "affinity_mask": 1,
+    "numerical_threads": 1
+  },
+  "seed": 1729,
+  "protocol_sha256": "712a200fc30975038b869a7b513d0a7168d4365b35fbc90e0c4a2bc3a51996eb",
+  "code_sha256": {
+    "apfl.py": "cc507c6fc4e0daf49852feebff38dc479d1819d849082e528ff9e09ea0365d9e",
+    "models.py": "4c63befe7f613718e1b31dd347ea250b9c0b4b789a3af229b35883e24418c258",
+    "run.py": "b798d323cb9ee3a95a56f128d392286658c217512bf8281e282c6e7971274012",
+    "run_suite.py": "ffb7c179406a60c5fecc82e8a6ad91ec3455f492fd119de578bff6cbddc06fe0",
+    "test_models.py": "adbd0c1851e753441197f717642e1dd8f01ba16965950dee54d996407d2db2e9"
+  },
+  "numpy_version": "2.5.3",
+  "model_api_calls": 0,
+  "test_opened_after_all_six_models_frozen": true
+}

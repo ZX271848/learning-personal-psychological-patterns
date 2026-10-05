@@ -1,0 +1,8 @@
+{
+  "participant_target_method_sets": 132,
+  "test_pairs": 8728,
+  "independent_scoring_matches": true,
+  "encoder_and_split_reused": true,
+  "frozen_hashes_match": true,
+  "agent_artifacts_unchanged": true
+}

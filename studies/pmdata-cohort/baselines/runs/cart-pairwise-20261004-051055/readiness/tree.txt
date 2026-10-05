@@ -1,0 +1,53 @@
+Raw classifier: class 1 = A better. Final decision combines both input orders; see protocol.
+|--- A_minus_B.personal_z_heart_sd_hourly_means <= -0.0033
+|   |--- A_minus_B.personal_z_heart_sd_hourly_means <= -1.2850
+|   |   |--- B.sleep_wake_minutes <= 440.7500
+|   |   |   |--- weights: [0.9897, 0.2304] class: 0
+|   |   |--- B.sleep_wake_minutes >  440.7500
+|   |   |   |--- A.personal_z_sleep_efficiency <= 0.0149
+|   |   |   |   |--- weights: [0.6876, 0.2592] class: 0
+|   |   |   |--- A.personal_z_sleep_efficiency >  0.0149
+|   |   |   |   |--- weights: [0.3630, 0.3486] class: 0
+|   |--- A_minus_B.personal_z_heart_sd_hourly_means >  -1.2850
+|   |   |--- A.personal_z_sleep_efficiency <= -0.3290
+|   |   |   |--- A_minus_B.sleep_onset_minutes <= 7.3750
+|   |   |   |   |--- weights: [0.3840, 0.2640] class: 0
+|   |   |   |--- A_minus_B.sleep_onset_minutes >  7.3750
+|   |   |   |   |--- weights: [0.4694, 0.1764] class: 0
+|   |   |--- A.personal_z_sleep_efficiency >  -0.3290
+|   |   |   |--- B.daily_calories_sum <= 2410.2650
+|   |   |   |   |--- weights: [0.2860, 0.5309] class: 1
+|   |   |   |--- B.daily_calories_sum >  2410.2650
+|   |   |   |   |--- A.personal_z_daily_sedentary_minutes <= 0.6460
+|   |   |   |   |   |--- B.personal_z_sleep_stage_rem <= 0.3220
+|   |   |   |   |   |   |--- weights: [0.8243, 0.6787] class: 0
+|   |   |   |   |   |--- B.personal_z_sleep_stage_rem >  0.3220
+|   |   |   |   |   |   |--- weights: [0.2654, 0.3793] class: 1
+|   |   |   |   |--- A.personal_z_daily_sedentary_minutes >  0.6460
+|   |   |   |   |   |--- weights: [0.5113, 0.2544] class: 0
+|--- A_minus_B.personal_z_heart_sd_hourly_means >  -0.0033
+|   |--- A_minus_B.personal_z_heart_sd_hourly_means <= 1.2850
+|   |   |--- B.personal_z_sleep_efficiency <= -0.3290
+|   |   |   |--- B.sleep_wake_minutes <= 494.2500
+|   |   |   |   |--- weights: [0.2668, 0.3895] class: 1
+|   |   |   |--- B.sleep_wake_minutes >  494.2500
+|   |   |   |   |--- weights: [0.1758, 0.4694] class: 1
+|   |   |--- B.personal_z_sleep_efficiency >  -0.3290
+|   |   |   |--- A.daily_calories_sum <= 2410.2650
+|   |   |   |   |--- weights: [0.6176, 0.3711] class: 0
+|   |   |   |--- A.daily_calories_sum >  2410.2650
+|   |   |   |   |--- B.personal_z_daily_sedentary_minutes <= 0.6460
+|   |   |   |   |   |--- A.personal_z_sleep_stage_rem <= 0.3220
+|   |   |   |   |   |   |--- weights: [0.6845, 0.8275] class: 1
+|   |   |   |   |   |--- A.personal_z_sleep_stage_rem >  0.3220
+|   |   |   |   |   |   |--- weights: [0.3810, 0.2672] class: 0
+|   |   |   |   |--- B.personal_z_daily_sedentary_minutes >  0.6460
+|   |   |   |   |   |--- weights: [0.2554, 0.5130] class: 1
+|   |--- A_minus_B.personal_z_heart_sd_hourly_means >  1.2850
+|   |   |--- A.sleep_wake_minutes <= 440.7500
+|   |   |   |--- weights: [0.2304, 0.9897] class: 1
+|   |   |--- A.sleep_wake_minutes >  440.7500
+|   |   |   |--- B.personal_z_sleep_efficiency <= 0.0149
+|   |   |   |   |--- weights: [0.2592, 0.6876] class: 1
+|   |   |   |--- B.personal_z_sleep_efficiency >  0.0149
+|   |   |   |   |--- weights: [0.3486, 0.3630] class: 1

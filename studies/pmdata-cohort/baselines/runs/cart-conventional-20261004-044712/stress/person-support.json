@@ -1,0 +1,275 @@
+{
+  "target": "stress",
+  "frozen_sha256": "3a4f81b3e0e943a439805ea76910b7e42a864087ff4068665098954c7f6f2e30",
+  "definition": "Support means positive net pair excess, not statistical significance or known true applicability.",
+  "no_comparison": "All predicted test/validation scores equal for that person; the model still predicts scores.",
+  "validation_counts": {
+    "positive": 0,
+    "negative": 0,
+    "zero": 0,
+    "no_comparison": 16
+  },
+  "test_counts": {
+    "positive": 0,
+    "negative": 0,
+    "zero": 0,
+    "no_comparison": 16
+  },
+  "validation_to_test_counts": {
+    "positive": {
+      "positive": 0,
+      "negative": 0,
+      "zero": 0,
+      "no_comparison": 0
+    },
+    "negative": {
+      "positive": 0,
+      "negative": 0,
+      "zero": 0,
+      "no_comparison": 0
+    },
+    "zero": {
+      "positive": 0,
+      "negative": 0,
+      "zero": 0,
+      "no_comparison": 0
+    },
+    "no_comparison": {
+      "positive": 0,
+      "negative": 0,
+      "zero": 0,
+      "no_comparison": 16
+    }
+  },
+  "validation": {
+    "summary": {
+      "participants_answered": 0,
+      "participants_total": 16,
+      "positive": 0,
+      "negative": 0,
+      "zero_answered": 0,
+      "mean_excess_over_answered": null,
+      "mean_excess_over_all": 0.0,
+      "pooled_wins_ties_losses": [
+        0,
+        0,
+        0
+      ],
+      "in_claim_accuracy": null,
+      "pair_coverage": 0.0,
+      "macro_mae": 0.42106460948675384,
+      "macro_mse": 0.3830029068459734
+    },
+    "per_participant": {
+      "p01": {
+        "days": 28,
+        "possible_pairs": 378,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.10034773518021112,
+        "mse": 0.01006966795579778
+      },
+      "p02": {
+        "days": 20,
+        "possible_pairs": 190,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.20034773518021112,
+        "mse": 0.13013921499184003
+      },
+      "p03": {
+        "days": 16,
+        "possible_pairs": 120,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.10034773518021112,
+        "mse": 0.01006966795579778
+      },
+      "p04": {
+        "days": 29,
+        "possible_pairs": 406,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.5829864471870349,
+        "mse": 0.630879231811043
+      },
+      "p05": {
+        "days": 27,
+        "possible_pairs": 351,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.5224926829179419,
+        "mse": 0.4991131058136694
+      },
+      "p06": {
+        "days": 29,
+        "possible_pairs": 406,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.2244377027415613,
+        "mse": 0.14800070243855645
+      },
+      "p07": {
+        "days": 26,
+        "possible_pairs": 325,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.5157056017048103,
+        "mse": 0.5026181000036363
+      },
+      "p08": {
+        "days": 21,
+        "possible_pairs": 210,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.5383105027306069,
+        "mse": 0.505373998466314
+      },
+      "p09": {
+        "days": 20,
+        "possible_pairs": 190,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.7301043205540634,
+        "mse": 0.7900001209197555
+      },
+      "p10": {
+        "days": 19,
+        "possible_pairs": 171,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.6157345681294404,
+        "mse": 0.62015673930711
+      },
+      "p11": {
+        "days": 21,
+        "possible_pairs": 210,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.10034773518021112,
+        "mse": 0.01006966795579778
+      },
+      "p12": {
+        "days": 17,
+        "possible_pairs": 136,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.20618917810018628,
+        "mse": 0.1277167267793272
+      },
+      "p13": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.5001337443000812,
+        "mse": 0.4407319032849637
+      },
+      "p14": {
+        "days": 25,
+        "possible_pairs": 300,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.4280973658504591,
+        "mse": 0.34584711744046265
+      },
+      "p15": {
+        "days": 19,
+        "possible_pairs": 171,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.7213637630559784,
+        "mse": 0.7472778102507568
+      },
+      "p16": {
+        "days": 16,
+        "possible_pairs": 120,
+        "declared_pairs": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": null,
+        "mae": 0.6500869337950528,
+        "mse": 0.6099827341607451
+      }
+    }
+  },
+  "note": "Descriptive replay of the already selected tree. Validation selected CART complexity. No personal filtering was added to the official baseline."
+}

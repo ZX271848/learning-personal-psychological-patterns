@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-10-04T19:54:03.335040+00:00",
+  "dataset": "pmdata",
+  "target": "mood",
+  "source": {
+    "source": "C:\\Users\\zimux\\Documents\\ChatGPT\\AGENT！\\psych-agent\\studies\\pmdata-cohort\\baselines\\runs\\cart-conventional-20261004-044712\\mood",
+    "source_pairwise": "C:\\Users\\zimux\\Documents\\ChatGPT\\AGENT！\\psych-agent\\studies\\pmdata-cohort\\baselines\\runs\\cart-pairwise-20261004-051055\\mood",
+    "source_sha256": {
+      "protocol.json": "adef39b2e00e1c0e759fb87349d855283aecd13fe2dc56cb171c30e68c8b35b9",
+      "split.json": "d86dccb36fba9c3eb0a24ad2149e7567a6b6971919865a56cc00ad918ea6cc96",
+      "frozen-model.json": "991530b245dfcab34d44e925f22571001a115adaf0230b3099b9b0d832470b61",
+      "evaluation.json": "a733e4a040b432d1da79801b4c2c06eabfc86da75af3e95fa36682049f3daead"
+    },
+    "feature_sha256": "f807ec6479c0bd23e1090b764418496c9a0951ba522d7520d8db1e246535dbd3",
+    "changed_harness_hashes": {},
+    "train_label_sha256": "1beb013c0334d3da4e216d22f39dd3fbe2e38a19e4993aa6844322398ccc96d7",
+    "validation_label_sha256": "8ecd1bdae4eb48dce57b899c70c2764c8110d61559a2313935618fb36ccef1fa",
+    "train_matrix_sha256": "f939a800ac400ccd7d98fc80df14c4e2528fe976518b16003aed008b4bc29d0f",
+    "validation_matrix_sha256": "5db0cff7455223b61f5ac0676603a9913ae1dfa5c25098619e633a9b414b1c71",
+    "participants": 16,
+    "feature_count": 87,
+    "checks": {
+      "source_data_hashes_unchanged": true,
+      "split_reused_exactly": true,
+      "encoder_reused_exactly": true,
+      "train_encoder_refit_matches": true
+    }
+  },
+  "cpu": {
+    "affinity_mask": 1,
+    "numerical_threads": 1
+  },
+  "seed": 1729,
+  "protocol_sha256": "712a200fc30975038b869a7b513d0a7168d4365b35fbc90e0c4a2bc3a51996eb",
+  "code_sha256": {
+    "apfl.py": "cc507c6fc4e0daf49852feebff38dc479d1819d849082e528ff9e09ea0365d9e",
+    "models.py": "4c63befe7f613718e1b31dd347ea250b9c0b4b789a3af229b35883e24418c258",
+    "run.py": "b798d323cb9ee3a95a56f128d392286658c217512bf8281e282c6e7971274012",
+    "run_suite.py": "ffb7c179406a60c5fecc82e8a6ad91ec3455f492fd119de578bff6cbddc06fe0",
+    "test_models.py": "adbd0c1851e753441197f717642e1dd8f01ba16965950dee54d996407d2db2e9"
+  },
+  "numpy_version": "2.5.3",
+  "model_api_calls": 0,
+  "test_opened_after_all_six_models_frozen": true
+}

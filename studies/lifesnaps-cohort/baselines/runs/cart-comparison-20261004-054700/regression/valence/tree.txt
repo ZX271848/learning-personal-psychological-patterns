@@ -1,0 +1,10 @@
+|--- coverage_hours_scl_avg <= 0.5000
+|   |--- personal_z_daily_minutesAfterWakeup <= -0.3805
+|   |   |--- value: [2.5632]
+|   |--- personal_z_daily_minutesAfterWakeup >  -0.3805
+|   |   |--- value: [2.2691]
+|--- coverage_hours_scl_avg >  0.5000
+|   |--- personal_z_daily_sleep_efficiency <= -0.3988
+|   |   |--- value: [1.3266]
+|   |--- personal_z_daily_sleep_efficiency >  -0.3988
+|   |   |--- value: [1.9205]

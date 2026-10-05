@@ -1,0 +1,20 @@
+Raw classifier: class 1 = A better. Final decision combines both input orders; see protocol.
+|--- A.daily_sedentary_minutes <= 1235.0000
+|   |--- B.daily_sedentary_minutes <= 1186.0000
+|   |   |--- A_minus_B.personal_z_sleep_wake_minutes <= -0.0755
+|   |   |   |--- weights: [3.4695, 2.2362] class: 0
+|   |   |--- A_minus_B.personal_z_sleep_wake_minutes >  -0.0755
+|   |   |   |--- weights: [2.8110, 4.1349] class: 1
+|   |--- B.daily_sedentary_minutes >  1186.0000
+|   |   |--- A.daily_resting_heart_rate <= 61.5592
+|   |   |   |--- weights: [1.3297, 0.1558] class: 0
+|   |   |--- A.daily_resting_heart_rate >  61.5592
+|   |   |   |--- weights: [0.0914, 0.0862] class: 0
+|--- A.daily_sedentary_minutes >  1235.0000
+|   |--- B.daily_calories_sum <= 2246.2400
+|   |   |--- weights: [0.1398, 0.1443] class: 1
+|   |--- B.daily_calories_sum >  2246.2400
+|   |   |--- B.daily_resting_heart_rate <= 60.7312
+|   |   |   |--- weights: [0.0780, 1.1626] class: 1
+|   |   |--- B.daily_resting_heart_rate >  60.7312
+|   |   |   |--- weights: [0.0806, 0.0800] class: 0

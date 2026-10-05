@@ -1,0 +1,131 @@
+[
+  {
+    "target": "stress",
+    "method": "常规特征 CART",
+    "participants_answered": 0,
+    "participants_total": 16,
+    "positive": 0,
+    "negative": 0,
+    "zero_answered": 0,
+    "mean_excess_over_answered": null,
+    "mean_excess_over_all": 0.0,
+    "pooled_wins_ties_losses": [
+      0,
+      0,
+      0
+    ],
+    "in_claim_accuracy": null,
+    "pair_coverage": 0.0,
+    "macro_mae": 0.46426810502673255,
+    "macro_mse": 0.42121028931709126,
+    "no_comparison": 16
+  },
+  {
+    "target": "stress",
+    "method": "Agent",
+    "threshold": 0.5,
+    "delivery": "own_direction",
+    "cards_entered": 31,
+    "participants_answered": 13,
+    "positive": 9,
+    "negative": 3,
+    "mean_excess_over_answered": 0.0256,
+    "pooled_wins_ties_losses": [
+      498,
+      896,
+      312
+    ],
+    "in_claim_accuracy": 0.555,
+    "participants_total": 16,
+    "mean_excess_over_all": 0.020800000000000003,
+    "pair_coverage": 0.4388988937483921,
+    "zero_answered": 1,
+    "no_comparison": 3
+  },
+  {
+    "target": "mood",
+    "method": "常规特征 CART",
+    "participants_answered": 0,
+    "participants_total": 16,
+    "positive": 0,
+    "negative": 0,
+    "zero_answered": 0,
+    "mean_excess_over_answered": null,
+    "mean_excess_over_all": 0.0,
+    "pooled_wins_ties_losses": [
+      0,
+      0,
+      0
+    ],
+    "in_claim_accuracy": null,
+    "pair_coverage": 0.0,
+    "macro_mae": 0.415651209445319,
+    "macro_mse": 0.3084967696880056,
+    "no_comparison": 16
+  },
+  {
+    "target": "mood",
+    "method": "Agent",
+    "threshold": 0.5,
+    "delivery": "own_direction",
+    "cards_entered": 21,
+    "participants_answered": 13,
+    "positive": 8,
+    "negative": 4,
+    "mean_excess_over_answered": 0.0073,
+    "pooled_wins_ties_losses": [
+      235,
+      1101,
+      215
+    ],
+    "in_claim_accuracy": 0.506,
+    "participants_total": 16,
+    "mean_excess_over_all": 0.00593125,
+    "pair_coverage": 0.3990223822999743,
+    "zero_answered": 1,
+    "no_comparison": 3
+  },
+  {
+    "target": "readiness",
+    "method": "常规特征 CART",
+    "participants_answered": 0,
+    "participants_total": 16,
+    "positive": 0,
+    "negative": 0,
+    "zero_answered": 0,
+    "mean_excess_over_answered": null,
+    "mean_excess_over_all": 0.0,
+    "pooled_wins_ties_losses": [
+      0,
+      0,
+      0
+    ],
+    "in_claim_accuracy": null,
+    "pair_coverage": 0.0,
+    "macro_mae": 1.3462338425629023,
+    "macro_mse": 3.252563094140857,
+    "no_comparison": 16
+  },
+  {
+    "target": "readiness",
+    "method": "Agent",
+    "threshold": 0.5,
+    "delivery": "own_direction",
+    "cards_entered": 57,
+    "participants_answered": 15,
+    "positive": 10,
+    "negative": 5,
+    "mean_excess_over_answered": 0.0318,
+    "pooled_wins_ties_losses": [
+      773,
+      625,
+      503
+    ],
+    "in_claim_accuracy": 0.571,
+    "participants_total": 16,
+    "mean_excess_over_all": 0.029812500000000002,
+    "pair_coverage": 0.4890661178286596,
+    "zero_answered": 0,
+    "no_comparison": 1
+  }
+]

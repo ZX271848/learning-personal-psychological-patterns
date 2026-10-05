@@ -1,0 +1,62 @@
+{
+  "created_utc": "2026-10-04T02:47:13.287860+00:00",
+  "target": "stress",
+  "scale": "1 = highly stressed .. 5 = very relaxed",
+  "model": "one pooled CART regressor, original numeric labels, squared_error criterion",
+  "split": "per participant, sorted target-labelled days: floor(.6*n), floor(.8*n); same as Cohort",
+  "feature_design": "25 daily measurement summaries (9 existing daily fields; SD of observed hourly heart-rate means, daily min/max heart rate; 13 longest-source-date-sleep features). Add 25 missing flags, 8 calendar fields, 4 observed-hour coverage fields, and 25 personal z-scores: 87 columns total.",
+  "exclusions": "No history windows, learned feature definitions, interaction products, participant-ID columns, absolute dates, labels or questionnaire history. No raw hourly bins, sleep midpoint, episode count or agent-selected measurement code.",
+  "sleep": "Source dateOfSleep=D; longest positive timeInBed, tie latest start. Main sleep minutesAsleep/minutesAwake/timeInBed/efficiency, 7 stage minute fields, onset minutes relative to midnight on noon-to-noon axis, wake minutes from midnight. Absent events/stages are missing, not zero.",
+  "preprocess": "Pooled training median imputation (all-missing=0) with measurement missing flags. Personal mean/std fitted on own training days only for 25 measurement features, no normalization of calendar/coverage/missing flags. Missing z-score=0; zero SD uses scale 1; no personal training observations falls back to pooled median and scale 1.",
+  "weights": "Equal total weight per participant for training squared error and validation MSE.",
+  "grid": {
+    "max_depth": [
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    "min_samples_leaf": [
+      8,
+      16,
+      32
+    ],
+    "constant_mean_candidate": true
+  },
+  "selection": "Lowest macro validation MSE; tie fewer leaves, shallower depth, larger min leaf. No test-based selection.",
+  "seed": 1729,
+  "refit_after_validation": false,
+  "test_scoring": "Within-person pairs only; equal predictions abstain; equal true labels half correct; no post-hoc direction flip or delivery filter.",
+  "temporal_scope": "Retrospective same-source-date D only (including source-attributed prior-night sleep). No D-1..D-7 features. Full D may follow questionnaire response; not report-time forecasting.",
+  "comparison_limit": "Literature-informed compact feature bank chosen after prior project results, not a preregistered or exact paper reproduction. Different feature design, objective and delivery from agent; not a pairwise-loss-only ablation.",
+  "sklearn_version": "1.8.0",
+  "numpy_version": "2.5.3",
+  "cpu": {
+    "affinity_mask": 1,
+    "numerical_threads": 1
+  },
+  "model_api_calls": 0,
+  "source_hashes": {
+    "harness\\psych_agent\\tree_data.py": "af489992c99637d6161dee4d68f2c41991153473d0aca8db444d4bb356a9026a",
+    "harness\\psych_agent\\pmdata.py": "04fef8d3784d582ad7dbf9175f4396c0b6bc85e93ef5c185f3daf33dd0234836",
+    "harness\\psych_agent\\data.py": "b35c72f50c18b5b5677fdb5eac2474d2a779d6de9e7e2a18704566f42dae78e0",
+    "harness\\targets.py": "b870fefe2195a3001f105fd003ac40e8fe543758d7ef6061f69a48abdca6232b",
+    "data\\manifest.json": "0c10abcd7cbbc4de8a34ea0c440340518f8cfc0a461470a99d2c8f16efea5363",
+    "data\\outcomes\\wellness.jsonl": "f4502de7f30c5e6857c9cf368b6c5a273ba69911ec3b06cd595d2d5551d538db"
+  },
+  "script_sha256": "3b53dd8acd92a6b706328eecd63cc15d3fd976fe4d41b9b0f70258d23b2c3d3b",
+  "feature_mode": "conventional",
+  "heart_rate_sd": "Population SD across finite hourly heart-rate means, at least two hours required. This is variation across hours, NOT beat-to-beat HRV.",
+  "feature_references": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9329827/",
+      "use": "Precedent for fixed sleep/activity/heart-rate summaries and longest-night selection; not an exact reproduction of its chronic-stress task or feature set."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6550211/",
+      "use": "Precedent for per-subject z-normalization. Here references use only each participant training period."
+    }
+  ],
+  "conventional_encoder_sha256": "f807ec6479c0bd23e1090b764418496c9a0951ba522d7520d8db1e246535dbd3"
+}

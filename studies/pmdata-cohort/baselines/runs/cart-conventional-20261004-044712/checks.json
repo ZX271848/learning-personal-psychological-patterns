@@ -1,0 +1,10 @@
+{
+  "independent_participant_target_scores": 48,
+  "scorer_sha256": "7f56c03c9310f625ad182db28f6faf1ec7bca4b4285b00631ecc677423df15a3",
+  "feature_names_equal_across_targets": true,
+  "split_equal_to": [
+    "baselines\\runs\\cart-pooled-20261004-042152",
+    "baselines\\runs\\cart-raw-20261004-043859"
+  ],
+  "frozen_model_hashes_unchanged": true
+}

@@ -1,0 +1,11 @@
+Raw classifier: class 1 = A better. Final decision combines both input orders; see protocol.
+|--- A_minus_B.calendar_weekday_2 <= -0.5000
+|   |--- B.personal_z_daily_steps_sum <= 0.3140
+|   |   |--- weights: [0.5116, 0.6915] class: 1
+|   |--- B.personal_z_daily_steps_sum >  0.3140
+|   |   |--- weights: [0.1370, 0.7827] class: 1
+|--- A_minus_B.calendar_weekday_2 >  -0.5000
+|   |--- B.personal_z_daily_lightly_active_minutes <= -0.2620
+|   |   |--- weights: [2.2730, 3.1160] class: 1
+|   |--- B.personal_z_daily_lightly_active_minutes >  -0.2620
+|   |   |--- weights: [5.0784, 3.4098] class: 0

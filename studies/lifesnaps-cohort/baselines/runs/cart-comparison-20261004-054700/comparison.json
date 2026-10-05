@@ -1,0 +1,134 @@
+[
+  {
+    "target": "valence",
+    "method": "regression",
+    "participants_total": 33,
+    "participants_answered": 16,
+    "positive": 9,
+    "negative": 4,
+    "zero_answered": 3,
+    "no_comparison": 17,
+    "macro_in_claim_accuracy": 0.586331507034632,
+    "pooled_in_claim_accuracy": 0.5570776255707762,
+    "mean_excess_over_all": 0.017051449738615516,
+    "mean_excess_over_answered": 0.03516861508589449,
+    "pooled_wins_ties_losses": [
+      129,
+      230,
+      79
+    ],
+    "possible_pairs": 2182,
+    "pair_coverage": 0.20073327222731438,
+    "macro_pair_coverage": 0.2055863625382342
+  },
+  {
+    "target": "valence",
+    "method": "pairwise",
+    "participants_total": 33,
+    "participants_answered": 33,
+    "positive": 22,
+    "negative": 9,
+    "zero_answered": 2,
+    "no_comparison": 0,
+    "macro_in_claim_accuracy": 0.6105947082946924,
+    "pooled_in_claim_accuracy": 0.6178403755868545,
+    "mean_excess_over_all": 0.05105264115959302,
+    "mean_excess_over_answered": 0.05105264115959302,
+    "pooled_wins_ties_losses": [
+      398,
+      520,
+      147
+    ],
+    "possible_pairs": 2182,
+    "pair_coverage": 0.4880843263061412,
+    "macro_pair_coverage": 0.47381174480104965
+  },
+  {
+    "target": "valence",
+    "method": "agent",
+    "participants_total": 33,
+    "participants_answered": 17,
+    "positive": 14,
+    "negative": 2,
+    "zero_answered": 1,
+    "no_comparison": 16,
+    "macro_in_claim_accuracy": 0.6539084165804904,
+    "pooled_in_claim_accuracy": 0.6676056338028169,
+    "mean_excess_over_all": 0.04300908786202904,
+    "mean_excess_over_answered": 0.08348822937923284,
+    "pooled_wins_ties_losses": [
+      317,
+      314,
+      79
+    ],
+    "possible_pairs": 2182,
+    "pair_coverage": 0.32538955087076077,
+    "macro_pair_coverage": 0.2780223044928927
+  },
+  {
+    "target": "tiredness",
+    "method": "regression",
+    "participants_total": 33,
+    "participants_answered": 17,
+    "positive": 5,
+    "negative": 12,
+    "zero_answered": 0,
+    "no_comparison": 16,
+    "macro_in_claim_accuracy": 0.40217460055550974,
+    "pooled_in_claim_accuracy": 0.4088050314465409,
+    "mean_excess_over_all": -0.01821507369635712,
+    "mean_excess_over_answered": -0.03535867246939911,
+    "pooled_wins_ties_losses": [
+      42,
+      176,
+      100
+    ],
+    "possible_pairs": 2182,
+    "pair_coverage": 0.1457378551787351,
+    "macro_pair_coverage": 0.1486266407389402
+  },
+  {
+    "target": "tiredness",
+    "method": "pairwise",
+    "participants_total": 33,
+    "participants_answered": 30,
+    "positive": 15,
+    "negative": 13,
+    "zero_answered": 2,
+    "no_comparison": 3,
+    "macro_in_claim_accuracy": 0.5167825997382272,
+    "pooled_in_claim_accuracy": 0.5112697220135237,
+    "mean_excess_over_all": 0.008508994471561317,
+    "mean_excess_over_answered": 0.009359893918717447,
+    "pooled_wins_ties_losses": [
+      297,
+      767,
+      267
+    ],
+    "possible_pairs": 2182,
+    "pair_coverage": 0.6099908340971586,
+    "macro_pair_coverage": 0.5775076478285034
+  },
+  {
+    "target": "tiredness",
+    "method": "agent",
+    "participants_total": 33,
+    "participants_answered": 19,
+    "positive": 10,
+    "negative": 6,
+    "zero_answered": 3,
+    "no_comparison": 14,
+    "macro_in_claim_accuracy": 0.5063489259133868,
+    "pooled_in_claim_accuracy": 0.5154867256637168,
+    "mean_excess_over_all": 0.006005481941310818,
+    "mean_excess_over_answered": 0.010430573898066158,
+    "pooled_wins_ties_losses": [
+      142,
+      415,
+      121
+    ],
+    "possible_pairs": 2182,
+    "pair_coverage": 0.31072410632447295,
+    "macro_pair_coverage": 0.27251103521157
+  }
+]

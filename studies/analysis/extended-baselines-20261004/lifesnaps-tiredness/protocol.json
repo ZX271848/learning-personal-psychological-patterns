@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-10-04T19:54:42.706116+00:00",
+  "dataset": "lifesnaps",
+  "target": "tiredness",
+  "source": {
+    "source": "C:\\Users\\zimux\\Documents\\ChatGPT\\AGENT！\\psych-agent\\studies\\lifesnaps-cohort\\baselines\\runs\\cart-comparison-20261004-054700\\regression\\tiredness",
+    "source_pairwise": "C:\\Users\\zimux\\Documents\\ChatGPT\\AGENT！\\psych-agent\\studies\\lifesnaps-cohort\\baselines\\runs\\cart-comparison-20261004-054700\\pairwise\\tiredness",
+    "source_sha256": {
+      "protocol.json": "f12a9157d3e1f228871a658bcb98aafe71a086fcf305b0adaeb86a962d492061",
+      "split.json": "bf03782a9a1ebd617e1ffba4a721b9988a394fc78fd8b53c6361bf6ee7c1a0d2",
+      "frozen-model.json": "fcf8067844c1f2676b22960f759ed24a8d8e647645eccb69cc7505fd05aed0ab",
+      "evaluation.json": "5df021c10c9dd428274598c7efa4a9322181cb856a5ad34d50e6cd4031f0aa4c"
+    },
+    "feature_sha256": "76315ed5591ecf383e039d34c26dcee949b42b25da32bcc89b2d2a92d2301374",
+    "changed_harness_hashes": {
+      "harness/cohort_env.py": {
+        "old": "b75c9abbd84530b4c093ac6224d63d05f72279de7370dbc7756328511fe2fd0d",
+        "current": "442d820f125e314938145a094e31fa090728006814402a73aa786cc86a30f094"
+      }
+    },
+    "train_label_sha256": "9b1843a9afa4963acadfc1b3e80e5fd85b9cc6a3ae555a03d6c3008fda354f87",
+    "validation_label_sha256": "be268a4cb07b709c9e925677e7c968f52c1048a041aa5bc4de7a4d4326d35acd",
+    "train_matrix_sha256": "8bb63e93af5e34221c171762e10a8ca56f9bd5d8aba8a33dd1324a6495ba052f",
+    "validation_matrix_sha256": "80e66a5d918642232f1f9b2e147ffb3cb18228c018b67dc4f6c2b5f9cfdf0bdf",
+    "participants": 33,
+    "feature_count": 113,
+    "checks": {
+      "source_data_hashes_unchanged": true,
+      "split_reused_exactly": true,
+      "encoder_reused_exactly": true,
+      "train_encoder_refit_matches": true
+    }
+  },
+  "cpu": {
+    "affinity_mask": 1,
+    "numerical_threads": 1
+  },
+  "seed": 1729,
+  "protocol_sha256": "712a200fc30975038b869a7b513d0a7168d4365b35fbc90e0c4a2bc3a51996eb",
+  "code_sha256": {
+    "apfl.py": "cc507c6fc4e0daf49852feebff38dc479d1819d849082e528ff9e09ea0365d9e",
+    "models.py": "4c63befe7f613718e1b31dd347ea250b9c0b4b789a3af229b35883e24418c258",
+    "run.py": "b798d323cb9ee3a95a56f128d392286658c217512bf8281e282c6e7971274012",
+    "run_suite.py": "ffb7c179406a60c5fecc82e8a6ad91ec3455f492fd119de578bff6cbddc06fe0",
+    "test_models.py": "adbd0c1851e753441197f717642e1dd8f01ba16965950dee54d996407d2db2e9"
+  },
+  "numpy_version": "2.5.3",
+  "model_api_calls": 0,
+  "test_opened_after_all_six_models_frozen": true
+}

@@ -1,0 +1,2812 @@
+{
+  "selection": {
+    "configuration": {
+      "lambda_global": 1.0
+    },
+    "margin": null,
+    "validation": {
+      "macro_mse": 0.5484760196704263
+    }
+  },
+  "frozen_sha256": "6bffd3036afdfd91ea3d6de62772fdfd95abb9dda82d22fad9ed991812d57c59",
+  "test": {
+    "summary": {
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 18,
+      "negative": 12,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.5321761230711414,
+      "pooled_in_claim_accuracy": 0.5463133640552995,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.03227927746644323,
+      "pooled_wins_ties_losses": [
+        639,
+        1093,
+        438
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.5378364161570118,
+      "macro_mae": 0.6255309257699009
+    },
+    "per_participant": {
+      "621e2e8e67b776a24055b564": {
+        "days": 9,
+        "possible_pairs": 36,
+        "declared_pairs": 36,
+        "wins": 11,
+        "ties": 22,
+        "losses": 3,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.1111111111111111,
+        "in_claim_accuracy": 0.6111111111111112,
+        "mae": 0.4542724206186662,
+        "mse": 0.21595468638940962
+      },
+      "621e2ed667b776a24085d8d1": {
+        "days": 10,
+        "possible_pairs": 45,
+        "declared_pairs": 45,
+        "wins": 14,
+        "ties": 18,
+        "losses": 13,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.011111111111111112,
+        "in_claim_accuracy": 0.5111111111111111,
+        "mae": 0.8014223099151658,
+        "mse": 0.8184942209194965
+      },
+      "621e2f1b67b776a240b3d87c": {
+        "days": 10,
+        "possible_pairs": 45,
+        "declared_pairs": 45,
+        "wins": 1,
+        "ties": 29,
+        "losses": 15,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.15555555555555556,
+        "in_claim_accuracy": 0.34444444444444444,
+        "mae": 0.2993391984754038,
+        "mse": 0.24336510444617865
+      },
+      "621e2f3967b776a240c654db": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 78,
+        "wins": 10,
+        "ties": 55,
+        "losses": 13,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.019230769230769232,
+        "in_claim_accuracy": 0.4807692307692308,
+        "mae": 0.5777508155022745,
+        "mse": 0.4539228901191882
+      },
+      "621e2f7a67b776a240f14425": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 78,
+        "wins": 35,
+        "ties": 32,
+        "losses": 11,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.15384615384615385,
+        "in_claim_accuracy": 0.6538461538461539,
+        "mae": 0.6231814183502024,
+        "mse": 0.49036330447042814
+      },
+      "621e2f9167b776a240011ccb": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 78,
+        "wins": 47,
+        "ties": 22,
+        "losses": 9,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.24358974358974358,
+        "in_claim_accuracy": 0.7435897435897436,
+        "mae": 0.6438411063273884,
+        "mse": 0.5432344712516634
+      },
+      "621e2fb367b776a24015accd": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 78,
+        "wins": 23,
+        "ties": 48,
+        "losses": 7,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.10256410256410256,
+        "in_claim_accuracy": 0.6025641025641025,
+        "mae": 0.5638411203238571,
+        "mse": 0.3568528503369629
+      },
+      "621e2fce67b776a240279baa": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 78,
+        "wins": 33,
+        "ties": 27,
+        "losses": 18,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.09615384615384616,
+        "in_claim_accuracy": 0.5961538461538461,
+        "mae": 0.4705896850686217,
+        "mse": 0.4175641386107838
+      },
+      "621e2ff067b776a2403eb737": {
+        "days": 12,
+        "possible_pairs": 66,
+        "declared_pairs": 66,
+        "wins": 17,
+        "ties": 21,
+        "losses": 28,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.08333333333333333,
+        "in_claim_accuracy": 0.4166666666666667,
+        "mae": 0.6571968557159408,
+        "mse": 0.5749451807910113
+      },
+      "621e30c867b776a240d4aa6c": {
+        "days": 12,
+        "possible_pairs": 66,
+        "declared_pairs": 66,
+        "wins": 26,
+        "ties": 25,
+        "losses": 15,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.08333333333333333,
+        "in_claim_accuracy": 0.5833333333333334,
+        "mae": 0.6348288746772561,
+        "mse": 0.5391024508352795
+      },
+      "621e30e267b776a240e5bf90": {
+        "days": 11,
+        "possible_pairs": 55,
+        "declared_pairs": 51,
+        "wins": 13,
+        "ties": 19,
+        "losses": 19,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.05454545454545454,
+        "in_claim_accuracy": 0.4411764705882353,
+        "mae": 0.7095421684325889,
+        "mse": 0.6187509567555965
+      },
+      "621e30e467b776a240e817c7": {
+        "days": 9,
+        "possible_pairs": 36,
+        "declared_pairs": 36,
+        "wins": 19,
+        "ties": 12,
+        "losses": 5,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.19444444444444445,
+        "in_claim_accuracy": 0.6944444444444444,
+        "mae": 0.534085054755544,
+        "mse": 0.3720071463868571
+      },
+      "621e30f467b776a240f22944": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 78,
+        "wins": 15,
+        "ties": 48,
+        "losses": 15,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": 0.5,
+        "mae": 0.4343158964925479,
+        "mse": 0.21408931339788242
+      },
+      "621e310d67b776a24003096d": {
+        "days": 10,
+        "possible_pairs": 45,
+        "declared_pairs": 45,
+        "wins": 11,
+        "ties": 22,
+        "losses": 12,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.011111111111111112,
+        "in_claim_accuracy": 0.4888888888888889,
+        "mae": 1.0038135302849942,
+        "mse": 1.1877697923867312
+      },
+      "621e312a67b776a240164d59": {
+        "days": 10,
+        "possible_pairs": 45,
+        "declared_pairs": 45,
+        "wins": 16,
+        "ties": 24,
+        "losses": 5,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.12222222222222222,
+        "in_claim_accuracy": 0.6222222222222222,
+        "mae": 1.174143744761843,
+        "mse": 1.5517126074967262
+      },
+      "621e314867b776a24029ebf9": {
+        "days": 8,
+        "possible_pairs": 28,
+        "declared_pairs": 28,
+        "wins": 10,
+        "ties": 9,
+        "losses": 9,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.017857142857142856,
+        "in_claim_accuracy": 0.5178571428571429,
+        "mae": 0.6629422780933028,
+        "mse": 0.7059872050866209
+      },
+      "621e323667b776a240f19134": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 75,
+        "wins": 0,
+        "ties": 75,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": 0.5,
+        "mae": 0.8077916667801089,
+        "mse": 0.6606082366497993
+      },
+      "621e324e67b776a2400191cb": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 78,
+        "wins": 28,
+        "ties": 42,
+        "losses": 8,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.1282051282051282,
+        "in_claim_accuracy": 0.6282051282051282,
+        "mae": 0.5409621565448279,
+        "mse": 0.33347406374147337
+      },
+      "621e326767b776a24012e179": {
+        "days": 9,
+        "possible_pairs": 36,
+        "declared_pairs": 36,
+        "wins": 2,
+        "ties": 21,
+        "losses": 13,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.1527777777777778,
+        "in_claim_accuracy": 0.3472222222222222,
+        "mae": 0.789424968060913,
+        "mse": 0.6943178944415037
+      },
+      "621e329067b776a2402ffad2": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 78,
+        "wins": 3,
+        "ties": 66,
+        "losses": 9,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.038461538461538464,
+        "in_claim_accuracy": 0.46153846153846156,
+        "mae": 0.267301980650236,
+        "mse": 0.17707078838975004
+      },
+      "621e32af67b776a24045b4cf": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 78,
+        "wins": 34,
+        "ties": 23,
+        "losses": 21,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.08333333333333333,
+        "in_claim_accuracy": 0.5833333333333334,
+        "mae": 0.855053161358009,
+        "mse": 0.8887417346235525
+      },
+      "621e32d067b776a2405b7d54": {
+        "days": 10,
+        "possible_pairs": 45,
+        "declared_pairs": 42,
+        "wins": 10,
+        "ties": 18,
+        "losses": 14,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.044444444444444446,
+        "in_claim_accuracy": 0.4523809523809524,
+        "mae": 0.5507423002893189,
+        "mse": 0.3589245248604187
+      },
+      "621e331067b776a24085dd3f": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 76,
+        "wins": 37,
+        "ties": 26,
+        "losses": 13,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.15384615384615385,
+        "in_claim_accuracy": 0.6578947368421053,
+        "mae": 0.5316858658457358,
+        "mse": 0.4469636820269648
+      },
+      "621e335a67b776a240bb12ff": {
+        "days": 11,
+        "possible_pairs": 55,
+        "declared_pairs": 55,
+        "wins": 2,
+        "ties": 29,
+        "losses": 24,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.2,
+        "in_claim_accuracy": 0.3,
+        "mae": 0.5559850843865757,
+        "mse": 0.5187902565008948
+      },
+      "621e337667b776a240ce78ab": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 78,
+        "wins": 21,
+        "ties": 31,
+        "losses": 26,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.03205128205128205,
+        "in_claim_accuracy": 0.46794871794871795,
+        "mae": 0.5808611529894574,
+        "mse": 0.4464669692229426
+      },
+      "621e33b067b776a240f39e56": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 78,
+        "wins": 15,
+        "ties": 56,
+        "losses": 7,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.05128205128205128,
+        "in_claim_accuracy": 0.5512820512820513,
+        "mae": 0.6230107912764195,
+        "mse": 0.43577685557984885
+      },
+      "621e33cf67b776a240087de9": {
+        "days": 12,
+        "possible_pairs": 66,
+        "declared_pairs": 66,
+        "wins": 22,
+        "ties": 19,
+        "losses": 25,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.022727272727272728,
+        "in_claim_accuracy": 0.4772727272727273,
+        "mae": 0.8077903962880749,
+        "mse": 0.8478460724734364
+      },
+      "621e340467b776a2402d7982": {
+        "days": 8,
+        "possible_pairs": 28,
+        "declared_pairs": 28,
+        "wins": 7,
+        "ties": 9,
+        "losses": 12,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.08928571428571429,
+        "in_claim_accuracy": 0.4107142857142857,
+        "mae": 0.6426952450663233,
+        "mse": 0.5269952591165377
+      },
+      "621e34ff67b776a240e446d6": {
+        "days": 11,
+        "possible_pairs": 55,
+        "declared_pairs": 55,
+        "wins": 18,
+        "ties": 31,
+        "losses": 6,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.10909090909090909,
+        "in_claim_accuracy": 0.6090909090909091,
+        "mae": 0.4347083518114637,
+        "mse": 0.20376320734852305
+      },
+      "621e351a67b776a240f6204b": {
+        "days": 12,
+        "possible_pairs": 66,
+        "declared_pairs": 66,
+        "wins": 0,
+        "ties": 66,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": 0.5,
+        "mae": 0.6877135218229636,
+        "mse": 0.4842644856777442
+      },
+      "621e362467b776a2404ad513": {
+        "days": 17,
+        "possible_pairs": 136,
+        "declared_pairs": 136,
+        "wins": 37,
+        "ties": 72,
+        "losses": 27,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.03676470588235294,
+        "in_claim_accuracy": 0.5367647058823529,
+        "mae": 0.44245677672455097,
+        "mse": 0.28360938912807865
+      },
+      "621e366567b776a24076a727": {
+        "days": 13,
+        "possible_pairs": 78,
+        "declared_pairs": 78,
+        "wins": 28,
+        "ties": 32,
+        "losses": 18,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0641025641025641,
+        "in_claim_accuracy": 0.5641025641025641,
+        "mae": 0.6214004466672354,
+        "mse": 0.5790067457726868
+      },
+      "621e36f967b776a240e5e7c9": {
+        "days": 17,
+        "possible_pairs": 136,
+        "declared_pairs": 136,
+        "wins": 74,
+        "ties": 44,
+        "losses": 18,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.20588235294117646,
+        "in_claim_accuracy": 0.7058823529411765,
+        "mae": 0.6578302060489161,
+        "mse": 0.5578652479464212
+      }
+    }
+  },
+  "test_predictions": [
+    {
+      "id": "621e2e8e67b776a24055b564:2021-07-14:valence",
+      "participant": "621e2e8e67b776a24055b564",
+      "label": 2,
+      "prediction": 2.602086061887101
+    },
+    {
+      "id": "621e2e8e67b776a24055b564:2021-07-15:valence",
+      "participant": "621e2e8e67b776a24055b564",
+      "label": 2,
+      "prediction": 2.519537916383393
+    },
+    {
+      "id": "621e2e8e67b776a24055b564:2021-07-18:valence",
+      "participant": "621e2e8e67b776a24055b564",
+      "label": 2,
+      "prediction": 2.524084974021547
+    },
+    {
+      "id": "621e2e8e67b776a24055b564:2021-07-19:valence",
+      "participant": "621e2e8e67b776a24055b564",
+      "label": 2,
+      "prediction": 2.451794322663811
+    },
+    {
+      "id": "621e2e8e67b776a24055b564:2021-07-20:valence",
+      "participant": "621e2e8e67b776a24055b564",
+      "label": 2,
+      "prediction": 2.2922849455856054
+    },
+    {
+      "id": "621e2e8e67b776a24055b564:2021-07-21:valence",
+      "participant": "621e2e8e67b776a24055b564",
+      "label": 3,
+      "prediction": 2.464750061470932
+    },
+    {
+      "id": "621e2e8e67b776a24055b564:2021-07-22:valence",
+      "participant": "621e2e8e67b776a24055b564",
+      "label": 2,
+      "prediction": 2.381605257830102
+    },
+    {
+      "id": "621e2e8e67b776a24055b564:2021-07-23:valence",
+      "participant": "621e2e8e67b776a24055b564",
+      "label": 2,
+      "prediction": 2.458815941288787
+    },
+    {
+      "id": "621e2e8e67b776a24055b564:2021-07-24:valence",
+      "participant": "621e2e8e67b776a24055b564",
+      "label": 3,
+      "prediction": 2.677007572621419
+    },
+    {
+      "id": "621e2ed667b776a24085d8d1:2021-07-15:valence",
+      "participant": "621e2ed667b776a24085d8d1",
+      "label": 2,
+      "prediction": 2.4248328214240606
+    },
+    {
+      "id": "621e2ed667b776a24085d8d1:2021-07-16:valence",
+      "participant": "621e2ed667b776a24085d8d1",
+      "label": 3,
+      "prediction": 2.3486183709004984
+    },
+    {
+      "id": "621e2ed667b776a24085d8d1:2021-07-18:valence",
+      "participant": "621e2ed667b776a24085d8d1",
+      "label": 3,
+      "prediction": 2.5905592925629435
+    },
+    {
+      "id": "621e2ed667b776a24085d8d1:2021-07-19:valence",
+      "participant": "621e2ed667b776a24085d8d1",
+      "label": 3,
+      "prediction": 2.48193748878086
+    },
+    {
+      "id": "621e2ed667b776a24085d8d1:2021-07-20:valence",
+      "participant": "621e2ed667b776a24085d8d1",
+      "label": 3,
+      "prediction": 2.2998979947297227
+    },
+    {
+      "id": "621e2ed667b776a24085d8d1:2021-07-21:valence",
+      "participant": "621e2ed667b776a24085d8d1",
+      "label": 1,
+      "prediction": 2.5160685958914453
+    },
+    {
+      "id": "621e2ed667b776a24085d8d1:2021-07-22:valence",
+      "participant": "621e2ed667b776a24085d8d1",
+      "label": 3,
+      "prediction": 2.361651591737755
+    },
+    {
+      "id": "621e2ed667b776a24085d8d1:2021-07-23:valence",
+      "participant": "621e2ed667b776a24085d8d1",
+      "label": 1,
+      "prediction": 2.3157381168220432
+    },
+    {
+      "id": "621e2ed667b776a24085d8d1:2021-07-25:valence",
+      "participant": "621e2ed667b776a24085d8d1",
+      "label": 3,
+      "prediction": 2.5915454683834542
+    },
+    {
+      "id": "621e2ed667b776a24085d8d1:2021-07-26:valence",
+      "participant": "621e2ed667b776a24085d8d1",
+      "label": 1,
+      "prediction": 2.4317937721093448
+    },
+    {
+      "id": "621e2f1b67b776a240b3d87c:2022-01-06:valence",
+      "participant": "621e2f1b67b776a240b3d87c",
+      "label": 2,
+      "prediction": 1.8480634183407882
+    },
+    {
+      "id": "621e2f1b67b776a240b3d87c:2022-01-07:valence",
+      "participant": "621e2f1b67b776a240b3d87c",
+      "label": 2,
+      "prediction": 1.9763310939717382
+    },
+    {
+      "id": "621e2f1b67b776a240b3d87c:2022-01-08:valence",
+      "participant": "621e2f1b67b776a240b3d87c",
+      "label": 2,
+      "prediction": 2.064669114322469
+    },
+    {
+      "id": "621e2f1b67b776a240b3d87c:2022-01-10:valence",
+      "participant": "621e2f1b67b776a240b3d87c",
+      "label": 2,
+      "prediction": 1.8272652323883094
+    },
+    {
+      "id": "621e2f1b67b776a240b3d87c:2022-01-11:valence",
+      "participant": "621e2f1b67b776a240b3d87c",
+      "label": 2,
+      "prediction": 1.8134762688640167
+    },
+    {
+      "id": "621e2f1b67b776a240b3d87c:2022-01-12:valence",
+      "participant": "621e2f1b67b776a240b3d87c",
+      "label": 2,
+      "prediction": 1.8691593443029249
+    },
+    {
+      "id": "621e2f1b67b776a240b3d87c:2022-01-13:valence",
+      "participant": "621e2f1b67b776a240b3d87c",
+      "label": 1,
+      "prediction": 2.029976566721243
+    },
+    {
+      "id": "621e2f1b67b776a240b3d87c:2022-01-14:valence",
+      "participant": "621e2f1b67b776a240b3d87c",
+      "label": 2,
+      "prediction": 1.9079551738814116
+    },
+    {
+      "id": "621e2f1b67b776a240b3d87c:2022-01-15:valence",
+      "participant": "621e2f1b67b776a240b3d87c",
+      "label": 1,
+      "prediction": 2.1199597273227466
+    },
+    {
+      "id": "621e2f1b67b776a240b3d87c:2022-01-16:valence",
+      "participant": "621e2f1b67b776a240b3d87c",
+      "label": 2,
+      "prediction": 1.9789628918632316
+    },
+    {
+      "id": "621e2f3967b776a240c654db:2021-07-13:valence",
+      "participant": "621e2f3967b776a240c654db",
+      "label": 3,
+      "prediction": 2.470346859029602
+    },
+    {
+      "id": "621e2f3967b776a240c654db:2021-07-14:valence",
+      "participant": "621e2f3967b776a240c654db",
+      "label": 3,
+      "prediction": 2.698946902288315
+    },
+    {
+      "id": "621e2f3967b776a240c654db:2021-07-15:valence",
+      "participant": "621e2f3967b776a240c654db",
+      "label": 3,
+      "prediction": 2.2963276584917782
+    },
+    {
+      "id": "621e2f3967b776a240c654db:2021-07-16:valence",
+      "participant": "621e2f3967b776a240c654db",
+      "label": 3,
+      "prediction": 2.56656276166829
+    },
+    {
+      "id": "621e2f3967b776a240c654db:2021-07-17:valence",
+      "participant": "621e2f3967b776a240c654db",
+      "label": 3,
+      "prediction": 2.332688043073205
+    },
+    {
+      "id": "621e2f3967b776a240c654db:2021-07-18:valence",
+      "participant": "621e2f3967b776a240c654db",
+      "label": 3,
+      "prediction": 2.5180095034173617
+    },
+    {
+      "id": "621e2f3967b776a240c654db:2021-07-19:valence",
+      "participant": "621e2f3967b776a240c654db",
+      "label": 3,
+      "prediction": 2.4784367004673036
+    },
+    {
+      "id": "621e2f3967b776a240c654db:2021-07-20:valence",
+      "participant": "621e2f3967b776a240c654db",
+      "label": 3,
+      "prediction": 2.587973996683548
+    },
+    {
+      "id": "621e2f3967b776a240c654db:2021-07-21:valence",
+      "participant": "621e2f3967b776a240c654db",
+      "label": 2,
+      "prediction": 2.345670642769856
+    },
+    {
+      "id": "621e2f3967b776a240c654db:2021-07-22:valence",
+      "participant": "621e2f3967b776a240c654db",
+      "label": 3,
+      "prediction": 2.4706881206693914
+    },
+    {
+      "id": "621e2f3967b776a240c654db:2021-07-23:valence",
+      "participant": "621e2f3967b776a240c654db",
+      "label": 1,
+      "prediction": 2.6837712358879178
+    },
+    {
+      "id": "621e2f3967b776a240c654db:2021-07-24:valence",
+      "participant": "621e2f3967b776a240c654db",
+      "label": 3,
+      "prediction": 2.757293556696407
+    },
+    {
+      "id": "621e2f3967b776a240c654db:2021-07-25:valence",
+      "participant": "621e2f3967b776a240c654db",
+      "label": 3,
+      "prediction": 2.341407174643003
+    },
+    {
+      "id": "621e2f7a67b776a240f14425:2021-07-13:valence",
+      "participant": "621e2f7a67b776a240f14425",
+      "label": 1,
+      "prediction": 2.3274327128748338
+    },
+    {
+      "id": "621e2f7a67b776a240f14425:2021-07-14:valence",
+      "participant": "621e2f7a67b776a240f14425",
+      "label": 3,
+      "prediction": 2.323599626226938
+    },
+    {
+      "id": "621e2f7a67b776a240f14425:2021-07-15:valence",
+      "participant": "621e2f7a67b776a240f14425",
+      "label": 1,
+      "prediction": 2.2883343369975195
+    },
+    {
+      "id": "621e2f7a67b776a240f14425:2021-07-17:valence",
+      "participant": "621e2f7a67b776a240f14425",
+      "label": 3,
+      "prediction": 2.475740943622802
+    },
+    {
+      "id": "621e2f7a67b776a240f14425:2021-07-18:valence",
+      "participant": "621e2f7a67b776a240f14425",
+      "label": 3,
+      "prediction": 2.4503158258184405
+    },
+    {
+      "id": "621e2f7a67b776a240f14425:2021-07-19:valence",
+      "participant": "621e2f7a67b776a240f14425",
+      "label": 3,
+      "prediction": 2.509330862967031
+    },
+    {
+      "id": "621e2f7a67b776a240f14425:2021-07-20:valence",
+      "participant": "621e2f7a67b776a240f14425",
+      "label": 3,
+      "prediction": 2.4169150140096964
+    },
+    {
+      "id": "621e2f7a67b776a240f14425:2021-07-21:valence",
+      "participant": "621e2f7a67b776a240f14425",
+      "label": 3,
+      "prediction": 2.343174310762145
+    },
+    {
+      "id": "621e2f7a67b776a240f14425:2021-07-22:valence",
+      "participant": "621e2f7a67b776a240f14425",
+      "label": 2,
+      "prediction": 2.2974060063525354
+    },
+    {
+      "id": "621e2f7a67b776a240f14425:2021-07-23:valence",
+      "participant": "621e2f7a67b776a240f14425",
+      "label": 2,
+      "prediction": 2.1894337704382076
+    },
+    {
+      "id": "621e2f7a67b776a240f14425:2021-07-24:valence",
+      "participant": "621e2f7a67b776a240f14425",
+      "label": 3,
+      "prediction": 2.4151482251951166
+    },
+    {
+      "id": "621e2f7a67b776a240f14425:2021-07-25:valence",
+      "participant": "621e2f7a67b776a240f14425",
+      "label": 3,
+      "prediction": 2.5812003512024897
+    },
+    {
+      "id": "621e2f7a67b776a240f14425:2021-07-26:valence",
+      "participant": "621e2f7a67b776a240f14425",
+      "label": 2,
+      "prediction": 2.514176771694193
+    },
+    {
+      "id": "621e2f9167b776a240011ccb:2022-01-05:valence",
+      "participant": "621e2f9167b776a240011ccb",
+      "label": 2,
+      "prediction": 1.8335867884196928
+    },
+    {
+      "id": "621e2f9167b776a240011ccb:2022-01-06:valence",
+      "participant": "621e2f9167b776a240011ccb",
+      "label": 3,
+      "prediction": 2.0087450430079974
+    },
+    {
+      "id": "621e2f9167b776a240011ccb:2022-01-07:valence",
+      "participant": "621e2f9167b776a240011ccb",
+      "label": 3,
+      "prediction": 2.1736101499929847
+    },
+    {
+      "id": "621e2f9167b776a240011ccb:2022-01-08:valence",
+      "participant": "621e2f9167b776a240011ccb",
+      "label": 3,
+      "prediction": 2.222265283831884
+    },
+    {
+      "id": "621e2f9167b776a240011ccb:2022-01-09:valence",
+      "participant": "621e2f9167b776a240011ccb",
+      "label": 3,
+      "prediction": 2.237591541180638
+    },
+    {
+      "id": "621e2f9167b776a240011ccb:2022-01-10:valence",
+      "participant": "621e2f9167b776a240011ccb",
+      "label": 2,
+      "prediction": 1.9752684117758952
+    },
+    {
+      "id": "621e2f9167b776a240011ccb:2022-01-11:valence",
+      "participant": "621e2f9167b776a240011ccb",
+      "label": 2,
+      "prediction": 2.190017458736768
+    },
+    {
+      "id": "621e2f9167b776a240011ccb:2022-01-12:valence",
+      "participant": "621e2f9167b776a240011ccb",
+      "label": 1,
+      "prediction": 2.1510693644695555
+    },
+    {
+      "id": "621e2f9167b776a240011ccb:2022-01-13:valence",
+      "participant": "621e2f9167b776a240011ccb",
+      "label": 1,
+      "prediction": 1.6708128965099769
+    },
+    {
+      "id": "621e2f9167b776a240011ccb:2022-01-14:valence",
+      "participant": "621e2f9167b776a240011ccb",
+      "label": 1,
+      "prediction": 1.9646782146129302
+    },
+    {
+      "id": "621e2f9167b776a240011ccb:2022-01-15:valence",
+      "participant": "621e2f9167b776a240011ccb",
+      "label": 2,
+      "prediction": 2.1897380672739195
+    },
+    {
+      "id": "621e2f9167b776a240011ccb:2022-01-16:valence",
+      "participant": "621e2f9167b776a240011ccb",
+      "label": 1,
+      "prediction": 1.694217799849178
+    },
+    {
+      "id": "621e2f9167b776a240011ccb:2022-01-17:valence",
+      "participant": "621e2f9167b776a240011ccb",
+      "label": 1,
+      "prediction": 1.9604677990128134
+    },
+    {
+      "id": "621e2fb367b776a24015accd:2021-07-14:valence",
+      "participant": "621e2fb367b776a24015accd",
+      "label": 2,
+      "prediction": 2.3118083688199382
+    },
+    {
+      "id": "621e2fb367b776a24015accd:2021-07-15:valence",
+      "participant": "621e2fb367b776a24015accd",
+      "label": 3,
+      "prediction": 2.4259096442279473
+    },
+    {
+      "id": "621e2fb367b776a24015accd:2021-07-16:valence",
+      "participant": "621e2fb367b776a24015accd",
+      "label": 3,
+      "prediction": 2.2831978518290237
+    },
+    {
+      "id": "621e2fb367b776a24015accd:2021-07-17:valence",
+      "participant": "621e2fb367b776a24015accd",
+      "label": 3,
+      "prediction": 2.397434197631296
+    },
+    {
+      "id": "621e2fb367b776a24015accd:2021-07-18:valence",
+      "participant": "621e2fb367b776a24015accd",
+      "label": 3,
+      "prediction": 2.488220592134443
+    },
+    {
+      "id": "621e2fb367b776a24015accd:2021-07-19:valence",
+      "participant": "621e2fb367b776a24015accd",
+      "label": 3,
+      "prediction": 2.2271890457695744
+    },
+    {
+      "id": "621e2fb367b776a24015accd:2021-07-20:valence",
+      "participant": "621e2fb367b776a24015accd",
+      "label": 2,
+      "prediction": 2.234182347432998
+    },
+    {
+      "id": "621e2fb367b776a24015accd:2021-07-21:valence",
+      "participant": "621e2fb367b776a24015accd",
+      "label": 3,
+      "prediction": 2.1135060713019005
+    },
+    {
+      "id": "621e2fb367b776a24015accd:2021-07-22:valence",
+      "participant": "621e2fb367b776a24015accd",
+      "label": 3,
+      "prediction": 2.3586801092142857
+    },
+    {
+      "id": "621e2fb367b776a24015accd:2021-07-23:valence",
+      "participant": "621e2fb367b776a24015accd",
+      "label": 3,
+      "prediction": 2.30430413083871
+    },
+    {
+      "id": "621e2fb367b776a24015accd:2021-07-24:valence",
+      "participant": "621e2fb367b776a24015accd",
+      "label": 3,
+      "prediction": 2.4296561982527525
+    },
+    {
+      "id": "621e2fb367b776a24015accd:2021-07-25:valence",
+      "participant": "621e2fb367b776a24015accd",
+      "label": 3,
+      "prediction": 2.387530187133914
+    },
+    {
+      "id": "621e2fb367b776a24015accd:2021-07-26:valence",
+      "participant": "621e2fb367b776a24015accd",
+      "label": 2,
+      "prediction": 2.199571876291054
+    },
+    {
+      "id": "621e2fce67b776a240279baa:2021-07-12:valence",
+      "participant": "621e2fce67b776a240279baa",
+      "label": 1,
+      "prediction": 2.152780853793749
+    },
+    {
+      "id": "621e2fce67b776a240279baa:2021-07-13:valence",
+      "participant": "621e2fce67b776a240279baa",
+      "label": 1,
+      "prediction": 2.126111194842272
+    },
+    {
+      "id": "621e2fce67b776a240279baa:2021-07-14:valence",
+      "participant": "621e2fce67b776a240279baa",
+      "label": 2,
+      "prediction": 2.0718155854795586
+    },
+    {
+      "id": "621e2fce67b776a240279baa:2021-07-15:valence",
+      "participant": "621e2fce67b776a240279baa",
+      "label": 2,
+      "prediction": 2.1840260881869296
+    },
+    {
+      "id": "621e2fce67b776a240279baa:2021-07-16:valence",
+      "participant": "621e2fce67b776a240279baa",
+      "label": 2,
+      "prediction": 2.1207256082957957
+    },
+    {
+      "id": "621e2fce67b776a240279baa:2021-07-17:valence",
+      "participant": "621e2fce67b776a240279baa",
+      "label": 3,
+      "prediction": 2.312624441017568
+    },
+    {
+      "id": "621e2fce67b776a240279baa:2021-07-18:valence",
+      "participant": "621e2fce67b776a240279baa",
+      "label": 1,
+      "prediction": 2.1632339408888055
+    },
+    {
+      "id": "621e2fce67b776a240279baa:2021-07-19:valence",
+      "participant": "621e2fce67b776a240279baa",
+      "label": 2,
+      "prediction": 2.0514771826405895
+    },
+    {
+      "id": "621e2fce67b776a240279baa:2021-07-20:valence",
+      "participant": "621e2fce67b776a240279baa",
+      "label": 2,
+      "prediction": 2.043393738154568
+    },
+    {
+      "id": "621e2fce67b776a240279baa:2021-07-21:valence",
+      "participant": "621e2fce67b776a240279baa",
+      "label": 2,
+      "prediction": 2.1260412506978614
+    },
+    {
+      "id": "621e2fce67b776a240279baa:2021-07-23:valence",
+      "participant": "621e2fce67b776a240279baa",
+      "label": 2,
+      "prediction": 2.0261691666395736
+    },
+    {
+      "id": "621e2fce67b776a240279baa:2021-07-24:valence",
+      "participant": "621e2fce67b776a240279baa",
+      "label": 3,
+      "prediction": 2.3228329066546736
+    },
+    {
+      "id": "621e2fce67b776a240279baa:2021-07-25:valence",
+      "participant": "621e2fce67b776a240279baa",
+      "label": 3,
+      "prediction": 2.31265135605538
+    },
+    {
+      "id": "621e2ff067b776a2403eb737:2022-01-03:valence",
+      "participant": "621e2ff067b776a2403eb737",
+      "label": 3,
+      "prediction": 2.2010485917495424
+    },
+    {
+      "id": "621e2ff067b776a2403eb737:2022-01-04:valence",
+      "participant": "621e2ff067b776a2403eb737",
+      "label": 3,
+      "prediction": 2.143747065845562
+    },
+    {
+      "id": "621e2ff067b776a2403eb737:2022-01-05:valence",
+      "participant": "621e2ff067b776a2403eb737",
+      "label": 1,
+      "prediction": 2.2012868938381227
+    },
+    {
+      "id": "621e2ff067b776a2403eb737:2022-01-06:valence",
+      "participant": "621e2ff067b776a2403eb737",
+      "label": 3,
+      "prediction": 2.2567983755897494
+    },
+    {
+      "id": "621e2ff067b776a2403eb737:2022-01-07:valence",
+      "participant": "621e2ff067b776a2403eb737",
+      "label": 3,
+      "prediction": 2.2280077354327745
+    },
+    {
+      "id": "621e2ff067b776a2403eb737:2022-01-09:valence",
+      "participant": "621e2ff067b776a2403eb737",
+      "label": 3,
+      "prediction": 2.4735488660009066
+    },
+    {
+      "id": "621e2ff067b776a2403eb737:2022-01-10:valence",
+      "participant": "621e2ff067b776a2403eb737",
+      "label": 2,
+      "prediction": 2.3773016996473326
+    },
+    {
+      "id": "621e2ff067b776a2403eb737:2022-01-11:valence",
+      "participant": "621e2ff067b776a2403eb737",
+      "label": 2,
+      "prediction": 2.2024449040147562
+    },
+    {
+      "id": "621e2ff067b776a2403eb737:2022-01-12:valence",
+      "participant": "621e2ff067b776a2403eb737",
+      "label": 2,
+      "prediction": 2.4271223324867495
+    },
+    {
+      "id": "621e2ff067b776a2403eb737:2022-01-13:valence",
+      "participant": "621e2ff067b776a2403eb737",
+      "label": 2,
+      "prediction": 2.282372809226132
+    },
+    {
+      "id": "621e2ff067b776a2403eb737:2022-01-14:valence",
+      "participant": "621e2ff067b776a2403eb737",
+      "label": 2,
+      "prediction": 2.228804668796043
+    },
+    {
+      "id": "621e2ff067b776a2403eb737:2022-01-15:valence",
+      "participant": "621e2ff067b776a2403eb737",
+      "label": 1,
+      "prediction": 2.470179595200689
+    },
+    {
+      "id": "621e30c867b776a240d4aa6c:2021-07-15:valence",
+      "participant": "621e30c867b776a240d4aa6c",
+      "label": 2,
+      "prediction": 2.541087006240011
+    },
+    {
+      "id": "621e30c867b776a240d4aa6c:2021-07-16:valence",
+      "participant": "621e30c867b776a240d4aa6c",
+      "label": 3,
+      "prediction": 2.5392451602589947
+    },
+    {
+      "id": "621e30c867b776a240d4aa6c:2021-07-17:valence",
+      "participant": "621e30c867b776a240d4aa6c",
+      "label": 3,
+      "prediction": 2.5340698030956768
+    },
+    {
+      "id": "621e30c867b776a240d4aa6c:2021-07-18:valence",
+      "participant": "621e30c867b776a240d4aa6c",
+      "label": 3,
+      "prediction": 2.347671185769179
+    },
+    {
+      "id": "621e30c867b776a240d4aa6c:2021-07-19:valence",
+      "participant": "621e30c867b776a240d4aa6c",
+      "label": 2,
+      "prediction": 2.292022705129938
+    },
+    {
+      "id": "621e30c867b776a240d4aa6c:2021-07-20:valence",
+      "participant": "621e30c867b776a240d4aa6c",
+      "label": 3,
+      "prediction": 2.5831327484208506
+    },
+    {
+      "id": "621e30c867b776a240d4aa6c:2021-07-21:valence",
+      "participant": "621e30c867b776a240d4aa6c",
+      "label": 3,
+      "prediction": 2.5180051906126293
+    },
+    {
+      "id": "621e30c867b776a240d4aa6c:2021-07-22:valence",
+      "participant": "621e30c867b776a240d4aa6c",
+      "label": 1,
+      "prediction": 2.5382925292692398
+    },
+    {
+      "id": "621e30c867b776a240d4aa6c:2021-07-23:valence",
+      "participant": "621e30c867b776a240d4aa6c",
+      "label": 1,
+      "prediction": 2.33089554662708
+    },
+    {
+      "id": "621e30c867b776a240d4aa6c:2021-07-24:valence",
+      "participant": "621e30c867b776a240d4aa6c",
+      "label": 3,
+      "prediction": 2.491451807246932
+    },
+    {
+      "id": "621e30c867b776a240d4aa6c:2021-07-25:valence",
+      "participant": "621e30c867b776a240d4aa6c",
+      "label": 2,
+      "prediction": 2.431570370505797
+    },
+    {
+      "id": "621e30c867b776a240d4aa6c:2021-07-26:valence",
+      "participant": "621e30c867b776a240d4aa6c",
+      "label": 3,
+      "prediction": 2.5023457662407296
+    },
+    {
+      "id": "621e30e267b776a240e5bf90:2022-01-06:valence",
+      "participant": "621e30e267b776a240e5bf90",
+      "label": 3,
+      "prediction": 2.3001522237423195
+    },
+    {
+      "id": "621e30e267b776a240e5bf90:2022-01-07:valence",
+      "participant": "621e30e267b776a240e5bf90",
+      "label": 3,
+      "prediction": 2.2622115371006735
+    },
+    {
+      "id": "621e30e267b776a240e5bf90:2022-01-08:valence",
+      "participant": "621e30e267b776a240e5bf90",
+      "label": 3,
+      "prediction": 2.417966026700542
+    },
+    {
+      "id": "621e30e267b776a240e5bf90:2022-01-09:valence",
+      "participant": "621e30e267b776a240e5bf90",
+      "label": 3,
+      "prediction": 2.3904828303040073
+    },
+    {
+      "id": "621e30e267b776a240e5bf90:2022-01-10:valence",
+      "participant": "621e30e267b776a240e5bf90",
+      "label": 3,
+      "prediction": 2.263346746943631
+    },
+    {
+      "id": "621e30e267b776a240e5bf90:2022-01-11:valence",
+      "participant": "621e30e267b776a240e5bf90",
+      "label": 3,
+      "prediction": 2.203826149059994
+    },
+    {
+      "id": "621e30e267b776a240e5bf90:2022-01-12:valence",
+      "participant": "621e30e267b776a240e5bf90",
+      "label": 1,
+      "prediction": 2.272136748762103
+    },
+    {
+      "id": "621e30e267b776a240e5bf90:2022-01-13:valence",
+      "participant": "621e30e267b776a240e5bf90",
+      "label": 2,
+      "prediction": 2.3001522237423195
+    },
+    {
+      "id": "621e30e267b776a240e5bf90:2022-01-14:valence",
+      "participant": "621e30e267b776a240e5bf90",
+      "label": 2,
+      "prediction": 2.2622115371006735
+    },
+    {
+      "id": "621e30e267b776a240e5bf90:2022-01-15:valence",
+      "participant": "621e30e267b776a240e5bf90",
+      "label": 2,
+      "prediction": 2.417966026700542
+    },
+    {
+      "id": "621e30e267b776a240e5bf90:2022-01-16:valence",
+      "participant": "621e30e267b776a240e5bf90",
+      "label": 1,
+      "prediction": 2.3904828303040073
+    },
+    {
+      "id": "621e30e467b776a240e817c7:2021-07-06:valence",
+      "participant": "621e30e467b776a240e817c7",
+      "label": 3,
+      "prediction": 2.187822636321323
+    },
+    {
+      "id": "621e30e467b776a240e817c7:2021-07-12:valence",
+      "participant": "621e30e467b776a240e817c7",
+      "label": 2,
+      "prediction": 2.230394126075501
+    },
+    {
+      "id": "621e30e467b776a240e817c7:2021-07-13:valence",
+      "participant": "621e30e467b776a240e817c7",
+      "label": 1,
+      "prediction": 2.153458216551946
+    },
+    {
+      "id": "621e30e467b776a240e817c7:2021-07-14:valence",
+      "participant": "621e30e467b776a240e817c7",
+      "label": 3,
+      "prediction": 2.2842635782710263
+    },
+    {
+      "id": "621e30e467b776a240e817c7:2021-07-15:valence",
+      "participant": "621e30e467b776a240e817c7",
+      "label": 2,
+      "prediction": 2.3374310703239267
+    },
+    {
+      "id": "621e30e467b776a240e817c7:2021-07-17:valence",
+      "participant": "621e30e467b776a240e817c7",
+      "label": 3,
+      "prediction": 2.5373845003407016
+    },
+    {
+      "id": "621e30e467b776a240e817c7:2021-07-22:valence",
+      "participant": "621e30e467b776a240e817c7",
+      "label": 2,
+      "prediction": 2.26719960287419
+    },
+    {
+      "id": "621e30e467b776a240e817c7:2021-07-23:valence",
+      "participant": "621e30e467b776a240e817c7",
+      "label": 2,
+      "prediction": 2.2545809863446156
+    },
+    {
+      "id": "621e30e467b776a240e817c7:2021-07-25:valence",
+      "participant": "621e30e467b776a240e817c7",
+      "label": 3,
+      "prediction": 2.426827794437232
+    },
+    {
+      "id": "621e30f467b776a240f22944:2022-01-04:valence",
+      "participant": "621e30f467b776a240f22944",
+      "label": 2,
+      "prediction": 2.383493645811056
+    },
+    {
+      "id": "621e30f467b776a240f22944:2022-01-05:valence",
+      "participant": "621e30f467b776a240f22944",
+      "label": 2,
+      "prediction": 2.303284913573827
+    },
+    {
+      "id": "621e30f467b776a240f22944:2022-01-06:valence",
+      "participant": "621e30f467b776a240f22944",
+      "label": 3,
+      "prediction": 2.228953498314769
+    },
+    {
+      "id": "621e30f467b776a240f22944:2022-01-07:valence",
+      "participant": "621e30f467b776a240f22944",
+      "label": 3,
+      "prediction": 2.380711718371625
+    },
+    {
+      "id": "621e30f467b776a240f22944:2022-01-08:valence",
+      "participant": "621e30f467b776a240f22944",
+      "label": 2,
+      "prediction": 2.5818059716004167
+    },
+    {
+      "id": "621e30f467b776a240f22944:2022-01-09:valence",
+      "participant": "621e30f467b776a240f22944",
+      "label": 2,
+      "prediction": 2.551562965586404
+    },
+    {
+      "id": "621e30f467b776a240f22944:2022-01-10:valence",
+      "participant": "621e30f467b776a240f22944",
+      "label": 2,
+      "prediction": 2.408203426966222
+    },
+    {
+      "id": "621e30f467b776a240f22944:2022-01-11:valence",
+      "participant": "621e30f467b776a240f22944",
+      "label": 2,
+      "prediction": 2.4291131073734338
+    },
+    {
+      "id": "621e30f467b776a240f22944:2022-01-12:valence",
+      "participant": "621e30f467b776a240f22944",
+      "label": 2,
+      "prediction": 2.433803458960124
+    },
+    {
+      "id": "621e30f467b776a240f22944:2022-01-13:valence",
+      "participant": "621e30f467b776a240f22944",
+      "label": 2,
+      "prediction": 1.8911915057805415
+    },
+    {
+      "id": "621e30f467b776a240f22944:2022-01-14:valence",
+      "participant": "621e30f467b776a240f22944",
+      "label": 2,
+      "prediction": 2.3254669721217707
+    },
+    {
+      "id": "621e30f467b776a240f22944:2022-01-16:valence",
+      "participant": "621e30f467b776a240f22944",
+      "label": 3,
+      "prediction": 2.638252421233559
+    },
+    {
+      "id": "621e30f467b776a240f22944:2022-01-17:valence",
+      "participant": "621e30f467b776a240f22944",
+      "label": 2,
+      "prediction": 2.3684813361103654
+    },
+    {
+      "id": "621e310d67b776a24003096d:2022-01-05:valence",
+      "participant": "621e310d67b776a24003096d",
+      "label": 1,
+      "prediction": 2.053823850902648
+    },
+    {
+      "id": "621e310d67b776a24003096d:2022-01-06:valence",
+      "participant": "621e310d67b776a24003096d",
+      "label": 3,
+      "prediction": 2.280149296351436
+    },
+    {
+      "id": "621e310d67b776a24003096d:2022-01-07:valence",
+      "participant": "621e310d67b776a24003096d",
+      "label": 2,
+      "prediction": 2.2617928592756913
+    },
+    {
+      "id": "621e310d67b776a24003096d:2022-01-08:valence",
+      "participant": "621e310d67b776a24003096d",
+      "label": 1,
+      "prediction": 2.377922550528168
+    },
+    {
+      "id": "621e310d67b776a24003096d:2022-01-09:valence",
+      "participant": "621e310d67b776a24003096d",
+      "label": 1,
+      "prediction": 2.3504393541316335
+    },
+    {
+      "id": "621e310d67b776a24003096d:2022-01-10:valence",
+      "participant": "621e310d67b776a24003096d",
+      "label": 1,
+      "prediction": 2.2233032707712566
+    },
+    {
+      "id": "621e310d67b776a24003096d:2022-01-11:valence",
+      "participant": "621e310d67b776a24003096d",
+      "label": 1,
+      "prediction": 2.1637826728876197
+    },
+    {
+      "id": "621e310d67b776a24003096d:2022-01-12:valence",
+      "participant": "621e310d67b776a24003096d",
+      "label": 1,
+      "prediction": 2.2750586198440916
+    },
+    {
+      "id": "621e310d67b776a24003096d:2022-01-13:valence",
+      "participant": "621e310d67b776a24003096d",
+      "label": 1,
+      "prediction": 2.3899933599319705
+    },
+    {
+      "id": "621e310d67b776a24003096d:2022-01-14:valence",
+      "participant": "621e310d67b776a24003096d",
+      "label": 2,
+      "prediction": 2.222168060928299
+    },
+    {
+      "id": "621e312a67b776a240164d59:2022-01-03:valence",
+      "participant": "621e312a67b776a240164d59",
+      "label": 1,
+      "prediction": 2.418614253676363
+    },
+    {
+      "id": "621e312a67b776a240164d59:2022-01-04:valence",
+      "participant": "621e312a67b776a240164d59",
+      "label": 1,
+      "prediction": 2.2998898258563814
+    },
+    {
+      "id": "621e312a67b776a240164d59:2022-01-05:valence",
+      "participant": "621e312a67b776a240164d59",
+      "label": 1,
+      "prediction": 2.6285791685616173
+    },
+    {
+      "id": "621e312a67b776a240164d59:2022-01-06:valence",
+      "participant": "621e312a67b776a240164d59",
+      "label": 2,
+      "prediction": 2.549233751126172
+    },
+    {
+      "id": "621e312a67b776a240164d59:2022-01-07:valence",
+      "participant": "621e312a67b776a240164d59",
+      "label": 2,
+      "prediction": 2.6176518881824005
+    },
+    {
+      "id": "621e312a67b776a240164d59:2022-01-09:valence",
+      "participant": "621e312a67b776a240164d59",
+      "label": 2,
+      "prediction": 2.499635129677551
+    },
+    {
+      "id": "621e312a67b776a240164d59:2022-01-11:valence",
+      "participant": "621e312a67b776a240164d59",
+      "label": 1,
+      "prediction": 2.3733207857495033
+    },
+    {
+      "id": "621e312a67b776a240164d59:2022-01-12:valence",
+      "participant": "621e312a67b776a240164d59",
+      "label": 1,
+      "prediction": 2.466688833331898
+    },
+    {
+      "id": "621e312a67b776a240164d59:2022-01-13:valence",
+      "participant": "621e312a67b776a240164d59",
+      "label": 1,
+      "prediction": 2.3368141045449455
+    },
+    {
+      "id": "621e312a67b776a240164d59:2022-01-14:valence",
+      "participant": "621e312a67b776a240164d59",
+      "label": 1,
+      "prediction": 2.5510097069115982
+    },
+    {
+      "id": "621e314867b776a24029ebf9:2021-07-11:valence",
+      "participant": "621e314867b776a24029ebf9",
+      "label": 3,
+      "prediction": 2.958301513902994
+    },
+    {
+      "id": "621e314867b776a24029ebf9:2021-07-12:valence",
+      "participant": "621e314867b776a24029ebf9",
+      "label": 2,
+      "prediction": 2.7764704376761906
+    },
+    {
+      "id": "621e314867b776a24029ebf9:2021-07-14:valence",
+      "participant": "621e314867b776a24029ebf9",
+      "label": 2,
+      "prediction": 2.8154725730023262
+    },
+    {
+      "id": "621e314867b776a24029ebf9:2021-07-17:valence",
+      "participant": "621e314867b776a24029ebf9",
+      "label": 3,
+      "prediction": 3.1584503858018023
+    },
+    {
+      "id": "621e314867b776a24029ebf9:2021-07-19:valence",
+      "participant": "621e314867b776a24029ebf9",
+      "label": 2,
+      "prediction": 2.6510430800906346
+    },
+    {
+      "id": "621e314867b776a24029ebf9:2021-07-20:valence",
+      "participant": "621e314867b776a24029ebf9",
+      "label": 2,
+      "prediction": 2.5405866136071884
+    },
+    {
+      "id": "621e314867b776a24029ebf9:2021-07-22:valence",
+      "participant": "621e314867b776a24029ebf9",
+      "label": 3,
+      "prediction": 2.5279451754566735
+    },
+    {
+      "id": "621e314867b776a24029ebf9:2021-07-24:valence",
+      "participant": "621e314867b776a24029ebf9",
+      "label": 1,
+      "prediction": 2.847761823927948
+    },
+    {
+      "id": "621e323667b776a240f19134:2022-01-04:valence",
+      "participant": "621e323667b776a240f19134",
+      "label": 3,
+      "prediction": 2.288964298685126
+    },
+    {
+      "id": "621e323667b776a240f19134:2022-01-05:valence",
+      "participant": "621e323667b776a240f19134",
+      "label": 3,
+      "prediction": 2.374473742403439
+    },
+    {
+      "id": "621e323667b776a240f19134:2022-01-06:valence",
+      "participant": "621e323667b776a240f19134",
+      "label": 3,
+      "prediction": 2.1524446522948586
+    },
+    {
+      "id": "621e323667b776a240f19134:2022-01-07:valence",
+      "participant": "621e323667b776a240f19134",
+      "label": 3,
+      "prediction": 2.11241583527634
+    },
+    {
+      "id": "621e323667b776a240f19134:2022-01-08:valence",
+      "participant": "621e323667b776a240f19134",
+      "label": 3,
+      "prediction": 2.2681703248762086
+    },
+    {
+      "id": "621e323667b776a240f19134:2022-01-09:valence",
+      "participant": "621e323667b776a240f19134",
+      "label": 3,
+      "prediction": 2.2406871284796743
+    },
+    {
+      "id": "621e323667b776a240f19134:2022-01-10:valence",
+      "participant": "621e323667b776a240f19134",
+      "label": 3,
+      "prediction": 2.1135510451192974
+    },
+    {
+      "id": "621e323667b776a240f19134:2022-01-11:valence",
+      "participant": "621e323667b776a240f19134",
+      "label": 3,
+      "prediction": 2.0540304472356605
+    },
+    {
+      "id": "621e323667b776a240f19134:2022-01-12:valence",
+      "participant": "621e323667b776a240f19134",
+      "label": 3,
+      "prediction": 2.12234104693777
+    },
+    {
+      "id": "621e323667b776a240f19134:2022-01-13:valence",
+      "participant": "621e323667b776a240f19134",
+      "label": 3,
+      "prediction": 2.150356521917986
+    },
+    {
+      "id": "621e323667b776a240f19134:2022-01-14:valence",
+      "participant": "621e323667b776a240f19134",
+      "label": 3,
+      "prediction": 2.11241583527634
+    },
+    {
+      "id": "621e323667b776a240f19134:2022-01-15:valence",
+      "participant": "621e323667b776a240f19134",
+      "label": 3,
+      "prediction": 2.2681703248762086
+    },
+    {
+      "id": "621e323667b776a240f19134:2022-01-16:valence",
+      "participant": "621e323667b776a240f19134",
+      "label": 3,
+      "prediction": 2.2406871284796743
+    },
+    {
+      "id": "621e324e67b776a2400191cb:2022-01-03:valence",
+      "participant": "621e324e67b776a2400191cb",
+      "label": 3,
+      "prediction": 2.293044548382269
+    },
+    {
+      "id": "621e324e67b776a2400191cb:2022-01-04:valence",
+      "participant": "621e324e67b776a2400191cb",
+      "label": 3,
+      "prediction": 2.3317497684779678
+    },
+    {
+      "id": "621e324e67b776a2400191cb:2022-01-05:valence",
+      "participant": "621e324e67b776a2400191cb",
+      "label": 3,
+      "prediction": 2.267727546460197
+    },
+    {
+      "id": "621e324e67b776a2400191cb:2022-01-06:valence",
+      "participant": "621e324e67b776a2400191cb",
+      "label": 2,
+      "prediction": 2.354450738095271
+    },
+    {
+      "id": "621e324e67b776a2400191cb:2022-01-07:valence",
+      "participant": "621e324e67b776a2400191cb",
+      "label": 2,
+      "prediction": 2.2704141299326754
+    },
+    {
+      "id": "621e324e67b776a2400191cb:2022-01-08:valence",
+      "participant": "621e324e67b776a2400191cb",
+      "label": 3,
+      "prediction": 2.3865154455197977
+    },
+    {
+      "id": "621e324e67b776a2400191cb:2022-01-10:valence",
+      "participant": "621e324e67b776a2400191cb",
+      "label": 3,
+      "prediction": 2.3088922458014
+    },
+    {
+      "id": "621e324e67b776a2400191cb:2022-01-11:valence",
+      "participant": "621e324e67b776a2400191cb",
+      "label": 3,
+      "prediction": 2.2261030035027045
+    },
+    {
+      "id": "621e324e67b776a2400191cb:2022-01-12:valence",
+      "participant": "621e324e67b776a2400191cb",
+      "label": 2,
+      "prediction": 2.1983010482501024
+    },
+    {
+      "id": "621e324e67b776a2400191cb:2022-01-13:valence",
+      "participant": "621e324e67b776a2400191cb",
+      "label": 2,
+      "prediction": 2.1927884336043477
+    },
+    {
+      "id": "621e324e67b776a2400191cb:2022-01-14:valence",
+      "participant": "621e324e67b776a2400191cb",
+      "label": 3,
+      "prediction": 2.410280747440939
+    },
+    {
+      "id": "621e324e67b776a2400191cb:2022-01-15:valence",
+      "participant": "621e324e67b776a2400191cb",
+      "label": 3,
+      "prediction": 2.4378402453321786
+    },
+    {
+      "id": "621e324e67b776a2400191cb:2022-01-16:valence",
+      "participant": "621e324e67b776a2400191cb",
+      "label": 3,
+      "prediction": 2.321292763882178
+    },
+    {
+      "id": "621e326767b776a24012e179:2021-07-15:valence",
+      "participant": "621e326767b776a24012e179",
+      "label": 3,
+      "prediction": 2.361727004316114
+    },
+    {
+      "id": "621e326767b776a24012e179:2021-07-16:valence",
+      "participant": "621e326767b776a24012e179",
+      "label": 3,
+      "prediction": 2.3277793571994625
+    },
+    {
+      "id": "621e326767b776a24012e179:2021-07-17:valence",
+      "participant": "621e326767b776a24012e179",
+      "label": 3,
+      "prediction": 2.2754768512652173
+    },
+    {
+      "id": "621e326767b776a24012e179:2021-07-18:valence",
+      "participant": "621e326767b776a24012e179",
+      "label": 2,
+      "prediction": 2.3091285443620335
+    },
+    {
+      "id": "621e326767b776a24012e179:2021-07-19:valence",
+      "participant": "621e326767b776a24012e179",
+      "label": 3,
+      "prediction": 2.172260726197859
+    },
+    {
+      "id": "621e326767b776a24012e179:2021-07-20:valence",
+      "participant": "621e326767b776a24012e179",
+      "label": 3,
+      "prediction": 2.099846409261024
+    },
+    {
+      "id": "621e326767b776a24012e179:2021-07-21:valence",
+      "participant": "621e326767b776a24012e179",
+      "label": 3,
+      "prediction": 2.1439252189359275
+    },
+    {
+      "id": "621e326767b776a24012e179:2021-07-22:valence",
+      "participant": "621e326767b776a24012e179",
+      "label": 3,
+      "prediction": 2.2047004219936324
+    },
+    {
+      "id": "621e326767b776a24012e179:2021-07-23:valence",
+      "participant": "621e326767b776a24012e179",
+      "label": 1,
+      "prediction": 2.38141215735542
+    },
+    {
+      "id": "621e329067b776a2402ffad2:2021-07-13:valence",
+      "participant": "621e329067b776a2402ffad2",
+      "label": 2,
+      "prediction": 1.880090078088667
+    },
+    {
+      "id": "621e329067b776a2402ffad2:2021-07-14:valence",
+      "participant": "621e329067b776a2402ffad2",
+      "label": 2,
+      "prediction": 2.011810834883709
+    },
+    {
+      "id": "621e329067b776a2402ffad2:2021-07-15:valence",
+      "participant": "621e329067b776a2402ffad2",
+      "label": 2,
+      "prediction": 2.3059502482714693
+    },
+    {
+      "id": "621e329067b776a2402ffad2:2021-07-16:valence",
+      "participant": "621e329067b776a2402ffad2",
+      "label": 1,
+      "prediction": 2.3074531205938302
+    },
+    {
+      "id": "621e329067b776a2402ffad2:2021-07-17:valence",
+      "participant": "621e329067b776a2402ffad2",
+      "label": 2,
+      "prediction": 2.398218498210567
+    },
+    {
+      "id": "621e329067b776a2402ffad2:2021-07-18:valence",
+      "participant": "621e329067b776a2402ffad2",
+      "label": 2,
+      "prediction": 2.3084087487559635
+    },
+    {
+      "id": "621e329067b776a2402ffad2:2021-07-19:valence",
+      "participant": "621e329067b776a2402ffad2",
+      "label": 2,
+      "prediction": 2.3593224441337552
+    },
+    {
+      "id": "621e329067b776a2402ffad2:2021-07-20:valence",
+      "participant": "621e329067b776a2402ffad2",
+      "label": 2,
+      "prediction": 2.178329416955063
+    },
+    {
+      "id": "621e329067b776a2402ffad2:2021-07-21:valence",
+      "participant": "621e329067b776a2402ffad2",
+      "label": 2,
+      "prediction": 2.0996589057590755
+    },
+    {
+      "id": "621e329067b776a2402ffad2:2021-07-22:valence",
+      "participant": "621e329067b776a2402ffad2",
+      "label": 2,
+      "prediction": 2.109917570787981
+    },
+    {
+      "id": "621e329067b776a2402ffad2:2021-07-23:valence",
+      "participant": "621e329067b776a2402ffad2",
+      "label": 2,
+      "prediction": 1.9920740059945572
+    },
+    {
+      "id": "621e329067b776a2402ffad2:2021-07-24:valence",
+      "participant": "621e329067b776a2402ffad2",
+      "label": 2,
+      "prediction": 2.2106952722416033
+    },
+    {
+      "id": "621e329067b776a2402ffad2:2021-07-25:valence",
+      "participant": "621e329067b776a2402ffad2",
+      "label": 2,
+      "prediction": 2.0573247719432746
+    },
+    {
+      "id": "621e32af67b776a24045b4cf:2021-07-14:valence",
+      "participant": "621e32af67b776a24045b4cf",
+      "label": 3,
+      "prediction": 2.277738279578638
+    },
+    {
+      "id": "621e32af67b776a24045b4cf:2021-07-15:valence",
+      "participant": "621e32af67b776a24045b4cf",
+      "label": 3,
+      "prediction": 2.446003311767858
+    },
+    {
+      "id": "621e32af67b776a24045b4cf:2021-07-16:valence",
+      "participant": "621e32af67b776a24045b4cf",
+      "label": 1,
+      "prediction": 2.2449679398826405
+    },
+    {
+      "id": "621e32af67b776a24045b4cf:2021-07-17:valence",
+      "participant": "621e32af67b776a24045b4cf",
+      "label": 3,
+      "prediction": 2.3847518352057406
+    },
+    {
+      "id": "621e32af67b776a24045b4cf:2021-07-18:valence",
+      "participant": "621e32af67b776a24045b4cf",
+      "label": 3,
+      "prediction": 2.510547658815952
+    },
+    {
+      "id": "621e32af67b776a24045b4cf:2021-07-19:valence",
+      "participant": "621e32af67b776a24045b4cf",
+      "label": 1,
+      "prediction": 2.318007613370488
+    },
+    {
+      "id": "621e32af67b776a24045b4cf:2021-07-20:valence",
+      "participant": "621e32af67b776a24045b4cf",
+      "label": 3,
+      "prediction": 2.238051198738211
+    },
+    {
+      "id": "621e32af67b776a24045b4cf:2021-07-21:valence",
+      "participant": "621e32af67b776a24045b4cf",
+      "label": 2,
+      "prediction": 2.374411366593324
+    },
+    {
+      "id": "621e32af67b776a24045b4cf:2021-07-22:valence",
+      "participant": "621e32af67b776a24045b4cf",
+      "label": 1,
+      "prediction": 2.250632208173011
+    },
+    {
+      "id": "621e32af67b776a24045b4cf:2021-07-23:valence",
+      "participant": "621e32af67b776a24045b4cf",
+      "label": 2,
+      "prediction": 2.369208845162285
+    },
+    {
+      "id": "621e32af67b776a24045b4cf:2021-07-24:valence",
+      "participant": "621e32af67b776a24045b4cf",
+      "label": 1,
+      "prediction": 2.5056736229785757
+    },
+    {
+      "id": "621e32af67b776a24045b4cf:2021-07-25:valence",
+      "participant": "621e32af67b776a24045b4cf",
+      "label": 2,
+      "prediction": 2.5626005603876116
+    },
+    {
+      "id": "621e32af67b776a24045b4cf:2021-07-26:valence",
+      "participant": "621e32af67b776a24045b4cf",
+      "label": 1,
+      "prediction": 2.3472812252125825
+    },
+    {
+      "id": "621e32d067b776a2405b7d54:2021-12-24:valence",
+      "participant": "621e32d067b776a2405b7d54",
+      "label": 3,
+      "prediction": 2.2342917243167397
+    },
+    {
+      "id": "621e32d067b776a2405b7d54:2021-12-25:valence",
+      "participant": "621e32d067b776a2405b7d54",
+      "label": 3,
+      "prediction": 2.3900462139166083
+    },
+    {
+      "id": "621e32d067b776a2405b7d54:2021-12-26:valence",
+      "participant": "621e32d067b776a2405b7d54",
+      "label": 2,
+      "prediction": 2.3625630175200736
+    },
+    {
+      "id": "621e32d067b776a2405b7d54:2021-12-27:valence",
+      "participant": "621e32d067b776a2405b7d54",
+      "label": 2,
+      "prediction": 2.235426934159697
+    },
+    {
+      "id": "621e32d067b776a2405b7d54:2021-12-28:valence",
+      "participant": "621e32d067b776a2405b7d54",
+      "label": 3,
+      "prediction": 2.1759063362760602
+    },
+    {
+      "id": "621e32d067b776a2405b7d54:2021-12-29:valence",
+      "participant": "621e32d067b776a2405b7d54",
+      "label": 2,
+      "prediction": 2.2442169359781694
+    },
+    {
+      "id": "621e32d067b776a2405b7d54:2021-12-30:valence",
+      "participant": "621e32d067b776a2405b7d54",
+      "label": 3,
+      "prediction": 2.272232410958386
+    },
+    {
+      "id": "621e32d067b776a2405b7d54:2021-12-31:valence",
+      "participant": "621e32d067b776a2405b7d54",
+      "label": 3,
+      "prediction": 2.2342917243167397
+    },
+    {
+      "id": "621e32d067b776a2405b7d54:2022-01-05:valence",
+      "participant": "621e32d067b776a2405b7d54",
+      "label": 2,
+      "prediction": 2.2442169359781694
+    },
+    {
+      "id": "621e32d067b776a2405b7d54:2022-01-13:valence",
+      "participant": "621e32d067b776a2405b7d54",
+      "label": 3,
+      "prediction": 2.272232410958386
+    },
+    {
+      "id": "621e331067b776a24085dd3f:2022-01-05:valence",
+      "participant": "621e331067b776a24085dd3f",
+      "label": 2,
+      "prediction": 2.2850501232321543
+    },
+    {
+      "id": "621e331067b776a24085dd3f:2022-01-06:valence",
+      "participant": "621e331067b776a24085dd3f",
+      "label": 2,
+      "prediction": 2.1352560695642806
+    },
+    {
+      "id": "621e331067b776a24085dd3f:2022-01-07:valence",
+      "participant": "621e331067b776a24085dd3f",
+      "label": 2,
+      "prediction": 2.0854953224636783
+    },
+    {
+      "id": "621e331067b776a24085dd3f:2022-01-08:valence",
+      "participant": "621e331067b776a24085dd3f",
+      "label": 3,
+      "prediction": 2.321478856626396
+    },
+    {
+      "id": "621e331067b776a24085dd3f:2022-01-09:valence",
+      "participant": "621e331067b776a24085dd3f",
+      "label": 3,
+      "prediction": 2.2939956602298612
+    },
+    {
+      "id": "621e331067b776a24085dd3f:2022-01-10:valence",
+      "participant": "621e331067b776a24085dd3f",
+      "label": 2,
+      "prediction": 2.1668595768694847
+    },
+    {
+      "id": "621e331067b776a24085dd3f:2022-01-11:valence",
+      "participant": "621e331067b776a24085dd3f",
+      "label": 1,
+      "prediction": 2.107338978985848
+    },
+    {
+      "id": "621e331067b776a24085dd3f:2022-01-12:valence",
+      "participant": "621e331067b776a24085dd3f",
+      "label": 1,
+      "prediction": 2.175649578687957
+    },
+    {
+      "id": "621e331067b776a24085dd3f:2022-01-13:valence",
+      "participant": "621e331067b776a24085dd3f",
+      "label": 1,
+      "prediction": 2.2036650536681734
+    },
+    {
+      "id": "621e331067b776a24085dd3f:2022-01-14:valence",
+      "participant": "621e331067b776a24085dd3f",
+      "label": 2,
+      "prediction": 2.1657243670265274
+    },
+    {
+      "id": "621e331067b776a24085dd3f:2022-01-15:valence",
+      "participant": "621e331067b776a24085dd3f",
+      "label": 2,
+      "prediction": 2.321478856626396
+    },
+    {
+      "id": "621e331067b776a24085dd3f:2022-01-16:valence",
+      "participant": "621e331067b776a24085dd3f",
+      "label": 3,
+      "prediction": 2.2939956602298612
+    },
+    {
+      "id": "621e331067b776a24085dd3f:2022-01-17:valence",
+      "participant": "621e331067b776a24085dd3f",
+      "label": 2,
+      "prediction": 2.1748685059561854
+    },
+    {
+      "id": "621e335a67b776a240bb12ff:2021-07-11:valence",
+      "participant": "621e335a67b776a240bb12ff",
+      "label": 2,
+      "prediction": 2.4566820174446513
+    },
+    {
+      "id": "621e335a67b776a240bb12ff:2021-07-12:valence",
+      "participant": "621e335a67b776a240bb12ff",
+      "label": 2,
+      "prediction": 2.3115680583642964
+    },
+    {
+      "id": "621e335a67b776a240bb12ff:2021-07-13:valence",
+      "participant": "621e335a67b776a240bb12ff",
+      "label": 2,
+      "prediction": 2.140998735080131
+    },
+    {
+      "id": "621e335a67b776a240bb12ff:2021-07-14:valence",
+      "participant": "621e335a67b776a240bb12ff",
+      "label": 1,
+      "prediction": 2.452785380417175
+    },
+    {
+      "id": "621e335a67b776a240bb12ff:2021-07-15:valence",
+      "participant": "621e335a67b776a240bb12ff",
+      "label": 1,
+      "prediction": 2.4723279203291217
+    },
+    {
+      "id": "621e335a67b776a240bb12ff:2021-07-16:valence",
+      "participant": "621e335a67b776a240bb12ff",
+      "label": 3,
+      "prediction": 2.2043667845004076
+    },
+    {
+      "id": "621e335a67b776a240bb12ff:2021-07-17:valence",
+      "participant": "621e335a67b776a240bb12ff",
+      "label": 2,
+      "prediction": 2.2337903797864906
+    },
+    {
+      "id": "621e335a67b776a240bb12ff:2021-07-18:valence",
+      "participant": "621e335a67b776a240bb12ff",
+      "label": 2,
+      "prediction": 2.441786150134667
+    },
+    {
+      "id": "621e335a67b776a240bb12ff:2021-07-19:valence",
+      "participant": "621e335a67b776a240bb12ff",
+      "label": 2,
+      "prediction": 2.294620551898083
+    },
+    {
+      "id": "621e335a67b776a240bb12ff:2021-07-20:valence",
+      "participant": "621e335a67b776a240bb12ff",
+      "label": 2,
+      "prediction": 2.247013318611407
+    },
+    {
+      "id": "621e335a67b776a240bb12ff:2021-07-21:valence",
+      "participant": "621e335a67b776a240bb12ff",
+      "label": 2,
+      "prediction": 2.2686302006867174
+    },
+    {
+      "id": "621e337667b776a240ce78ab:2021-07-14:valence",
+      "participant": "621e337667b776a240ce78ab",
+      "label": 3,
+      "prediction": 2.4344976000046734
+    },
+    {
+      "id": "621e337667b776a240ce78ab:2021-07-15:valence",
+      "participant": "621e337667b776a240ce78ab",
+      "label": 2,
+      "prediction": 2.49919108836612
+    },
+    {
+      "id": "621e337667b776a240ce78ab:2021-07-16:valence",
+      "participant": "621e337667b776a240ce78ab",
+      "label": 3,
+      "prediction": 2.5863695086495153
+    },
+    {
+      "id": "621e337667b776a240ce78ab:2021-07-17:valence",
+      "participant": "621e337667b776a240ce78ab",
+      "label": 3,
+      "prediction": 2.8066831260503657
+    },
+    {
+      "id": "621e337667b776a240ce78ab:2021-07-18:valence",
+      "participant": "621e337667b776a240ce78ab",
+      "label": 2,
+      "prediction": 2.555578424876478
+    },
+    {
+      "id": "621e337667b776a240ce78ab:2021-07-19:valence",
+      "participant": "621e337667b776a240ce78ab",
+      "label": 2,
+      "prediction": 2.5295120308424677
+    },
+    {
+      "id": "621e337667b776a240ce78ab:2021-07-20:valence",
+      "participant": "621e337667b776a240ce78ab",
+      "label": 3,
+      "prediction": 2.404770433195392
+    },
+    {
+      "id": "621e337667b776a240ce78ab:2021-07-21:valence",
+      "participant": "621e337667b776a240ce78ab",
+      "label": 3,
+      "prediction": 2.5520143315284507
+    },
+    {
+      "id": "621e337667b776a240ce78ab:2021-07-22:valence",
+      "participant": "621e337667b776a240ce78ab",
+      "label": 1,
+      "prediction": 2.639152249987793
+    },
+    {
+      "id": "621e337667b776a240ce78ab:2021-07-23:valence",
+      "participant": "621e337667b776a240ce78ab",
+      "label": 2,
+      "prediction": 2.5774245110348573
+    },
+    {
+      "id": "621e337667b776a240ce78ab:2021-07-24:valence",
+      "participant": "621e337667b776a240ce78ab",
+      "label": 2,
+      "prediction": 2.7089687546140846
+    },
+    {
+      "id": "621e337667b776a240ce78ab:2021-07-25:valence",
+      "participant": "621e337667b776a240ce78ab",
+      "label": 2,
+      "prediction": 2.5098463084482328
+    },
+    {
+      "id": "621e337667b776a240ce78ab:2021-07-26:valence",
+      "participant": "621e337667b776a240ce78ab",
+      "label": 2,
+      "prediction": 2.31585662012131
+    },
+    {
+      "id": "621e33b067b776a240f39e56:2021-07-14:valence",
+      "participant": "621e33b067b776a240f39e56",
+      "label": 3,
+      "prediction": 2.2003873016906885
+    },
+    {
+      "id": "621e33b067b776a240f39e56:2021-07-15:valence",
+      "participant": "621e33b067b776a240f39e56",
+      "label": 3,
+      "prediction": 2.1481135592033813
+    },
+    {
+      "id": "621e33b067b776a240f39e56:2021-07-16:valence",
+      "participant": "621e33b067b776a240f39e56",
+      "label": 2,
+      "prediction": 2.2985172356858907
+    },
+    {
+      "id": "621e33b067b776a240f39e56:2021-07-17:valence",
+      "participant": "621e33b067b776a240f39e56",
+      "label": 3,
+      "prediction": 2.514079995648447
+    },
+    {
+      "id": "621e33b067b776a240f39e56:2021-07-18:valence",
+      "participant": "621e33b067b776a240f39e56",
+      "label": 3,
+      "prediction": 2.559348980509533
+    },
+    {
+      "id": "621e33b067b776a240f39e56:2021-07-19:valence",
+      "participant": "621e33b067b776a240f39e56",
+      "label": 3,
+      "prediction": 2.2405807344722017
+    },
+    {
+      "id": "621e33b067b776a240f39e56:2021-07-20:valence",
+      "participant": "621e33b067b776a240f39e56",
+      "label": 3,
+      "prediction": 2.3221898779261
+    },
+    {
+      "id": "621e33b067b776a240f39e56:2021-07-21:valence",
+      "participant": "621e33b067b776a240f39e56",
+      "label": 3,
+      "prediction": 2.298458784140639
+    },
+    {
+      "id": "621e33b067b776a240f39e56:2021-07-22:valence",
+      "participant": "621e33b067b776a240f39e56",
+      "label": 3,
+      "prediction": 2.2377434685709092
+    },
+    {
+      "id": "621e33b067b776a240f39e56:2021-07-23:valence",
+      "participant": "621e33b067b776a240f39e56",
+      "label": 3,
+      "prediction": 2.115114937110048
+    },
+    {
+      "id": "621e33b067b776a240f39e56:2021-07-24:valence",
+      "participant": "621e33b067b776a240f39e56",
+      "label": 3,
+      "prediction": 2.305106325936137
+    },
+    {
+      "id": "621e33b067b776a240f39e56:2021-07-25:valence",
+      "participant": "621e33b067b776a240f39e56",
+      "label": 3,
+      "prediction": 2.373909285248992
+    },
+    {
+      "id": "621e33b067b776a240f39e56:2021-07-26:valence",
+      "participant": "621e33b067b776a240f39e56",
+      "label": 2,
+      "prediction": 2.115656301364639
+    },
+    {
+      "id": "621e33cf67b776a240087de9:2022-01-05:valence",
+      "participant": "621e33cf67b776a240087de9",
+      "label": 1,
+      "prediction": 2.3166622987513703
+    },
+    {
+      "id": "621e33cf67b776a240087de9:2022-01-06:valence",
+      "participant": "621e33cf67b776a240087de9",
+      "label": 3,
+      "prediction": 2.281577810711715
+    },
+    {
+      "id": "621e33cf67b776a240087de9:2022-01-07:valence",
+      "participant": "621e33cf67b776a240087de9",
+      "label": 3,
+      "prediction": 2.272950697671019
+    },
+    {
+      "id": "621e33cf67b776a240087de9:2022-01-08:valence",
+      "participant": "621e33cf67b776a240087de9",
+      "label": 3,
+      "prediction": 2.4473921260658047
+    },
+    {
+      "id": "621e33cf67b776a240087de9:2022-01-09:valence",
+      "participant": "621e33cf67b776a240087de9",
+      "label": 1,
+      "prediction": 2.3487563647509164
+    },
+    {
+      "id": "621e33cf67b776a240087de9:2022-01-10:valence",
+      "participant": "621e33cf67b776a240087de9",
+      "label": 2,
+      "prediction": 2.231224945485568
+    },
+    {
+      "id": "621e33cf67b776a240087de9:2022-01-11:valence",
+      "participant": "621e33cf67b776a240087de9",
+      "label": 1,
+      "prediction": 2.1843382132057765
+    },
+    {
+      "id": "621e33cf67b776a240087de9:2022-01-12:valence",
+      "participant": "621e33cf67b776a240087de9",
+      "label": 2,
+      "prediction": 2.2829529384122336
+    },
+    {
+      "id": "621e33cf67b776a240087de9:2022-01-13:valence",
+      "participant": "621e33cf67b776a240087de9",
+      "label": 1,
+      "prediction": 2.312908207524838
+    },
+    {
+      "id": "621e33cf67b776a240087de9:2022-01-14:valence",
+      "participant": "621e33cf67b776a240087de9",
+      "label": 2,
+      "prediction": 2.2455490632566057
+    },
+    {
+      "id": "621e33cf67b776a240087de9:2022-01-15:valence",
+      "participant": "621e33cf67b776a240087de9",
+      "label": 2,
+      "prediction": 2.4510137951412707
+    },
+    {
+      "id": "621e33cf67b776a240087de9:2022-01-16:valence",
+      "participant": "621e33cf67b776a240087de9",
+      "label": 1,
+      "prediction": 2.321999563376858
+    },
+    {
+      "id": "621e340467b776a2402d7982:2021-12-30:valence",
+      "participant": "621e340467b776a2402d7982",
+      "label": 3,
+      "prediction": 2.094856352749185
+    },
+    {
+      "id": "621e340467b776a2402d7982:2021-12-31:valence",
+      "participant": "621e340467b776a2402d7982",
+      "label": 3,
+      "prediction": 2.138863732706188
+    },
+    {
+      "id": "621e340467b776a2402d7982:2022-01-01:valence",
+      "participant": "621e340467b776a2402d7982",
+      "label": 2,
+      "prediction": 2.309635329729268
+    },
+    {
+      "id": "621e340467b776a2402d7982:2022-01-02:valence",
+      "participant": "621e340467b776a2402d7982",
+      "label": 3,
+      "prediction": 2.2079742964690463
+    },
+    {
+      "id": "621e340467b776a2402d7982:2022-01-05:valence",
+      "participant": "621e340467b776a2402d7982",
+      "label": 1,
+      "prediction": 2.166379945897912
+    },
+    {
+      "id": "621e340467b776a2402d7982:2022-01-07:valence",
+      "participant": "621e340467b776a2402d7982",
+      "label": 2,
+      "prediction": 2.159049796957239
+    },
+    {
+      "id": "621e340467b776a2402d7982:2022-01-09:valence",
+      "participant": "621e340467b776a2402d7982",
+      "label": 3,
+      "prediction": 2.3060518358315116
+    },
+    {
+      "id": "621e340467b776a2402d7982:2022-01-13:valence",
+      "participant": "621e340467b776a2402d7982",
+      "label": 2,
+      "prediction": 2.254243105702098
+    },
+    {
+      "id": "621e34ff67b776a240e446d6:2021-07-10:valence",
+      "participant": "621e34ff67b776a240e446d6",
+      "label": 3,
+      "prediction": 2.5117912776257163
+    },
+    {
+      "id": "621e34ff67b776a240e446d6:2021-07-11:valence",
+      "participant": "621e34ff67b776a240e446d6",
+      "label": 3,
+      "prediction": 2.614926721641603
+    },
+    {
+      "id": "621e34ff67b776a240e446d6:2021-07-12:valence",
+      "participant": "621e34ff67b776a240e446d6",
+      "label": 2,
+      "prediction": 2.4150662309977755
+    },
+    {
+      "id": "621e34ff67b776a240e446d6:2021-07-14:valence",
+      "participant": "621e34ff67b776a240e446d6",
+      "label": 2,
+      "prediction": 2.3572170567026394
+    },
+    {
+      "id": "621e34ff67b776a240e446d6:2021-07-15:valence",
+      "participant": "621e34ff67b776a240e446d6",
+      "label": 2,
+      "prediction": 2.2972290270127123
+    },
+    {
+      "id": "621e34ff67b776a240e446d6:2021-07-16:valence",
+      "participant": "621e34ff67b776a240e446d6",
+      "label": 2,
+      "prediction": 2.240698561336715
+    },
+    {
+      "id": "621e34ff67b776a240e446d6:2021-07-19:valence",
+      "participant": "621e34ff67b776a240e446d6",
+      "label": 2,
+      "prediction": 2.478576428401147
+    },
+    {
+      "id": "621e34ff67b776a240e446d6:2021-07-20:valence",
+      "participant": "621e34ff67b776a240e446d6",
+      "label": 3,
+      "prediction": 2.448918523263419
+    },
+    {
+      "id": "621e34ff67b776a240e446d6:2021-07-22:valence",
+      "participant": "621e34ff67b776a240e446d6",
+      "label": 2,
+      "prediction": 2.644612767565579
+    },
+    {
+      "id": "621e34ff67b776a240e446d6:2021-07-23:valence",
+      "participant": "621e34ff67b776a240e446d6",
+      "label": 2,
+      "prediction": 2.3327175623076277
+    },
+    {
+      "id": "621e34ff67b776a240e446d6:2021-07-25:valence",
+      "participant": "621e34ff67b776a240e446d6",
+      "label": 2,
+      "prediction": 2.5913107581326438
+    },
+    {
+      "id": "621e351a67b776a240f6204b:2021-07-15:valence",
+      "participant": "621e351a67b776a240f6204b",
+      "label": 3,
+      "prediction": 2.264729158682077
+    },
+    {
+      "id": "621e351a67b776a240f6204b:2021-07-16:valence",
+      "participant": "621e351a67b776a240f6204b",
+      "label": 3,
+      "prediction": 2.287514717000051
+    },
+    {
+      "id": "621e351a67b776a240f6204b:2021-07-17:valence",
+      "participant": "621e351a67b776a240f6204b",
+      "label": 3,
+      "prediction": 2.4632398304046577
+    },
+    {
+      "id": "621e351a67b776a240f6204b:2021-07-18:valence",
+      "participant": "621e351a67b776a240f6204b",
+      "label": 3,
+      "prediction": 2.53487127489436
+    },
+    {
+      "id": "621e351a67b776a240f6204b:2021-07-19:valence",
+      "participant": "621e351a67b776a240f6204b",
+      "label": 3,
+      "prediction": 2.419415328802236
+    },
+    {
+      "id": "621e351a67b776a240f6204b:2021-07-20:valence",
+      "participant": "621e351a67b776a240f6204b",
+      "label": 3,
+      "prediction": 2.1654070332816624
+    },
+    {
+      "id": "621e351a67b776a240f6204b:2021-07-21:valence",
+      "participant": "621e351a67b776a240f6204b",
+      "label": 3,
+      "prediction": 2.217999815631798
+    },
+    {
+      "id": "621e351a67b776a240f6204b:2021-07-22:valence",
+      "participant": "621e351a67b776a240f6204b",
+      "label": 3,
+      "prediction": 2.3075949864014427
+    },
+    {
+      "id": "621e351a67b776a240f6204b:2021-07-23:valence",
+      "participant": "621e351a67b776a240f6204b",
+      "label": 3,
+      "prediction": 2.1920496207105256
+    },
+    {
+      "id": "621e351a67b776a240f6204b:2021-07-24:valence",
+      "participant": "621e351a67b776a240f6204b",
+      "label": 3,
+      "prediction": 2.3416381637866106
+    },
+    {
+      "id": "621e351a67b776a240f6204b:2021-07-25:valence",
+      "participant": "621e351a67b776a240f6204b",
+      "label": 3,
+      "prediction": 2.295533892473465
+    },
+    {
+      "id": "621e351a67b776a240f6204b:2021-07-26:valence",
+      "participant": "621e351a67b776a240f6204b",
+      "label": 3,
+      "prediction": 2.25744391605555
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-04:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 2,
+      "prediction": 2.413953195458611
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-05:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 2,
+      "prediction": 2.470893355377927
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-06:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 3,
+      "prediction": 2.1262147655687644
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-07:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 3,
+      "prediction": 2.2226915807680423
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-08:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 2,
+      "prediction": 2.298647871246917
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-09:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 2,
+      "prediction": 2.443914151746818
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-10:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 2,
+      "prediction": 2.5410457339359565
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-11:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 3,
+      "prediction": 2.6117853553067856
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-12:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 1,
+      "prediction": 2.2818018124560506
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-13:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 2,
+      "prediction": 2.25309014758676
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-14:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 2,
+      "prediction": 2.1876563062960437
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-15:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 2,
+      "prediction": 2.342373428724287
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-16:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 2,
+      "prediction": 2.1079464019530803
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-17:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 3,
+      "prediction": 2.467585481473884
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-18:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 2,
+      "prediction": 2.384517726408742
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-19:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 2,
+      "prediction": 2.15242210644454
+    },
+    {
+      "id": "621e362467b776a2404ad513:2021-07-20:valence",
+      "participant": "621e362467b776a2404ad513",
+      "label": 2,
+      "prediction": 2.07178014979911
+    },
+    {
+      "id": "621e366567b776a24076a727:2022-01-04:valence",
+      "participant": "621e366567b776a24076a727",
+      "label": 1,
+      "prediction": 2.3376505405776244
+    },
+    {
+      "id": "621e366567b776a24076a727:2022-01-05:valence",
+      "participant": "621e366567b776a24076a727",
+      "label": 2,
+      "prediction": 2.243761654033083
+    },
+    {
+      "id": "621e366567b776a24076a727:2022-01-06:valence",
+      "participant": "621e366567b776a24076a727",
+      "label": 1,
+      "prediction": 2.4715122436792383
+    },
+    {
+      "id": "621e366567b776a24076a727:2022-01-07:valence",
+      "participant": "621e366567b776a24076a727",
+      "label": 2,
+      "prediction": 2.170710451581793
+    },
+    {
+      "id": "621e366567b776a24076a727:2022-01-08:valence",
+      "participant": "621e366567b776a24076a727",
+      "label": 3,
+      "prediction": 2.533806402720663
+    },
+    {
+      "id": "621e366567b776a24076a727:2022-01-09:valence",
+      "participant": "621e366567b776a24076a727",
+      "label": 3,
+      "prediction": 2.422698642580828
+    },
+    {
+      "id": "621e366567b776a24076a727:2022-01-10:valence",
+      "participant": "621e366567b776a24076a727",
+      "label": 1,
+      "prediction": 2.253259013482621
+    },
+    {
+      "id": "621e366567b776a24076a727:2022-01-11:valence",
+      "participant": "621e366567b776a24076a727",
+      "label": 2,
+      "prediction": 2.1953031301702826
+    },
+    {
+      "id": "621e366567b776a24076a727:2022-01-12:valence",
+      "participant": "621e366567b776a24076a727",
+      "label": 2,
+      "prediction": 2.861524966994043
+    },
+    {
+      "id": "621e366567b776a24076a727:2022-01-13:valence",
+      "participant": "621e366567b776a24076a727",
+      "label": 2,
+      "prediction": 2.300300805659942
+    },
+    {
+      "id": "621e366567b776a24076a727:2022-01-14:valence",
+      "participant": "621e366567b776a24076a727",
+      "label": 2,
+      "prediction": 2.3222129356492447
+    },
+    {
+      "id": "621e366567b776a24076a727:2022-01-15:valence",
+      "participant": "621e366567b776a24076a727",
+      "label": 2,
+      "prediction": 2.4048313948484683
+    },
+    {
+      "id": "621e366567b776a24076a727:2022-01-16:valence",
+      "participant": "621e366567b776a24076a727",
+      "label": 2,
+      "prediction": 2.4736437152992106
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-10:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 3,
+      "prediction": 2.403702178260311
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-11:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 3,
+      "prediction": 2.3354080202116156
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-12:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 1,
+      "prediction": 2.146204464905864
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-13:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 2,
+      "prediction": 2.0915690152761166
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-14:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 2,
+      "prediction": 2.23281986243941
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-15:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 2,
+      "prediction": 2.195345182811363
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-16:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 3,
+      "prediction": 2.3534813973752255
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-17:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 2,
+      "prediction": 2.6852602320329018
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-18:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 3,
+      "prediction": 2.4929559941687978
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-19:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 3,
+      "prediction": 2.489223492770474
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-20:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 3,
+      "prediction": 2.279907982469552
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-21:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 1,
+      "prediction": 2.1473402429645407
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-22:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 1,
+      "prediction": 2.2617154008446865
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-23:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 1,
+      "prediction": 2.233129696543132
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-24:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 3,
+      "prediction": 2.363386559868008
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-25:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 3,
+      "prediction": 2.3207275166747863
+    },
+    {
+      "id": "621e36f967b776a240e5e7c9:2021-07-26:valence",
+      "participant": "621e36f967b776a240e5e7c9",
+      "label": 2,
+      "prediction": 2.2285225468123273
+    }
+  ],
+  "checks": {
+    "serialized_model_replay_matches": true,
+    "day_pair_scoring_matches": true
+  },
+  "source": "C:\\Users\\zimux\\Documents\\ChatGPT\\AGENT！\\psych-agent\\studies\\lifesnaps-cohort\\baselines\\runs\\cart-comparison-20261004-054700\\regression\\valence"
+}

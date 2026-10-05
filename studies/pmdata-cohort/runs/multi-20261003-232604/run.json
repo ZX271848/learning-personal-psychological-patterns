@@ -1,0 +1,65 @@
+{
+  "run_id": "multi-20261003-232604",
+  "docs": "/home/zimu/psy/pmdata-cohort/harness/docs",
+  "person_splits": false,
+  "multi": {
+    "root_allowance": 50,
+    "condition_allowance": 25,
+    "depth": 2,
+    "parallel": 40,
+    "workers": 1,
+    "both_sides": true,
+    "role_budget_cny": 2.0,
+    "max_nodes": 200
+  },
+  "budget_cny": 10.0,
+  "parallel": null,
+  "model": "deepseek-flash",
+  "effort": "low",
+  "review": true,
+  "claude_version": "2.1.280 (Claude Code)",
+  "resumed": [
+    {
+      "time": "2026-10-03T21:48:27.175694+00:00",
+      "pending": [
+        "root"
+      ],
+      "spent_before": 0
+    },
+    {
+      "time": "2026-10-03T22:41:17.389810+00:00",
+      "pending": [],
+      "spent_before": 1.5147
+    },
+    {
+      "time": "2026-10-03T23:03:10.130452+00:00",
+      "pending": [
+        "c2-9fb720-low"
+      ],
+      "spent_before": 1.5147
+    },
+    {
+      "time": "2026-10-03T23:30:40.632002+00:00",
+      "pending": [],
+      "spent_before": 2.2926
+    }
+  ],
+  "changes": [
+    {
+      "time": "2026-10-04T00:40",
+      "depth": 2,
+      "why": "user: only the second layer (no depth-3 conditions)"
+    },
+    {
+      "time": "2026-10-04T01:05",
+      "max_nodes": 200,
+      "why": "the tree hit the single-researcher cap of 20 nodes; c2-9fb720-low was stopped and is resumed in its own session"
+    },
+    {
+      "time": "2026-10-04T01:30",
+      "why": "moved to the group server; researchers in parallel (up to 40), one sandbox core each; c2-adf954-high (0.18 CNY, one node registered and removed) discarded and dispatched again there",
+      "discarded_cny": 0.1774,
+      "discarded_node": "node_c6e7d523b7be"
+    }
+  ]
+}

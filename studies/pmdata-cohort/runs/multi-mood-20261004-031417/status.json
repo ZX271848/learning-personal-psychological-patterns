@@ -1,0 +1,273 @@
+{
+  "state": "finished",
+  "run_id": "multi-mood-20261004-031417",
+  "researcher_cny": 5.0616,
+  "review_cny": 1.1464,
+  "roles_done": 19,
+  "roles": [
+    {
+      "role": "root",
+      "scope": null,
+      "resumed": false,
+      "started": "2026-10-04T01:14:17.545013+00:00",
+      "ended": "2026-10-04T01:25:02.631330+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.3878,
+      "messages": 27
+    },
+    {
+      "role": "c2-c7e6fd-low",
+      "scope": [
+        "node_67ca08c7e6fd",
+        "low"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:41.262119+00:00",
+      "ended": "2026-10-04T01:31:46.503695+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.1628,
+      "messages": 17
+    },
+    {
+      "role": "c2-83b2cf-high",
+      "scope": [
+        "node_05068e83b2cf",
+        "high"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:38.868586+00:00",
+      "ended": "2026-10-04T01:33:54.371952+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.2261,
+      "messages": 19
+    },
+    {
+      "role": "c2-83b2cf-low",
+      "scope": [
+        "node_05068e83b2cf",
+        "low"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:39.350512+00:00",
+      "ended": "2026-10-04T01:34:45.821278+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.2105,
+      "messages": 18
+    },
+    {
+      "role": "c2-61f16d-low",
+      "scope": [
+        "node_16198a61f16d",
+        "low"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:39.690596+00:00",
+      "ended": "2026-10-04T01:34:46.111665+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.2063,
+      "messages": 15
+    },
+    {
+      "role": "c2-a2edd2-low",
+      "scope": [
+        "node_2cabeaa2edd2",
+        "low"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:40.918126+00:00",
+      "ended": "2026-10-04T01:34:51.975713+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.2262,
+      "messages": 23
+    },
+    {
+      "role": "c2-a2edd2-high",
+      "scope": [
+        "node_2cabeaa2edd2",
+        "high"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:40.600541+00:00",
+      "ended": "2026-10-04T01:34:56.651858+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.2367,
+      "messages": 18
+    },
+    {
+      "role": "c2-87da24-low",
+      "scope": [
+        "node_6acf7a87da24",
+        "low"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:42.435729+00:00",
+      "ended": "2026-10-04T01:35:03.354702+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.2115,
+      "messages": 19
+    },
+    {
+      "role": "c2-c7e6fd-high",
+      "scope": [
+        "node_67ca08c7e6fd",
+        "high"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:41.039741+00:00",
+      "ended": "2026-10-04T01:35:12.214088+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.2624,
+      "messages": 17
+    },
+    {
+      "role": "c2-d9b894-high",
+      "scope": [
+        "node_119bb3d9b894",
+        "high"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:40.429511+00:00",
+      "ended": "2026-10-04T01:35:31.769896+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.3074,
+      "messages": 20
+    },
+    {
+      "role": "c2-d9b894-low",
+      "scope": [
+        "node_119bb3d9b894",
+        "low"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:40.756427+00:00",
+      "ended": "2026-10-04T01:35:32.790373+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.2237,
+      "messages": 22
+    },
+    {
+      "role": "c2-8c46c1-low",
+      "scope": [
+        "node_3370b18c46c1",
+        "low"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:41.728332+00:00",
+      "ended": "2026-10-04T01:35:43.694795+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.2869,
+      "messages": 26
+    },
+    {
+      "role": "c2-8c46c1-high",
+      "scope": [
+        "node_3370b18c46c1",
+        "high"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:41.041311+00:00",
+      "ended": "2026-10-04T01:36:17.757796+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.2152,
+      "messages": 17
+    },
+    {
+      "role": "c2-0eaad3-high",
+      "scope": [
+        "node_5a69980eaad3",
+        "high"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:41.724878+00:00",
+      "ended": "2026-10-04T01:36:23.797436+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.3249,
+      "messages": 27
+    },
+    {
+      "role": "c2-361984-high",
+      "scope": [
+        "node_105bb6361984",
+        "high"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:37.907512+00:00",
+      "ended": "2026-10-04T01:36:35.047581+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.4125,
+      "messages": 36
+    },
+    {
+      "role": "c2-61f16d-high",
+      "scope": [
+        "node_16198a61f16d",
+        "high"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:39.338370+00:00",
+      "ended": "2026-10-04T01:36:42.096106+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.2802,
+      "messages": 24
+    },
+    {
+      "role": "c2-0eaad3-low",
+      "scope": [
+        "node_5a69980eaad3",
+        "low"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:40.602255+00:00",
+      "ended": "2026-10-04T01:41:17.925904+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.2706,
+      "messages": 29
+    },
+    {
+      "role": "c2-87da24-high",
+      "scope": [
+        "node_6acf7a87da24",
+        "high"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:41.457580+00:00",
+      "ended": "2026-10-04T01:43:33.859579+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.2843,
+      "messages": 31
+    },
+    {
+      "role": "c2-361984-low",
+      "scope": [
+        "node_105bb6361984",
+        "low"
+      ],
+      "resumed": false,
+      "started": "2026-10-04T01:26:39.890830+00:00",
+      "ended": "2026-10-04T01:46:07.554160+00:00",
+      "exit_code": 0,
+      "stop_reason": "finished",
+      "cny": 0.3256,
+      "messages": 26
+    }
+  ],
+  "updated": "2026-10-04T01:46:11.801207+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "target": "mood",
+  "validation_counts": {
+    "positive": 9,
+    "negative": 4,
+    "zero": 3,
+    "no_comparison": 0
+  },
+  "test_counts": {
+    "positive": 10,
+    "negative": 3,
+    "zero": 3,
+    "no_comparison": 0
+  },
+  "note": "Signs of observed net pair excess, not significance. No person-level delivery filter was used."
+}

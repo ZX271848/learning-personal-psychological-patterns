@@ -1,0 +1,38 @@
+{
+  "run_id": "multi-valence-20261004-041807",
+  "target": "valence",
+  "docs": "/home/zimu/psy/lifesnaps-cohort/harness/docs",
+  "person_splits": false,
+  "multi": {
+    "max_nodes": 200,
+    "root_allowance": 50,
+    "condition_allowance": 25,
+    "depth": 2,
+    "parallel": 40,
+    "workers": 1,
+    "both_sides": true,
+    "role_budget_cny": 2.0
+  },
+  "budget_cny": 10.0,
+  "parallel": null,
+  "model": "deepseek-flash",
+  "effort": "low",
+  "review": true,
+  "claude_version": "2.1.280 (Claude Code)",
+  "changes": [
+    {
+      "time": "2026-10-04T02:59:40.132890+00:00",
+      "reopened_role": "c2-b2ef8f-high",
+      "why": "ended without calling finish (the model ended its turn mid-sentence, nothing registered); resumed in its own session at the user request"
+    }
+  ],
+  "resumed": [
+    {
+      "time": "2026-10-04T02:59:40.231304+00:00",
+      "pending": [
+        "c2-b2ef8f-high"
+      ],
+      "spent_before": 3.1212
+    }
+  ]
+}

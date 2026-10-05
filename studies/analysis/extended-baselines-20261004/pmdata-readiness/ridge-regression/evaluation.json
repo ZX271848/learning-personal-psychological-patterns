@@ -1,0 +1,2363 @@
+{
+  "selection": {
+    "configuration": {
+      "lambda_global": 100.0
+    },
+    "margin": null,
+    "validation": {
+      "macro_mse": 2.968235263303413
+    }
+  },
+  "frozen_sha256": "dd078f0368b76aa557a11bdbde12cb7ee1f85fdb7497c078864013bac66e2041",
+  "test": {
+    "summary": {
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 8,
+      "negative": 7,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5528756798807408,
+      "pooled_in_claim_accuracy": 0.5638681431882565,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.052749369409602814,
+      "pooled_wins_ties_losses": [
+        1547,
+        1285,
+        1051
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 3.2401217228875945,
+      "macro_mae": 1.3457680626009485
+    },
+    "per_participant": {
+      "p01": {
+        "days": 28,
+        "possible_pairs": 378,
+        "declared_pairs": 378,
+        "wins": 130,
+        "ties": 101,
+        "losses": 147,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.022486772486772486,
+        "in_claim_accuracy": 0.4775132275132275,
+        "mae": 2.2942529332610384,
+        "mse": 5.879450498776598
+      },
+      "p02": {
+        "days": 20,
+        "possible_pairs": 190,
+        "declared_pairs": 190,
+        "wins": 98,
+        "ties": 50,
+        "losses": 42,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.14736842105263157,
+        "in_claim_accuracy": 0.6473684210526316,
+        "mae": 0.7370175771702666,
+        "mse": 0.8980660530774488
+      },
+      "p03": {
+        "days": 16,
+        "possible_pairs": 120,
+        "declared_pairs": 120,
+        "wins": 0,
+        "ties": 120,
+        "losses": 0,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.0,
+        "in_claim_accuracy": 0.5,
+        "mae": 0.11248967938399673,
+        "mse": 0.013648359096440526
+      },
+      "p04": {
+        "days": 29,
+        "possible_pairs": 406,
+        "declared_pairs": 406,
+        "wins": 198,
+        "ties": 117,
+        "losses": 91,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.13177339901477833,
+        "in_claim_accuracy": 0.6317733990147784,
+        "mae": 0.738643247952843,
+        "mse": 0.9724383264076885
+      },
+      "p05": {
+        "days": 27,
+        "possible_pairs": 351,
+        "declared_pairs": 351,
+        "wins": 28,
+        "ties": 279,
+        "losses": 44,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.022792022792022793,
+        "in_claim_accuracy": 0.4772079772079772,
+        "mae": 0.20857476133869013,
+        "mse": 0.10762158979462305
+      },
+      "p06": {
+        "days": 30,
+        "possible_pairs": 435,
+        "declared_pairs": 435,
+        "wins": 248,
+        "ties": 67,
+        "losses": 120,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.1471264367816092,
+        "in_claim_accuracy": 0.6471264367816092,
+        "mae": 1.5664596440892422,
+        "mse": 3.7508931697753933
+      },
+      "p07": {
+        "days": 27,
+        "possible_pairs": 351,
+        "declared_pairs": 351,
+        "wins": 148,
+        "ties": 130,
+        "losses": 73,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.10683760683760683,
+        "in_claim_accuracy": 0.6068376068376068,
+        "mae": 1.6213089912222043,
+        "mse": 3.1636989614490014
+      },
+      "p08": {
+        "days": 21,
+        "possible_pairs": 210,
+        "declared_pairs": 210,
+        "wins": 79,
+        "ties": 48,
+        "losses": 83,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.009523809523809525,
+        "in_claim_accuracy": 0.49047619047619045,
+        "mae": 1.094673321463203,
+        "mse": 2.0146942867712236
+      },
+      "p09": {
+        "days": 21,
+        "possible_pairs": 210,
+        "declared_pairs": 210,
+        "wins": 68,
+        "ties": 53,
+        "losses": 89,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.05,
+        "in_claim_accuracy": 0.45,
+        "mae": 0.814924078750837,
+        "mse": 1.1942938536551255
+      },
+      "p10": {
+        "days": 19,
+        "possible_pairs": 171,
+        "declared_pairs": 171,
+        "wins": 65,
+        "ties": 33,
+        "losses": 73,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.023391812865497075,
+        "in_claim_accuracy": 0.4766081871345029,
+        "mae": 1.6367080446362288,
+        "mse": 3.930138896788001
+      },
+      "p11": {
+        "days": 22,
+        "possible_pairs": 231,
+        "declared_pairs": 231,
+        "wins": 137,
+        "ties": 31,
+        "losses": 63,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.16017316017316016,
+        "in_claim_accuracy": 0.6601731601731602,
+        "mae": 1.535477092000083,
+        "mse": 3.505016712725212
+      },
+      "p12": {
+        "days": 17,
+        "possible_pairs": 136,
+        "declared_pairs": 136,
+        "wins": 91,
+        "ties": 16,
+        "losses": 29,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.22794117647058823,
+        "in_claim_accuracy": 0.7279411764705882,
+        "mae": 2.248622960439493,
+        "mse": 7.332027329037167
+      },
+      "p13": {
+        "days": 14,
+        "possible_pairs": 91,
+        "declared_pairs": 87,
+        "wins": 39,
+        "ties": 17,
+        "losses": 31,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.04395604395604396,
+        "in_claim_accuracy": 0.5459770114942529,
+        "mae": 2.9727197585172584,
+        "mse": 11.5376331760916
+      },
+      "p14": {
+        "days": 25,
+        "possible_pairs": 300,
+        "declared_pairs": 300,
+        "wins": 143,
+        "ties": 112,
+        "losses": 45,
+        "conflict_pairs": 0,
+        "all_pair_excess": 0.16333333333333333,
+        "in_claim_accuracy": 0.6633333333333333,
+        "mae": 1.0968859098991453,
+        "mse": 1.7317889071079968
+      },
+      "p15": {
+        "days": 19,
+        "possible_pairs": 171,
+        "declared_pairs": 171,
+        "wins": 52,
+        "ties": 50,
+        "losses": 69,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.049707602339181284,
+        "in_claim_accuracy": 0.4502923976608187,
+        "mae": 1.916994789765832,
+        "mse": 4.661478128977819
+      },
+      "p16": {
+        "days": 17,
+        "possible_pairs": 136,
+        "declared_pairs": 136,
+        "wins": 23,
+        "ties": 61,
+        "losses": 52,
+        "conflict_pairs": 0,
+        "all_pair_excess": -0.10661764705882353,
+        "in_claim_accuracy": 0.39338235294117646,
+        "mae": 0.9365362117248125,
+        "mse": 1.149059316670172
+      }
+    }
+  },
+  "test_predictions": [
+    {
+      "id": "p01:2020-03-01:original_readiness",
+      "participant": "p01",
+      "label": 6,
+      "prediction": 4.93695425956712
+    },
+    {
+      "id": "p01:2020-03-02:original_readiness",
+      "participant": "p01",
+      "label": 3,
+      "prediction": 4.875252188499079
+    },
+    {
+      "id": "p01:2020-03-03:original_readiness",
+      "participant": "p01",
+      "label": 6,
+      "prediction": 4.900355066464534
+    },
+    {
+      "id": "p01:2020-03-04:original_readiness",
+      "participant": "p01",
+      "label": 7,
+      "prediction": 4.895661549999275
+    },
+    {
+      "id": "p01:2020-03-05:original_readiness",
+      "participant": "p01",
+      "label": 8,
+      "prediction": 4.990171205753219
+    },
+    {
+      "id": "p01:2020-03-06:original_readiness",
+      "participant": "p01",
+      "label": 2,
+      "prediction": 4.889213456393314
+    },
+    {
+      "id": "p01:2020-03-07:original_readiness",
+      "participant": "p01",
+      "label": 6,
+      "prediction": 4.905913627987345
+    },
+    {
+      "id": "p01:2020-03-08:original_readiness",
+      "participant": "p01",
+      "label": 7,
+      "prediction": 4.895236621846638
+    },
+    {
+      "id": "p01:2020-03-09:original_readiness",
+      "participant": "p01",
+      "label": 7,
+      "prediction": 4.873053893288674
+    },
+    {
+      "id": "p01:2020-03-10:original_readiness",
+      "participant": "p01",
+      "label": 8,
+      "prediction": 4.940516470417875
+    },
+    {
+      "id": "p01:2020-03-12:original_readiness",
+      "participant": "p01",
+      "label": 7,
+      "prediction": 4.882626637858111
+    },
+    {
+      "id": "p01:2020-03-13:original_readiness",
+      "participant": "p01",
+      "label": 8,
+      "prediction": 4.87637048936173
+    },
+    {
+      "id": "p01:2020-03-14:original_readiness",
+      "participant": "p01",
+      "label": 8,
+      "prediction": 4.920413292859321
+    },
+    {
+      "id": "p01:2020-03-15:original_readiness",
+      "participant": "p01",
+      "label": 4,
+      "prediction": 4.879555480613527
+    },
+    {
+      "id": "p01:2020-03-16:original_readiness",
+      "participant": "p01",
+      "label": 6,
+      "prediction": 4.880676202778659
+    },
+    {
+      "id": "p01:2020-03-17:original_readiness",
+      "participant": "p01",
+      "label": 7,
+      "prediction": 4.934568708045116
+    },
+    {
+      "id": "p01:2020-03-18:original_readiness",
+      "participant": "p01",
+      "label": 7,
+      "prediction": 4.883783018548738
+    },
+    {
+      "id": "p01:2020-03-19:original_readiness",
+      "participant": "p01",
+      "label": 7,
+      "prediction": 4.883007538972826
+    },
+    {
+      "id": "p01:2020-03-20:original_readiness",
+      "participant": "p01",
+      "label": 7,
+      "prediction": 4.881680467501593
+    },
+    {
+      "id": "p01:2020-03-21:original_readiness",
+      "participant": "p01",
+      "label": 7,
+      "prediction": 4.928719701442801
+    },
+    {
+      "id": "p01:2020-03-22:original_readiness",
+      "participant": "p01",
+      "label": 8,
+      "prediction": 4.858881986288961
+    },
+    {
+      "id": "p01:2020-03-23:original_readiness",
+      "participant": "p01",
+      "label": 8,
+      "prediction": 4.868654463996707
+    },
+    {
+      "id": "p01:2020-03-24:original_readiness",
+      "participant": "p01",
+      "label": 8,
+      "prediction": 4.8804711017930575
+    },
+    {
+      "id": "p01:2020-03-25:original_readiness",
+      "participant": "p01",
+      "label": 8,
+      "prediction": 4.885239465486959
+    },
+    {
+      "id": "p01:2020-03-27:original_readiness",
+      "participant": "p01",
+      "label": 6,
+      "prediction": 4.877655552393553
+    },
+    {
+      "id": "p01:2020-03-28:original_readiness",
+      "participant": "p01",
+      "label": 8,
+      "prediction": 4.914213607738797
+    },
+    {
+      "id": "p01:2020-03-29:original_readiness",
+      "participant": "p01",
+      "label": 8,
+      "prediction": 4.84850433675803
+    },
+    {
+      "id": "p01:2020-03-30:original_readiness",
+      "participant": "p01",
+      "label": 8,
+      "prediction": 4.86160972704721
+    },
+    {
+      "id": "p02:2020-02-28:original_readiness",
+      "participant": "p02",
+      "label": 5,
+      "prediction": 4.844863306024191
+    },
+    {
+      "id": "p02:2020-02-29:original_readiness",
+      "participant": "p02",
+      "label": 6,
+      "prediction": 4.9689099156215155
+    },
+    {
+      "id": "p02:2020-03-01:original_readiness",
+      "participant": "p02",
+      "label": 6,
+      "prediction": 4.869555084492809
+    },
+    {
+      "id": "p02:2020-03-02:original_readiness",
+      "participant": "p02",
+      "label": 6,
+      "prediction": 4.963764553591022
+    },
+    {
+      "id": "p02:2020-03-03:original_readiness",
+      "participant": "p02",
+      "label": 6,
+      "prediction": 4.971324181260066
+    },
+    {
+      "id": "p02:2020-03-04:original_readiness",
+      "participant": "p02",
+      "label": 5,
+      "prediction": 4.927503301555217
+    },
+    {
+      "id": "p02:2020-03-06:original_readiness",
+      "participant": "p02",
+      "label": 5,
+      "prediction": 4.9476439489527175
+    },
+    {
+      "id": "p02:2020-03-07:original_readiness",
+      "participant": "p02",
+      "label": 5,
+      "prediction": 4.914209566404564
+    },
+    {
+      "id": "p02:2020-03-08:original_readiness",
+      "participant": "p02",
+      "label": 4,
+      "prediction": 4.89103165363834
+    },
+    {
+      "id": "p02:2020-03-11:original_readiness",
+      "participant": "p02",
+      "label": 5,
+      "prediction": 4.935657872353664
+    },
+    {
+      "id": "p02:2020-03-13:original_readiness",
+      "participant": "p02",
+      "label": 4,
+      "prediction": 4.927845925463404
+    },
+    {
+      "id": "p02:2020-03-17:original_readiness",
+      "participant": "p02",
+      "label": 5,
+      "prediction": 4.924943547465741
+    },
+    {
+      "id": "p02:2020-03-19:original_readiness",
+      "participant": "p02",
+      "label": 6,
+      "prediction": 4.99296833055738
+    },
+    {
+      "id": "p02:2020-03-20:original_readiness",
+      "participant": "p02",
+      "label": 4,
+      "prediction": 5.311755505738248
+    },
+    {
+      "id": "p02:2020-03-21:original_readiness",
+      "participant": "p02",
+      "label": 4,
+      "prediction": 4.8707138270733
+    },
+    {
+      "id": "p02:2020-03-23:original_readiness",
+      "participant": "p02",
+      "label": 6,
+      "prediction": 4.965758678224723
+    },
+    {
+      "id": "p02:2020-03-25:original_readiness",
+      "participant": "p02",
+      "label": 5,
+      "prediction": 4.92003341040757
+    },
+    {
+      "id": "p02:2020-03-26:original_readiness",
+      "participant": "p02",
+      "label": 5,
+      "prediction": 4.910108625652915
+    },
+    {
+      "id": "p02:2020-03-29:original_readiness",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 4.871324877835108
+    },
+    {
+      "id": "p02:2020-03-30:original_readiness",
+      "participant": "p02",
+      "label": 3,
+      "prediction": 4.924924076221024
+    },
+    {
+      "id": "p03:2020-02-14:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.87786874845816
+    },
+    {
+      "id": "p03:2020-02-15:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.893056580620221
+    },
+    {
+      "id": "p03:2020-02-18:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.912911981229785
+    },
+    {
+      "id": "p03:2020-02-20:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.901551805297534
+    },
+    {
+      "id": "p03:2020-02-21:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.909226054195488
+    },
+    {
+      "id": "p03:2020-02-23:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.8438538017337605
+    },
+    {
+      "id": "p03:2020-02-24:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.939117312953213
+    },
+    {
+      "id": "p03:2020-02-26:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.919269839163325
+    },
+    {
+      "id": "p03:2020-03-04:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.895404889189518
+    },
+    {
+      "id": "p03:2020-03-06:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.905835399325309
+    },
+    {
+      "id": "p03:2020-03-08:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.8521010413474706
+    },
+    {
+      "id": "p03:2020-03-10:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.933493290601805
+    },
+    {
+      "id": "p03:2020-03-17:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.859819213881927
+    },
+    {
+      "id": "p03:2020-03-19:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.8503618128178765
+    },
+    {
+      "id": "p03:2020-03-24:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.870759800968017
+    },
+    {
+      "id": "p03:2020-03-30:original_readiness",
+      "participant": "p03",
+      "label": 5,
+      "prediction": 4.835533558072642
+    },
+    {
+      "id": "p04:2020-03-01:original_readiness",
+      "participant": "p04",
+      "label": 4,
+      "prediction": 4.855838801658561
+    },
+    {
+      "id": "p04:2020-03-02:original_readiness",
+      "participant": "p04",
+      "label": 2,
+      "prediction": 4.849015864585889
+    },
+    {
+      "id": "p04:2020-03-03:original_readiness",
+      "participant": "p04",
+      "label": 4,
+      "prediction": 4.874189128146915
+    },
+    {
+      "id": "p04:2020-03-04:original_readiness",
+      "participant": "p04",
+      "label": 5,
+      "prediction": 4.9029584343631925
+    },
+    {
+      "id": "p04:2020-03-05:original_readiness",
+      "participant": "p04",
+      "label": 5,
+      "prediction": 4.863324416909483
+    },
+    {
+      "id": "p04:2020-03-07:original_readiness",
+      "participant": "p04",
+      "label": 5,
+      "prediction": 4.855935273794177
+    },
+    {
+      "id": "p04:2020-03-08:original_readiness",
+      "participant": "p04",
+      "label": 6,
+      "prediction": 4.866847813380579
+    },
+    {
+      "id": "p04:2020-03-09:original_readiness",
+      "participant": "p04",
+      "label": 6,
+      "prediction": 4.9247055171328
+    },
+    {
+      "id": "p04:2020-03-10:original_readiness",
+      "participant": "p04",
+      "label": 6,
+      "prediction": 4.9247027346130885
+    },
+    {
+      "id": "p04:2020-03-11:original_readiness",
+      "participant": "p04",
+      "label": 7,
+      "prediction": 4.888205554408701
+    },
+    {
+      "id": "p04:2020-03-12:original_readiness",
+      "participant": "p04",
+      "label": 4,
+      "prediction": 4.8521533636178535
+    },
+    {
+      "id": "p04:2020-03-13:original_readiness",
+      "participant": "p04",
+      "label": 6,
+      "prediction": 4.936111007404319
+    },
+    {
+      "id": "p04:2020-03-14:original_readiness",
+      "participant": "p04",
+      "label": 6,
+      "prediction": 4.840155466777785
+    },
+    {
+      "id": "p04:2020-03-15:original_readiness",
+      "participant": "p04",
+      "label": 5,
+      "prediction": 4.859521146556014
+    },
+    {
+      "id": "p04:2020-03-16:original_readiness",
+      "participant": "p04",
+      "label": 5,
+      "prediction": 4.863749810694254
+    },
+    {
+      "id": "p04:2020-03-17:original_readiness",
+      "participant": "p04",
+      "label": 6,
+      "prediction": 4.891830062256948
+    },
+    {
+      "id": "p04:2020-03-18:original_readiness",
+      "participant": "p04",
+      "label": 5,
+      "prediction": 4.913797530263329
+    },
+    {
+      "id": "p04:2020-03-19:original_readiness",
+      "participant": "p04",
+      "label": 6,
+      "prediction": 4.894189416479643
+    },
+    {
+      "id": "p04:2020-03-20:original_readiness",
+      "participant": "p04",
+      "label": 5,
+      "prediction": 4.883498208148212
+    },
+    {
+      "id": "p04:2020-03-21:original_readiness",
+      "participant": "p04",
+      "label": 5,
+      "prediction": 4.82317109973933
+    },
+    {
+      "id": "p04:2020-03-22:original_readiness",
+      "participant": "p04",
+      "label": 4,
+      "prediction": 4.834204288702106
+    },
+    {
+      "id": "p04:2020-03-23:original_readiness",
+      "participant": "p04",
+      "label": 5,
+      "prediction": 4.947398523945398
+    },
+    {
+      "id": "p04:2020-03-24:original_readiness",
+      "participant": "p04",
+      "label": 4,
+      "prediction": 4.905924430765781
+    },
+    {
+      "id": "p04:2020-03-25:original_readiness",
+      "participant": "p04",
+      "label": 5,
+      "prediction": 4.903021127915105
+    },
+    {
+      "id": "p04:2020-03-26:original_readiness",
+      "participant": "p04",
+      "label": 5,
+      "prediction": 4.921312230817133
+    },
+    {
+      "id": "p04:2020-03-27:original_readiness",
+      "participant": "p04",
+      "label": 6,
+      "prediction": 4.876521640728522
+    },
+    {
+      "id": "p04:2020-03-28:original_readiness",
+      "participant": "p04",
+      "label": 5,
+      "prediction": 4.923919121684986
+    },
+    {
+      "id": "p04:2020-03-29:original_readiness",
+      "participant": "p04",
+      "label": 4,
+      "prediction": 4.865370598459462
+    },
+    {
+      "id": "p04:2020-03-30:original_readiness",
+      "participant": "p04",
+      "label": 6,
+      "prediction": 4.911166147291119
+    },
+    {
+      "id": "p05:2020-03-01:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.899993047903414
+    },
+    {
+      "id": "p05:2020-03-03:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.920740516813925
+    },
+    {
+      "id": "p05:2020-03-04:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.943133673391245
+    },
+    {
+      "id": "p05:2020-03-05:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.537492005444486
+    },
+    {
+      "id": "p05:2020-03-06:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.837997444451517
+    },
+    {
+      "id": "p05:2020-03-07:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.866006509494535
+    },
+    {
+      "id": "p05:2020-03-08:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.876359062180779
+    },
+    {
+      "id": "p05:2020-03-09:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.909231653228776
+    },
+    {
+      "id": "p05:2020-03-10:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.886857615082614
+    },
+    {
+      "id": "p05:2020-03-11:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.881951773197983
+    },
+    {
+      "id": "p05:2020-03-12:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.902943360398822
+    },
+    {
+      "id": "p05:2020-03-13:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.912459111421052
+    },
+    {
+      "id": "p05:2020-03-15:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.892421181052234
+    },
+    {
+      "id": "p05:2020-03-16:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.9074985852392885
+    },
+    {
+      "id": "p05:2020-03-17:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.921470057324754
+    },
+    {
+      "id": "p05:2020-03-18:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.926882931714492
+    },
+    {
+      "id": "p05:2020-03-19:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.876251689290656
+    },
+    {
+      "id": "p05:2020-03-20:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.876943736087546
+    },
+    {
+      "id": "p05:2020-03-21:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.8696968279904835
+    },
+    {
+      "id": "p05:2020-03-22:original_readiness",
+      "participant": "p05",
+      "label": 4,
+      "prediction": 4.912235985890537
+    },
+    {
+      "id": "p05:2020-03-23:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.892598832505864
+    },
+    {
+      "id": "p05:2020-03-24:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.873653181542401
+    },
+    {
+      "id": "p05:2020-03-25:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.868437164201645
+    },
+    {
+      "id": "p05:2020-03-27:original_readiness",
+      "participant": "p05",
+      "label": 4,
+      "prediction": 4.892935185881519
+    },
+    {
+      "id": "p05:2020-03-28:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.902626734155187
+    },
+    {
+      "id": "p05:2020-03-29:original_readiness",
+      "participant": "p05",
+      "label": 5,
+      "prediction": 4.874402622523439
+    },
+    {
+      "id": "p05:2020-03-30:original_readiness",
+      "participant": "p05",
+      "label": 4,
+      "prediction": 4.884396701009718
+    },
+    {
+      "id": "p06:2020-02-29:original_readiness",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 4.873870460158281
+    },
+    {
+      "id": "p06:2020-03-01:original_readiness",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 4.876593029776173
+    },
+    {
+      "id": "p06:2020-03-02:original_readiness",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 4.927004021071741
+    },
+    {
+      "id": "p06:2020-03-03:original_readiness",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 4.911914571883677
+    },
+    {
+      "id": "p06:2020-03-04:original_readiness",
+      "participant": "p06",
+      "label": 6,
+      "prediction": 4.993298454082807
+    },
+    {
+      "id": "p06:2020-03-05:original_readiness",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 4.896595054071556
+    },
+    {
+      "id": "p06:2020-03-06:original_readiness",
+      "participant": "p06",
+      "label": 6,
+      "prediction": 4.923290934844956
+    },
+    {
+      "id": "p06:2020-03-07:original_readiness",
+      "participant": "p06",
+      "label": 5,
+      "prediction": 4.867096402350286
+    },
+    {
+      "id": "p06:2020-03-08:original_readiness",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 4.861573895047779
+    },
+    {
+      "id": "p06:2020-03-09:original_readiness",
+      "participant": "p06",
+      "label": 7,
+      "prediction": 4.961012097662739
+    },
+    {
+      "id": "p06:2020-03-10:original_readiness",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 4.904345296739796
+    },
+    {
+      "id": "p06:2020-03-11:original_readiness",
+      "participant": "p06",
+      "label": 6,
+      "prediction": 4.938669300054141
+    },
+    {
+      "id": "p06:2020-03-12:original_readiness",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 4.906220595023686
+    },
+    {
+      "id": "p06:2020-03-13:original_readiness",
+      "participant": "p06",
+      "label": 5,
+      "prediction": 4.931223820138587
+    },
+    {
+      "id": "p06:2020-03-14:original_readiness",
+      "participant": "p06",
+      "label": 0,
+      "prediction": 4.850458182341983
+    },
+    {
+      "id": "p06:2020-03-16:original_readiness",
+      "participant": "p06",
+      "label": 6,
+      "prediction": 4.914455598404411
+    },
+    {
+      "id": "p06:2020-03-17:original_readiness",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 4.90084080673782
+    },
+    {
+      "id": "p06:2020-03-18:original_readiness",
+      "participant": "p06",
+      "label": 2,
+      "prediction": 4.944877918111868
+    },
+    {
+      "id": "p06:2020-03-19:original_readiness",
+      "participant": "p06",
+      "label": 6,
+      "prediction": 4.889761472086504
+    },
+    {
+      "id": "p06:2020-03-20:original_readiness",
+      "participant": "p06",
+      "label": 5,
+      "prediction": 4.901558440457397
+    },
+    {
+      "id": "p06:2020-03-21:original_readiness",
+      "participant": "p06",
+      "label": 5,
+      "prediction": 4.9375975170285225
+    },
+    {
+      "id": "p06:2020-03-22:original_readiness",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 4.894968929753887
+    },
+    {
+      "id": "p06:2020-03-23:original_readiness",
+      "participant": "p06",
+      "label": 5,
+      "prediction": 4.927496200454225
+    },
+    {
+      "id": "p06:2020-03-24:original_readiness",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 4.899847909687902
+    },
+    {
+      "id": "p06:2020-03-25:original_readiness",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 4.9001227116319175
+    },
+    {
+      "id": "p06:2020-03-26:original_readiness",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 4.9575375817711125
+    },
+    {
+      "id": "p06:2020-03-27:original_readiness",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 4.88337150130652
+    },
+    {
+      "id": "p06:2020-03-28:original_readiness",
+      "participant": "p06",
+      "label": 3,
+      "prediction": 4.894426618270942
+    },
+    {
+      "id": "p06:2020-03-29:original_readiness",
+      "participant": "p06",
+      "label": 4,
+      "prediction": 4.8529864711481325
+    },
+    {
+      "id": "p06:2020-03-30:original_readiness",
+      "participant": "p06",
+      "label": 5,
+      "prediction": 4.958305994292937
+    },
+    {
+      "id": "p07:2020-02-28:original_readiness",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 4.934953736433359
+    },
+    {
+      "id": "p07:2020-02-29:original_readiness",
+      "participant": "p07",
+      "label": 5,
+      "prediction": 4.95386308410463
+    },
+    {
+      "id": "p07:2020-03-01:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.832465796220052
+    },
+    {
+      "id": "p07:2020-03-02:original_readiness",
+      "participant": "p07",
+      "label": 2,
+      "prediction": 4.90876380234307
+    },
+    {
+      "id": "p07:2020-03-03:original_readiness",
+      "participant": "p07",
+      "label": 2,
+      "prediction": 4.912632660653946
+    },
+    {
+      "id": "p07:2020-03-04:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.924918031283391
+    },
+    {
+      "id": "p07:2020-03-05:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.917337504464666
+    },
+    {
+      "id": "p07:2020-03-06:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.860388640984935
+    },
+    {
+      "id": "p07:2020-03-07:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.876716481908598
+    },
+    {
+      "id": "p07:2020-03-09:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.902233808958722
+    },
+    {
+      "id": "p07:2020-03-10:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.895335005911225
+    },
+    {
+      "id": "p07:2020-03-11:original_readiness",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 4.949648218069433
+    },
+    {
+      "id": "p07:2020-03-12:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.935793072311323
+    },
+    {
+      "id": "p07:2020-03-13:original_readiness",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 4.880516023147431
+    },
+    {
+      "id": "p07:2020-03-14:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.923220073311537
+    },
+    {
+      "id": "p07:2020-03-15:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.865629613793116
+    },
+    {
+      "id": "p07:2020-03-17:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.936443308288565
+    },
+    {
+      "id": "p07:2020-03-18:original_readiness",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 4.940940406383043
+    },
+    {
+      "id": "p07:2020-03-19:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.902506276462302
+    },
+    {
+      "id": "p07:2020-03-20:original_readiness",
+      "participant": "p07",
+      "label": 5,
+      "prediction": 4.931120540511348
+    },
+    {
+      "id": "p07:2020-03-21:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.965184940742109
+    },
+    {
+      "id": "p07:2020-03-22:original_readiness",
+      "participant": "p07",
+      "label": 2,
+      "prediction": 4.864603171632528
+    },
+    {
+      "id": "p07:2020-03-24:original_readiness",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 4.957304794707892
+    },
+    {
+      "id": "p07:2020-03-25:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.878192689255613
+    },
+    {
+      "id": "p07:2020-03-26:original_readiness",
+      "participant": "p07",
+      "label": 3,
+      "prediction": 4.934012044800399
+    },
+    {
+      "id": "p07:2020-03-28:original_readiness",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 4.896544686514902
+    },
+    {
+      "id": "p07:2020-03-29:original_readiness",
+      "participant": "p07",
+      "label": 4,
+      "prediction": 4.864041599033344
+    },
+    {
+      "id": "p08:2020-02-26:original_readiness",
+      "participant": "p08",
+      "label": 5,
+      "prediction": 4.926771519328224
+    },
+    {
+      "id": "p08:2020-02-27:original_readiness",
+      "participant": "p08",
+      "label": 5,
+      "prediction": 4.952794756738411
+    },
+    {
+      "id": "p08:2020-02-28:original_readiness",
+      "participant": "p08",
+      "label": 5,
+      "prediction": 4.961412027734176
+    },
+    {
+      "id": "p08:2020-02-29:original_readiness",
+      "participant": "p08",
+      "label": 6,
+      "prediction": 4.926782618757614
+    },
+    {
+      "id": "p08:2020-03-02:original_readiness",
+      "participant": "p08",
+      "label": 6,
+      "prediction": 4.942885425005821
+    },
+    {
+      "id": "p08:2020-03-03:original_readiness",
+      "participant": "p08",
+      "label": 6,
+      "prediction": 4.930824711211039
+    },
+    {
+      "id": "p08:2020-03-05:original_readiness",
+      "participant": "p08",
+      "label": 6,
+      "prediction": 4.943133558991057
+    },
+    {
+      "id": "p08:2020-03-06:original_readiness",
+      "participant": "p08",
+      "label": 5,
+      "prediction": 4.940928031107356
+    },
+    {
+      "id": "p08:2020-03-07:original_readiness",
+      "participant": "p08",
+      "label": 5,
+      "prediction": 4.934925741354717
+    },
+    {
+      "id": "p08:2020-03-09:original_readiness",
+      "participant": "p08",
+      "label": 7,
+      "prediction": 4.95056056394761
+    },
+    {
+      "id": "p08:2020-03-12:original_readiness",
+      "participant": "p08",
+      "label": 7,
+      "prediction": 4.972820396215901
+    },
+    {
+      "id": "p08:2020-03-14:original_readiness",
+      "participant": "p08",
+      "label": 7,
+      "prediction": 4.88006656365804
+    },
+    {
+      "id": "p08:2020-03-15:original_readiness",
+      "participant": "p08",
+      "label": 6,
+      "prediction": 4.9663104659489
+    },
+    {
+      "id": "p08:2020-03-17:original_readiness",
+      "participant": "p08",
+      "label": 6,
+      "prediction": 4.948916030161546
+    },
+    {
+      "id": "p08:2020-03-19:original_readiness",
+      "participant": "p08",
+      "label": 6,
+      "prediction": 4.951501041518276
+    },
+    {
+      "id": "p08:2020-03-20:original_readiness",
+      "participant": "p08",
+      "label": 8,
+      "prediction": 4.9273257512827735
+    },
+    {
+      "id": "p08:2020-03-21:original_readiness",
+      "participant": "p08",
+      "label": 8,
+      "prediction": 4.938936845809244
+    },
+    {
+      "id": "p08:2020-03-22:original_readiness",
+      "participant": "p08",
+      "label": 6,
+      "prediction": 4.953665116719778
+    },
+    {
+      "id": "p08:2020-03-24:original_readiness",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 4.940196295813858
+    },
+    {
+      "id": "p08:2020-03-25:original_readiness",
+      "participant": "p08",
+      "label": 4,
+      "prediction": 4.9449215358996765
+    },
+    {
+      "id": "p08:2020-03-27:original_readiness",
+      "participant": "p08",
+      "label": 5,
+      "prediction": 4.946416915495789
+    },
+    {
+      "id": "p09:2020-02-26:original_readiness",
+      "participant": "p09",
+      "label": 6,
+      "prediction": 4.869774927114428
+    },
+    {
+      "id": "p09:2020-02-28:original_readiness",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 4.88717155808394
+    },
+    {
+      "id": "p09:2020-02-29:original_readiness",
+      "participant": "p09",
+      "label": 5,
+      "prediction": 4.908155936681655
+    },
+    {
+      "id": "p09:2020-03-01:original_readiness",
+      "participant": "p09",
+      "label": 5,
+      "prediction": 4.878958295461715
+    },
+    {
+      "id": "p09:2020-03-02:original_readiness",
+      "participant": "p09",
+      "label": 5,
+      "prediction": 4.896368433606894
+    },
+    {
+      "id": "p09:2020-03-03:original_readiness",
+      "participant": "p09",
+      "label": 5,
+      "prediction": 4.879942337908221
+    },
+    {
+      "id": "p09:2020-03-04:original_readiness",
+      "participant": "p09",
+      "label": 5,
+      "prediction": 4.914108812535902
+    },
+    {
+      "id": "p09:2020-03-05:original_readiness",
+      "participant": "p09",
+      "label": 5,
+      "prediction": 4.874886924963185
+    },
+    {
+      "id": "p09:2020-03-06:original_readiness",
+      "participant": "p09",
+      "label": 4,
+      "prediction": 4.858072410220409
+    },
+    {
+      "id": "p09:2020-03-07:original_readiness",
+      "participant": "p09",
+      "label": 5,
+      "prediction": 4.935632419734508
+    },
+    {
+      "id": "p09:2020-03-08:original_readiness",
+      "participant": "p09",
+      "label": 2,
+      "prediction": 4.885912616240445
+    },
+    {
+      "id": "p09:2020-03-10:original_readiness",
+      "participant": "p09",
+      "label": 4,
+      "prediction": 4.871978500401361
+    },
+    {
+      "id": "p09:2020-03-14:original_readiness",
+      "participant": "p09",
+      "label": 3,
+      "prediction": 4.926786822727156
+    },
+    {
+      "id": "p09:2020-03-17:original_readiness",
+      "participant": "p09",
+      "label": 4,
+      "prediction": 4.881252962757195
+    },
+    {
+      "id": "p09:2020-03-19:original_readiness",
+      "participant": "p09",
+      "label": 4,
+      "prediction": 4.867116273396103
+    },
+    {
+      "id": "p09:2020-03-20:original_readiness",
+      "participant": "p09",
+      "label": 4,
+      "prediction": 4.9613130477556115
+    },
+    {
+      "id": "p09:2020-03-21:original_readiness",
+      "participant": "p09",
+      "label": 4,
+      "prediction": 4.845986758687194
+    },
+    {
+      "id": "p09:2020-03-24:original_readiness",
+      "participant": "p09",
+      "label": 6,
+      "prediction": 4.804991977893316
+    },
+    {
+      "id": "p09:2020-03-25:original_readiness",
+      "participant": "p09",
+      "label": 6,
+      "prediction": 4.86704639416044
+    },
+    {
+      "id": "p09:2020-03-26:original_readiness",
+      "participant": "p09",
+      "label": 5,
+      "prediction": 4.901803539785011
+    },
+    {
+      "id": "p09:2020-03-30:original_readiness",
+      "participant": "p09",
+      "label": 4,
+      "prediction": 4.859484703343442
+    },
+    {
+      "id": "p10:2020-02-10:original_readiness",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 4.930975396299117
+    },
+    {
+      "id": "p10:2020-02-11:original_readiness",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 4.8872983031318915
+    },
+    {
+      "id": "p10:2020-02-12:original_readiness",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 4.942687696291659
+    },
+    {
+      "id": "p10:2020-02-13:original_readiness",
+      "participant": "p10",
+      "label": 5,
+      "prediction": 4.926942919481934
+    },
+    {
+      "id": "p10:2020-02-14:original_readiness",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 4.874276262184044
+    },
+    {
+      "id": "p10:2020-02-15:original_readiness",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 4.897927629843269
+    },
+    {
+      "id": "p10:2020-02-16:original_readiness",
+      "participant": "p10",
+      "label": 4,
+      "prediction": 4.930167086989328
+    },
+    {
+      "id": "p10:2020-02-17:original_readiness",
+      "participant": "p10",
+      "label": 5,
+      "prediction": 4.904863484362675
+    },
+    {
+      "id": "p10:2020-02-18:original_readiness",
+      "participant": "p10",
+      "label": 4,
+      "prediction": 4.9580627345369725
+    },
+    {
+      "id": "p10:2020-02-19:original_readiness",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 4.9416857572389
+    },
+    {
+      "id": "p10:2020-02-20:original_readiness",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 4.929912296370841
+    },
+    {
+      "id": "p10:2020-02-21:original_readiness",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 4.9318057424551665
+    },
+    {
+      "id": "p10:2020-02-23:original_readiness",
+      "participant": "p10",
+      "label": 5,
+      "prediction": 4.881435313619245
+    },
+    {
+      "id": "p10:2020-02-24:original_readiness",
+      "participant": "p10",
+      "label": 3,
+      "prediction": 4.906072151142573
+    },
+    {
+      "id": "p10:2020-02-25:original_readiness",
+      "participant": "p10",
+      "label": 5,
+      "prediction": 4.925027651229977
+    },
+    {
+      "id": "p10:2020-02-26:original_readiness",
+      "participant": "p10",
+      "label": 2,
+      "prediction": 4.924345141054136
+    },
+    {
+      "id": "p10:2020-02-27:original_readiness",
+      "participant": "p10",
+      "label": 4,
+      "prediction": 4.925769066684006
+    },
+    {
+      "id": "p10:2020-02-28:original_readiness",
+      "participant": "p10",
+      "label": 4,
+      "prediction": 4.85947347205008
+    },
+    {
+      "id": "p10:2020-02-29:original_readiness",
+      "participant": "p10",
+      "label": 1,
+      "prediction": 4.8952634805101924
+    },
+    {
+      "id": "p11:2020-02-19:original_readiness",
+      "participant": "p11",
+      "label": 5,
+      "prediction": 4.925829515506281
+    },
+    {
+      "id": "p11:2020-02-20:original_readiness",
+      "participant": "p11",
+      "label": 8,
+      "prediction": 4.935927404155535
+    },
+    {
+      "id": "p11:2020-02-21:original_readiness",
+      "participant": "p11",
+      "label": 6,
+      "prediction": 4.942586156248008
+    },
+    {
+      "id": "p11:2020-02-22:original_readiness",
+      "participant": "p11",
+      "label": 5,
+      "prediction": 4.860187980088257
+    },
+    {
+      "id": "p11:2020-02-23:original_readiness",
+      "participant": "p11",
+      "label": 7,
+      "prediction": 4.931907214536352
+    },
+    {
+      "id": "p11:2020-02-24:original_readiness",
+      "participant": "p11",
+      "label": 7,
+      "prediction": 4.931106709752471
+    },
+    {
+      "id": "p11:2020-02-25:original_readiness",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 4.890635860500981
+    },
+    {
+      "id": "p11:2020-02-26:original_readiness",
+      "participant": "p11",
+      "label": 5,
+      "prediction": 4.879054037049548
+    },
+    {
+      "id": "p11:2020-02-27:original_readiness",
+      "participant": "p11",
+      "label": 4,
+      "prediction": 4.960677638690282
+    },
+    {
+      "id": "p11:2020-02-28:original_readiness",
+      "participant": "p11",
+      "label": 4,
+      "prediction": 4.856614505419255
+    },
+    {
+      "id": "p11:2020-03-02:original_readiness",
+      "participant": "p11",
+      "label": 6,
+      "prediction": 4.885312730961452
+    },
+    {
+      "id": "p11:2020-03-03:original_readiness",
+      "participant": "p11",
+      "label": 8,
+      "prediction": 4.8943284500435205
+    },
+    {
+      "id": "p11:2020-03-04:original_readiness",
+      "participant": "p11",
+      "label": 5,
+      "prediction": 4.904540315373633
+    },
+    {
+      "id": "p11:2020-03-05:original_readiness",
+      "participant": "p11",
+      "label": 4,
+      "prediction": 4.916686449576231
+    },
+    {
+      "id": "p11:2020-03-06:original_readiness",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 4.870405787998162
+    },
+    {
+      "id": "p11:2020-03-07:original_readiness",
+      "participant": "p11",
+      "label": 1,
+      "prediction": 4.887004213415917
+    },
+    {
+      "id": "p11:2020-03-08:original_readiness",
+      "participant": "p11",
+      "label": 2,
+      "prediction": 4.83963094730148
+    },
+    {
+      "id": "p11:2020-03-09:original_readiness",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 4.883573366785037
+    },
+    {
+      "id": "p11:2020-03-10:original_readiness",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 4.890043276263582
+    },
+    {
+      "id": "p11:2020-03-11:original_readiness",
+      "participant": "p11",
+      "label": 5,
+      "prediction": 4.929331799405522
+    },
+    {
+      "id": "p11:2020-03-12:original_readiness",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 4.936083370090674
+    },
+    {
+      "id": "p11:2020-03-13:original_readiness",
+      "participant": "p11",
+      "label": 3,
+      "prediction": 4.869252921080802
+    },
+    {
+      "id": "p12:2020-02-15:original_readiness",
+      "participant": "p12",
+      "label": 6,
+      "prediction": 4.984951532380534
+    },
+    {
+      "id": "p12:2020-02-16:original_readiness",
+      "participant": "p12",
+      "label": 8,
+      "prediction": 4.917696700858591
+    },
+    {
+      "id": "p12:2020-02-19:original_readiness",
+      "participant": "p12",
+      "label": 7,
+      "prediction": 4.929519548216919
+    },
+    {
+      "id": "p12:2020-02-21:original_readiness",
+      "participant": "p12",
+      "label": 5,
+      "prediction": 4.892917792459301
+    },
+    {
+      "id": "p12:2020-02-23:original_readiness",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 4.968797634963368
+    },
+    {
+      "id": "p12:2020-02-24:original_readiness",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 4.888232720742254
+    },
+    {
+      "id": "p12:2020-02-27:original_readiness",
+      "participant": "p12",
+      "label": 4,
+      "prediction": 4.895165293297375
+    },
+    {
+      "id": "p12:2020-02-28:original_readiness",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 4.920488696317482
+    },
+    {
+      "id": "p12:2020-03-02:original_readiness",
+      "participant": "p12",
+      "label": 4,
+      "prediction": 4.896684477785189
+    },
+    {
+      "id": "p12:2020-03-04:original_readiness",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 4.867102224026083
+    },
+    {
+      "id": "p12:2020-03-09:original_readiness",
+      "participant": "p12",
+      "label": 7,
+      "prediction": 4.922170342290817
+    },
+    {
+      "id": "p12:2020-03-17:original_readiness",
+      "participant": "p12",
+      "label": 1,
+      "prediction": 4.890771981338419
+    },
+    {
+      "id": "p12:2020-03-19:original_readiness",
+      "participant": "p12",
+      "label": 0,
+      "prediction": 4.891668063373311
+    },
+    {
+      "id": "p12:2020-03-21:original_readiness",
+      "participant": "p12",
+      "label": 0,
+      "prediction": 4.851884210726244
+    },
+    {
+      "id": "p12:2020-03-22:original_readiness",
+      "participant": "p12",
+      "label": 0,
+      "prediction": 4.804972330525678
+    },
+    {
+      "id": "p12:2020-03-25:original_readiness",
+      "participant": "p12",
+      "label": 3,
+      "prediction": 4.889346987512165
+    },
+    {
+      "id": "p12:2020-03-27:original_readiness",
+      "participant": "p12",
+      "label": 5,
+      "prediction": 4.891268376930024
+    },
+    {
+      "id": "p13:2020-02-11:original_readiness",
+      "participant": "p13",
+      "label": 8,
+      "prediction": 4.832296385715706
+    },
+    {
+      "id": "p13:2020-02-14:original_readiness",
+      "participant": "p13",
+      "label": 8,
+      "prediction": 4.877709155136842
+    },
+    {
+      "id": "p13:2020-02-15:original_readiness",
+      "participant": "p13",
+      "label": 8,
+      "prediction": 4.824056559695171
+    },
+    {
+      "id": "p13:2020-02-18:original_readiness",
+      "participant": "p13",
+      "label": 7,
+      "prediction": 4.926915426543912
+    },
+    {
+      "id": "p13:2020-02-23:original_readiness",
+      "participant": "p13",
+      "label": 7,
+      "prediction": 4.888479715755076
+    },
+    {
+      "id": "p13:2020-02-24:original_readiness",
+      "participant": "p13",
+      "label": 10,
+      "prediction": 4.893677492114195
+    },
+    {
+      "id": "p13:2020-02-26:original_readiness",
+      "participant": "p13",
+      "label": 5,
+      "prediction": 4.891324963460568
+    },
+    {
+      "id": "p13:2020-02-27:original_readiness",
+      "participant": "p13",
+      "label": 10,
+      "prediction": 4.893646039321714
+    },
+    {
+      "id": "p13:2020-02-28:original_readiness",
+      "participant": "p13",
+      "label": 7,
+      "prediction": 4.893246352878427
+    },
+    {
+      "id": "p13:2020-03-02:original_readiness",
+      "participant": "p13",
+      "label": 10,
+      "prediction": 4.893677492114195
+    },
+    {
+      "id": "p13:2020-03-08:original_readiness",
+      "participant": "p13",
+      "label": 10,
+      "prediction": 4.888479715755076
+    },
+    {
+      "id": "p13:2020-03-12:original_readiness",
+      "participant": "p13",
+      "label": 7,
+      "prediction": 4.893646039321714
+    },
+    {
+      "id": "p13:2020-03-18:original_readiness",
+      "participant": "p13",
+      "label": 5,
+      "prediction": 4.891324963460568
+    },
+    {
+      "id": "p13:2020-03-24:original_readiness",
+      "participant": "p13",
+      "label": 8,
+      "prediction": 4.893443079485206
+    },
+    {
+      "id": "p14:2020-03-04:original_readiness",
+      "participant": "p14",
+      "label": 5,
+      "prediction": 4.921626322657558
+    },
+    {
+      "id": "p14:2020-03-05:original_readiness",
+      "participant": "p14",
+      "label": 6,
+      "prediction": 4.8770080469272115
+    },
+    {
+      "id": "p14:2020-03-06:original_readiness",
+      "participant": "p14",
+      "label": 6,
+      "prediction": 4.897430850313913
+    },
+    {
+      "id": "p14:2020-03-07:original_readiness",
+      "participant": "p14",
+      "label": 6,
+      "prediction": 4.857516729471278
+    },
+    {
+      "id": "p14:2020-03-08:original_readiness",
+      "participant": "p14",
+      "label": 7,
+      "prediction": 4.963447619222348
+    },
+    {
+      "id": "p14:2020-03-09:original_readiness",
+      "participant": "p14",
+      "label": 6,
+      "prediction": 4.924556896468184
+    },
+    {
+      "id": "p14:2020-03-10:original_readiness",
+      "participant": "p14",
+      "label": 7,
+      "prediction": 4.893171998215716
+    },
+    {
+      "id": "p14:2020-03-12:original_readiness",
+      "participant": "p14",
+      "label": 8,
+      "prediction": 4.863771634926355
+    },
+    {
+      "id": "p14:2020-03-13:original_readiness",
+      "participant": "p14",
+      "label": 6,
+      "prediction": 4.920381056501028
+    },
+    {
+      "id": "p14:2020-03-14:original_readiness",
+      "participant": "p14",
+      "label": 7,
+      "prediction": 4.972109710673618
+    },
+    {
+      "id": "p14:2020-03-15:original_readiness",
+      "participant": "p14",
+      "label": 6,
+      "prediction": 4.908711978077632
+    },
+    {
+      "id": "p14:2020-03-16:original_readiness",
+      "participant": "p14",
+      "label": 5,
+      "prediction": 4.871635406155351
+    },
+    {
+      "id": "p14:2020-03-17:original_readiness",
+      "participant": "p14",
+      "label": 6,
+      "prediction": 4.907095651898558
+    },
+    {
+      "id": "p14:2020-03-18:original_readiness",
+      "participant": "p14",
+      "label": 5,
+      "prediction": 4.8884231948390005
+    },
+    {
+      "id": "p14:2020-03-19:original_readiness",
+      "participant": "p14",
+      "label": 6,
+      "prediction": 4.945317140398974
+    },
+    {
+      "id": "p14:2020-03-20:original_readiness",
+      "participant": "p14",
+      "label": 5,
+      "prediction": 4.857467785232092
+    },
+    {
+      "id": "p14:2020-03-21:original_readiness",
+      "participant": "p14",
+      "label": 6,
+      "prediction": 4.971012779645888
+    },
+    {
+      "id": "p14:2020-03-22:original_readiness",
+      "participant": "p14",
+      "label": 6,
+      "prediction": 4.937800332351908
+    },
+    {
+      "id": "p14:2020-03-23:original_readiness",
+      "participant": "p14",
+      "label": 5,
+      "prediction": 4.716899916230857
+    },
+    {
+      "id": "p14:2020-03-24:original_readiness",
+      "participant": "p14",
+      "label": 6,
+      "prediction": 4.931825430190878
+    },
+    {
+      "id": "p14:2020-03-25:original_readiness",
+      "participant": "p14",
+      "label": 6,
+      "prediction": 4.940715950722942
+    },
+    {
+      "id": "p14:2020-03-26:original_readiness",
+      "participant": "p14",
+      "label": 6,
+      "prediction": 4.907432476215236
+    },
+    {
+      "id": "p14:2020-03-27:original_readiness",
+      "participant": "p14",
+      "label": 7,
+      "prediction": 4.976959968589363
+    },
+    {
+      "id": "p14:2020-03-29:original_readiness",
+      "participant": "p14",
+      "label": 6,
+      "prediction": 4.875905675885024
+    },
+    {
+      "id": "p14:2020-03-30:original_readiness",
+      "participant": "p14",
+      "label": 5,
+      "prediction": 4.849627700710458
+    },
+    {
+      "id": "p15:2020-02-19:original_readiness",
+      "participant": "p15",
+      "label": 7,
+      "prediction": 4.955656878691824
+    },
+    {
+      "id": "p15:2020-02-22:original_readiness",
+      "participant": "p15",
+      "label": 5,
+      "prediction": 4.944679319530231
+    },
+    {
+      "id": "p15:2020-02-23:original_readiness",
+      "participant": "p15",
+      "label": 7,
+      "prediction": 4.920884042554995
+    },
+    {
+      "id": "p15:2020-02-24:original_readiness",
+      "participant": "p15",
+      "label": 6,
+      "prediction": 4.900955361431271
+    },
+    {
+      "id": "p15:2020-02-26:original_readiness",
+      "participant": "p15",
+      "label": 8,
+      "prediction": 4.945783090906429
+    },
+    {
+      "id": "p15:2020-02-27:original_readiness",
+      "participant": "p15",
+      "label": 7,
+      "prediction": 4.8861430434246245
+    },
+    {
+      "id": "p15:2020-02-28:original_readiness",
+      "participant": "p15",
+      "label": 8,
+      "prediction": 4.939450062267104
+    },
+    {
+      "id": "p15:2020-03-01:original_readiness",
+      "participant": "p15",
+      "label": 7,
+      "prediction": 4.912266203328755
+    },
+    {
+      "id": "p15:2020-03-02:original_readiness",
+      "participant": "p15",
+      "label": 7,
+      "prediction": 4.867774769531207
+    },
+    {
+      "id": "p15:2020-03-17:original_readiness",
+      "participant": "p15",
+      "label": 5,
+      "prediction": 4.934295427929163
+    },
+    {
+      "id": "p15:2020-03-18:original_readiness",
+      "participant": "p15",
+      "label": 7,
+      "prediction": 4.977541565125195
+    },
+    {
+      "id": "p15:2020-03-20:original_readiness",
+      "participant": "p15",
+      "label": 7,
+      "prediction": 4.9238570145575205
+    },
+    {
+      "id": "p15:2020-03-22:original_readiness",
+      "participant": "p15",
+      "label": 7,
+      "prediction": 4.955089729585809
+    },
+    {
+      "id": "p15:2020-03-23:original_readiness",
+      "participant": "p15",
+      "label": 8,
+      "prediction": 4.891924167130472
+    },
+    {
+      "id": "p15:2020-03-26:original_readiness",
+      "participant": "p15",
+      "label": 8,
+      "prediction": 4.880081392358837
+    },
+    {
+      "id": "p15:2020-03-27:original_readiness",
+      "participant": "p15",
+      "label": 7,
+      "prediction": 4.9324080429365145
+    },
+    {
+      "id": "p15:2020-03-28:original_readiness",
+      "participant": "p15",
+      "label": 8,
+      "prediction": 4.938926250009777
+    },
+    {
+      "id": "p15:2020-03-29:original_readiness",
+      "participant": "p15",
+      "label": 6,
+      "prediction": 4.924063844612075
+    },
+    {
+      "id": "p15:2020-03-30:original_readiness",
+      "participant": "p15",
+      "label": 5,
+      "prediction": 4.945318788537397
+    },
+    {
+      "id": "p16:2020-02-11:original_readiness",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 4.919443614589737
+    },
+    {
+      "id": "p16:2020-02-12:original_readiness",
+      "participant": "p16",
+      "label": 5,
+      "prediction": 4.835243186425912
+    },
+    {
+      "id": "p16:2020-02-13:original_readiness",
+      "participant": "p16",
+      "label": 5,
+      "prediction": 4.8649352404042565
+    },
+    {
+      "id": "p16:2020-02-16:original_readiness",
+      "participant": "p16",
+      "label": 5,
+      "prediction": 4.817047641237933
+    },
+    {
+      "id": "p16:2020-02-17:original_readiness",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 4.878551078602061
+    },
+    {
+      "id": "p16:2020-02-18:original_readiness",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 4.839393626062236
+    },
+    {
+      "id": "p16:2020-02-20:original_readiness",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 4.8642516119652655
+    },
+    {
+      "id": "p16:2020-02-22:original_readiness",
+      "participant": "p16",
+      "label": 3,
+      "prediction": 4.973175459625857
+    },
+    {
+      "id": "p16:2020-02-27:original_readiness",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 4.823748426007112
+    },
+    {
+      "id": "p16:2020-02-28:original_readiness",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 4.841700990245245
+    },
+    {
+      "id": "p16:2020-03-05:original_readiness",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 4.901570786274123
+    },
+    {
+      "id": "p16:2020-03-06:original_readiness",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 4.893493646014487
+    },
+    {
+      "id": "p16:2020-03-08:original_readiness",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 4.923089930931624
+    },
+    {
+      "id": "p16:2020-03-11:original_readiness",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 4.879608928269821
+    },
+    {
+      "id": "p16:2020-03-15:original_readiness",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 4.9299458162600445
+    },
+    {
+      "id": "p16:2020-03-17:original_readiness",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 4.860610026418456
+    },
+    {
+      "id": "p16:2020-03-18:original_readiness",
+      "participant": "p16",
+      "label": 4,
+      "prediction": 4.909757726123843
+    }
+  ],
+  "checks": {
+    "serialized_model_replay_matches": true,
+    "day_pair_scoring_matches": true
+  },
+  "source": "C:\\Users\\zimux\\Documents\\ChatGPT\\AGENT！\\psych-agent\\studies\\pmdata-cohort\\baselines\\runs\\cart-conventional-20261004-044712\\readiness"
+}

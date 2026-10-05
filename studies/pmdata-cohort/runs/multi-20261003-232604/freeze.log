@@ -1,0 +1,288 @@
+== fitted cuts, entry threshold 0.8
+  ee1bbd depth 1 | entered     | delivered 10/13 | validation mean 0.052 P(mu>0) 0.959 sigma 0.04 P(new>0) 0.851 | Weekend days carry lower stress than Monday-Friday days
+         test: delivered 0.034 (n 9) | not delivered 0.003 (n 3) | everyone with condition 0.039 (n 13)
+  e26eae depth 1 | entered     | delivered 8/13 | validation mean 0.026 P(mu>0) 0.872 sigma 0.02 P(new>0) 0.772 | Sleeping less than usual goes with higher stress
+         test: delivered -0.016 (n 8) | not delivered -0.022 (n 4) | everyone with condition -0.017 (n 13)
+  9fb720 depth 1 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | More sleep episodes than usual goes with higher stress
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  adf954 depth 1 | not entered | delivered 0/14 | validation mean 0.015 P(mu>0) 0.775 sigma 0.01 P(new>0) 0.722 | Waking later than usual goes with lower stress
+         test: delivered None (n 0) | not delivered 0.024 (n 11) | everyone with condition 0.024 (n 11)
+  939f67 depth 1 | not entered | delivered 0/10 | validation mean 0.007 P(mu>0) 0.572 sigma 0.02 P(new>0) 0.57 | Movement in the small hours goes with lower stress
+         test: delivered None (n 0) | not delivered -0.044 (n 9) | everyone with condition -0.026 (n 12)
+  c72c37 depth 1 | not entered | delivered 0/15 | validation mean 0.008 P(mu>0) 0.626 sigma 0.01 P(new>0) 0.605 | Starting the active day later than usual goes with lower str
+         test: delivered None (n 0) | not delivered 0.057 (n 11) | everyone with condition 0.057 (n 11)
+  da05c0 depth 1 | not entered | delivered 0/15 | validation mean 0.007 P(mu>0) 0.625 sigma 0.01 P(new>0) 0.615 | A busier than usual morning goes with higher stress
+         test: delivered None (n 0) | not delivered -0.009 (n 13) | everyone with condition -0.009 (n 13)
+  6ac640 depth 1 | not entered | delivered 0/14 | validation mean -0.004 P(mu>0) 0.33 sigma 0.01 P(new>0) 0.405 | Going to bed later than usual goes with lower stress
+         test: delivered None (n 0) | not delivered 0.019 (n 12) | everyone with condition 0.019 (n 12)
+  170083 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A higher small-hour heart rate goes with lower stress, on da
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f550d3 depth 2 | not entered | delivered 0/7 | validation mean 0.003 P(mu>0) 0.499 sigma 0.02 P(new>0) 0.518 | A day whose average heart rate runs below the person's usual
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  af52f2 depth 2 | not entered | delivered 0/12 | validation mean -0.006 P(mu>0) 0.345 sigma 0.02 P(new>0) 0.42 | On Monday-Friday, days with more device-classified very-acti
+         test: delivered None (n 0) | not delivered -0.045 (n 9) | everyone with condition -0.042 (n 10)
+  edc558 depth 2 | entered     | delivered 5/6 | validation mean 0.085 P(mu>0) 0.964 sigma 0.03 P(new>0) 0.911 | Nights with time in bed at or below the person's usual carry
+         test: delivered 0.036 (n 5) | not delivered 0.083 (n 1) | everyone with condition 0.044 (n 6)
+  320aa4 depth 2 | not entered | delivered 0/7 | validation mean -0.001 P(mu>0) 0.425 sigma 0.02 P(new>0) 0.466 | A larger-than-usual morning heart-rate rise goes with higher
+         test: delivered None (n 0) | not delivered 0.022 (n 3) | everyone with condition 0.01 (n 7)
+  82bf92 depth 2 | not entered | delivered 0/9 | validation mean -0.002 P(mu>0) 0.414 sigma 0.02 P(new>0) 0.459 | A less active day yesterday goes with higher stress today
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  62e850 depth 2 | not entered | delivered 0/5 | validation mean -0.007 P(mu>0) 0.386 sigma 0.03 P(new>0) 0.436 | Waking earlier than on a usual morning goes with higher stre
+         test: delivered None (n 0) | not delivered 0.021 (n 3) | everyone with condition 0.064 (n 7)
+  db431a depth 2 | entered     | delivered 3/5 | validation mean 0.057 P(mu>0) 0.824 sigma 0.07 P(new>0) 0.723 | Sleeping longer than usual goes with lower stress, on days w
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  25ea30 depth 2 | not entered | delivered 0/9 | validation mean -0.012 P(mu>0) 0.323 sigma 0.04 P(new>0) 0.396 | On Monday-Friday, nights centred earlier than this person's 
+         test: delivered None (n 0) | not delivered 0.128 (n 5) | everyone with condition 0.128 (n 5)
+  a20fba depth 2 | not entered | delivered 0/5 | validation mean 0.008 P(mu>0) 0.55 sigma 0.03 P(new>0) 0.55 | A night sitting earlier than the person's usual sleep phase 
+         test: delivered None (n 0) | not delivered 0.052 (n 4) | everyone with condition 0.054 (n 7)
+  b8735f depth 2 | not entered | delivered 0/8 | validation mean -0.001 P(mu>0) 0.441 sigma 0.02 P(new>0) 0.48 | A quieter previous day goes with higher stress on an early-s
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  41ac43 depth 2 | not entered | delivered 0/11 | validation mean 0.007 P(mu>0) 0.595 sigma 0.01 P(new>0) 0.59 | Nights shorter than this person's own usual carry higher str
+         test: delivered None (n 0) | not delivered 0.046 (n 7) | everyone with condition 0.074 (n 10)
+  42dc1e depth 2 | not entered | delivered 0/5 | validation mean 0.021 P(mu>0) 0.678 sigma 0.03 P(new>0) 0.63 | A larger still portion of the day on a later-than-usual nigh
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  702eda depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Movement in the small hours above the person's usual goes wi
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e8e2f1 depth 2 | entered     | delivered 3/5 | validation mean 0.082 P(mu>0) 0.883 sigma 0.11 P(new>0) 0.749 | Weekend days carry lower stress, on days with late-night mov
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4a20da depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Sleeping less than the person's usual amount for that kind o
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.029 (n 7)
+  99b2c8 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Well past the usual hour: the further the morning starts pas
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.074 (n 6)
+  af7c69 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | The whole sleep episode sits later: midpoint past the person
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  880706 depth 2 | not entered | delivered 0/6 | validation mean 0.013 P(mu>0) 0.62 sigma 0.02 P(new>0) 0.596 | A second late morning: stress is lower when the previous day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  b07bc0 depth 2 | not entered | delivered 0/6 | validation mean 0.004 P(mu>0) 0.512 sigma 0.03 P(new>0) 0.523 | Sleep centred earlier than usual goes with higher stress
+         test: delivered None (n 0) | not delivered 0.023 (n 3) | everyone with condition 0.078 (n 5)
+  5cf16d depth 2 | not entered | delivered 0/5 | validation mean 0.012 P(mu>0) 0.564 sigma 0.06 P(new>0) 0.552 | A later sleep midpoint goes with lower stress, on days with 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c289cd depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | An early-morning heart rate above the person's usual goes wi
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.032 (n 5)
+  1dbb51 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days among short-sleep nights carry lower stress
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.078 (n 7)
+  18960d depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A later day filled with movement above the person's usual go
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.007 (n 5)
+  bdc393 depth 2 | not entered | delivered 0/6 | validation mean 0.004 P(mu>0) 0.516 sigma 0.02 P(new>0) 0.53 | Within late-start days, a shorter night than usual goes with
+         test: delivered None (n 0) | not delivered 0.014 (n 6) | everyone with condition 0.001 (n 9)
+  68d17b depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Rising earlier than the person's own usual time goes with hi
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  990e5c depth 2 | not entered | delivered 0/7 | validation mean 0.004 P(mu>0) 0.495 sigma 0.02 P(new>0) 0.51 | Recent sleep amount below the person's own usual goes with h
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8804b0 depth 2 | entered     | delivered 5/7 | validation mean 0.038 P(mu>0) 0.812 sigma 0.04 P(new>0) 0.73 | On short-sleep nights, waking earlier than usual goes with h
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  b48124 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | More sedentary time than usual goes with higher stress, on d
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  da1d41 depth 2 | entered     | delivered 5/6 | validation mean 0.078 P(mu>0) 0.952 sigma 0.03 P(new>0) 0.896 | Nights no longer than the person's usual carry higher stress
+         test: delivered 0.045 (n 5) | not delivered -0.038 (n 1) | everyone with condition 0.031 (n 6)
+  0aa8db depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Waking earlier than the person's usual goes with higher repo
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d38011 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | A lower resting heart rate than usual goes with higher stres
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  564aae depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days carry lower stress than weekdays
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  46eab1 depth 2 | not entered | delivered 0/10 | validation mean -0.002 P(mu>0) 0.414 sigma 0.02 P(new>0) 0.461 | A previous late evening spent still precedes a more stressfu
+         test: delivered None (n 0) | not delivered -0.035 (n 4) | everyone with condition -0.016 (n 6)
+  ff50a9 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Within quiet mornings, Saturday and Sunday carry lower repor
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.022 (n 5)
+  ffcb54 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Waking later than usual goes with lower stress, on days with
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  da29ad depth 2 | entered     | delivered 4/6 | validation mean 0.08 P(mu>0) 0.912 sigma 0.09 P(new>0) 0.787 | A night whose centre sits later than the person's usual carr
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  6df2d9 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend nights more broken up than the person's usual weeken
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c2ab0c depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Within late-start days, movement ending earlier in the eveni
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  018daf depth 2 | not entered | delivered 0/8 | validation mean -0.003 P(mu>0) 0.4 sigma 0.02 P(new>0) 0.453 | A previous day that ran at a lower average heart rate preced
+         test: delivered None (n 0) | not delivered -0.045 (n 3) | everyone with condition 0.026 (n 5)
+  0a3ed7 depth 2 | not entered | delivered 0/6 | validation mean 0.005 P(mu>0) 0.527 sigma 0.02 P(new>0) 0.537 | Sleeping less than usual goes with higher stress
+         test: delivered None (n 0) | not delivered -0.031 (n 5) | everyone with condition 0.025 (n 10)
+  3af1f9 depth 2 | not entered | delivered 0/6 | validation mean 0.029 P(mu>0) 0.752 sigma 0.05 P(new>0) 0.683 | A night spent below the person's usual heart-rate level goes
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  a14b43 depth 2 | not entered | delivered 0/5 | validation mean 0.021 P(mu>0) 0.63 sigma 0.07 P(new>0) 0.592 | Going to bed later than usual goes with lower stress, on day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  a6abf7 depth 2 | not entered | delivered 0/10 | validation mean 0.002 P(mu>0) 0.474 sigma 0.02 P(new>0) 0.5 | A busier-than-usual morning that is front-loaded into its ea
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  552c5a depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Less slow-wave sleep than usual on the main night goes with 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f835e5 depth 2 | entered     | delivered 4/5 | validation mean 0.066 P(mu>0) 0.87 sigma 0.07 P(new>0) 0.766 | Waking at or before the usual hour on a later-than-usual nig
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  328175 depth 2 | not entered | delivered 0/5 | validation mean 0.004 P(mu>0) 0.512 sigma 0.02 P(new>0) 0.528 | Recent sedentary time above the person's own usual goes with
+         test: delivered None (n 0) | not delivered 0.016 (n 4) | everyone with condition -0.008 (n 6)
+  d4bb23 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights centred later than the person's own usual time go wit
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  bc7f75 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days distinctly less mobile than the person's usual 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  af1070 depth 2 | not entered | delivered 0/9 | validation mean 0.013 P(mu>0) 0.65 sigma 0.02 P(new>0) 0.616 | A day that goes completely still for many hours after a busy
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e07c95 depth 2 | entered     | delivered 3/5 | validation mean 0.041 P(mu>0) 0.82 sigma 0.05 P(new>0) 0.73 | Recent movement below the person's own usual goes with highe
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  6a6deb depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Within late-start days, a still later start goes with even l
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.023 (n 7)
+  3095ba depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days with a resting heart rate distinctly above the 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ea9863 depth 2 | not entered | delivered 0/6 | validation mean 0.021 P(mu>0) 0.683 sigma 0.04 P(new>0) 0.64 | On short-sleep nights, going to bed earlier than usual goes 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f45760 depth 2 | not entered | delivered 0/9 | validation mean 0.007 P(mu>0) 0.551 sigma 0.03 P(new>0) 0.551 | Less efficient sleep goes with higher stress on an early-sta
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  0a97ae depth 2 | not entered | delivered 0/9 | validation mean 0.009 P(mu>0) 0.572 sigma 0.03 P(new>0) 0.564 | On Monday-Friday, mornings whose main sleep ended earlier th
+         test: delivered None (n 0) | not delivered 0.017 (n 6) | everyone with condition 0.05 (n 7)
+  1a5999 depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Late-start days that fall on a weekend carry lower stress
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  acc569 depth 2 | not entered | delivered 0/5 | validation mean 0.01 P(mu>0) 0.571 sigma 0.05 P(new>0) 0.563 | More minutes awake in the night goes with higher stress on a
+         test: delivered None (n 0) | not delivered 0.046 (n 4) | everyone with condition 0.014 (n 6)
+  25e00b depth 2 | entered     | delivered 4/6 | validation mean 0.061 P(mu>0) 0.88 sigma 0.06 P(new>0) 0.788 | Days with activity at or below the person's usual carry high
+         test: delivered 0.069 (n 4) | not delivered -0.031 (n 2) | everyone with condition 0.036 (n 6)
+  test nested: {'participants_answered': 11, 'participants_total': 16, 'positive': 6, 'negative': 4, 'mean_excess_over_answered': 0.0227, 'mean_excess_over_all': 0.0156, 'pooled_wins_ties_losses': [402, 816, 316], 'in_claim_accuracy': 0.528}
+  test flat: {'participants_answered': 11, 'participants_total': 16, 'positive': 6, 'negative': 4, 'mean_excess_over_answered': 0.0195, 'mean_excess_over_all': 0.0134, 'pooled_wins_ties_losses': [406, 850, 353], 'in_claim_accuracy': 0.516}
+== fixed cuts, entry threshold 0.8
+  ee1bbd depth 1 | entered     | delivered 10/14 | validation mean 0.034 P(mu>0) 0.907 sigma 0.03 P(new>0) 0.803 | Weekend days carry lower stress than Monday-Friday days
+         test: delivered 0.034 (n 9) | not delivered 0.016 (n 4) | everyone with condition 0.041 (n 14)
+  e26eae depth 1 | entered     | delivered 8/13 | validation mean 0.026 P(mu>0) 0.872 sigma 0.02 P(new>0) 0.772 | Sleeping less than usual goes with higher stress
+         test: delivered -0.016 (n 8) | not delivered -0.022 (n 4) | everyone with condition -0.017 (n 13)
+  9fb720 depth 1 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | More sleep episodes than usual goes with higher stress
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  adf954 depth 1 | not entered | delivered 0/14 | validation mean 0.015 P(mu>0) 0.775 sigma 0.01 P(new>0) 0.722 | Waking later than usual goes with lower stress
+         test: delivered None (n 0) | not delivered 0.024 (n 11) | everyone with condition 0.024 (n 11)
+  939f67 depth 1 | not entered | delivered 0/10 | validation mean 0.007 P(mu>0) 0.572 sigma 0.02 P(new>0) 0.57 | Movement in the small hours goes with lower stress
+         test: delivered None (n 0) | not delivered -0.044 (n 9) | everyone with condition -0.026 (n 12)
+  c72c37 depth 1 | not entered | delivered 0/15 | validation mean 0.008 P(mu>0) 0.626 sigma 0.01 P(new>0) 0.605 | Starting the active day later than usual goes with lower str
+         test: delivered None (n 0) | not delivered 0.057 (n 11) | everyone with condition 0.057 (n 11)
+  da05c0 depth 1 | not entered | delivered 0/15 | validation mean 0.007 P(mu>0) 0.625 sigma 0.01 P(new>0) 0.615 | A busier than usual morning goes with higher stress
+         test: delivered None (n 0) | not delivered -0.009 (n 13) | everyone with condition -0.009 (n 13)
+  6ac640 depth 1 | not entered | delivered 0/14 | validation mean -0.004 P(mu>0) 0.33 sigma 0.01 P(new>0) 0.405 | Going to bed later than usual goes with lower stress
+         test: delivered None (n 0) | not delivered 0.019 (n 12) | everyone with condition 0.019 (n 12)
+  170083 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A higher small-hour heart rate goes with lower stress, on da
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f550d3 depth 2 | not entered | delivered 0/7 | validation mean 0.003 P(mu>0) 0.499 sigma 0.02 P(new>0) 0.518 | A day whose average heart rate runs below the person's usual
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  af52f2 depth 2 | not entered | delivered 0/12 | validation mean -0.005 P(mu>0) 0.347 sigma 0.02 P(new>0) 0.418 | On Monday-Friday, days with more device-classified very-acti
+         test: delivered None (n 0) | not delivered 0.003 (n 9) | everyone with condition 0.001 (n 10)
+  edc558 depth 2 | entered     | delivered 5/6 | validation mean 0.085 P(mu>0) 0.964 sigma 0.03 P(new>0) 0.911 | Nights with time in bed at or below the person's usual carry
+         test: delivered 0.036 (n 5) | not delivered 0.083 (n 1) | everyone with condition 0.044 (n 6)
+  320aa4 depth 2 | not entered | delivered 0/7 | validation mean -0.001 P(mu>0) 0.425 sigma 0.02 P(new>0) 0.466 | A larger-than-usual morning heart-rate rise goes with higher
+         test: delivered None (n 0) | not delivered 0.022 (n 3) | everyone with condition 0.01 (n 7)
+  82bf92 depth 2 | not entered | delivered 0/9 | validation mean -0.002 P(mu>0) 0.414 sigma 0.02 P(new>0) 0.459 | A less active day yesterday goes with higher stress today
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  62e850 depth 2 | not entered | delivered 0/5 | validation mean -0.007 P(mu>0) 0.386 sigma 0.03 P(new>0) 0.436 | Waking earlier than on a usual morning goes with higher stre
+         test: delivered None (n 0) | not delivered 0.021 (n 3) | everyone with condition 0.064 (n 7)
+  db431a depth 2 | entered     | delivered 3/5 | validation mean 0.057 P(mu>0) 0.824 sigma 0.07 P(new>0) 0.723 | Sleeping longer than usual goes with lower stress, on days w
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  25ea30 depth 2 | not entered | delivered 0/11 | validation mean -0.011 P(mu>0) 0.265 sigma 0.02 P(new>0) 0.362 | On Monday-Friday, nights centred earlier than this person's 
+         test: delivered None (n 0) | not delivered 0.056 (n 5) | everyone with condition 0.081 (n 6)
+  a20fba depth 2 | not entered | delivered 0/5 | validation mean 0.008 P(mu>0) 0.55 sigma 0.03 P(new>0) 0.55 | A night sitting earlier than the person's usual sleep phase 
+         test: delivered None (n 0) | not delivered 0.052 (n 4) | everyone with condition 0.054 (n 7)
+  b8735f depth 2 | not entered | delivered 0/12 | validation mean -0.0 P(mu>0) 0.42 sigma 0.01 P(new>0) 0.466 | A quieter previous day goes with higher stress on an early-s
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  41ac43 depth 2 | not entered | delivered 0/12 | validation mean 0.026 P(mu>0) 0.796 sigma 0.04 P(new>0) 0.695 | Nights shorter than this person's own usual carry higher str
+         test: delivered None (n 0) | not delivered 0.04 (n 11) | everyone with condition 0.049 (n 12)
+  42dc1e depth 2 | not entered | delivered 0/6 | validation mean 0.025 P(mu>0) 0.697 sigma 0.04 P(new>0) 0.635 | A larger still portion of the day on a later-than-usual nigh
+         test: delivered None (n 0) | not delivered -0.016 (n 4) | everyone with condition -0.024 (n 5)
+  702eda depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Movement in the small hours above the person's usual goes wi
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e8e2f1 depth 2 | entered     | delivered 3/5 | validation mean 0.082 P(mu>0) 0.883 sigma 0.11 P(new>0) 0.749 | Weekend days carry lower stress, on days with late-night mov
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  4a20da depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Sleeping less than the person's usual amount for that kind o
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.029 (n 7)
+  99b2c8 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Well past the usual hour: the further the morning starts pas
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  af7c69 depth 2 | not entered | delivered 0/5 | validation mean 0.033 P(mu>0) 0.737 sigma 0.05 P(new>0) 0.674 | The whole sleep episode sits later: midpoint past the person
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  880706 depth 2 | not entered | delivered 0/5 | validation mean 0.01 P(mu>0) 0.558 sigma 0.05 P(new>0) 0.551 | A second late morning: stress is lower when the previous day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  b07bc0 depth 2 | not entered | delivered 0/6 | validation mean 0.004 P(mu>0) 0.512 sigma 0.03 P(new>0) 0.523 | Sleep centred earlier than usual goes with higher stress
+         test: delivered None (n 0) | not delivered 0.023 (n 3) | everyone with condition 0.078 (n 5)
+  5cf16d depth 2 | not entered | delivered 0/5 | validation mean 0.012 P(mu>0) 0.564 sigma 0.06 P(new>0) 0.552 | A later sleep midpoint goes with lower stress, on days with 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c289cd depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | An early-morning heart rate above the person's usual goes wi
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.032 (n 5)
+  1dbb51 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days among short-sleep nights carry lower stress
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition 0.078 (n 7)
+  18960d depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | A later day filled with movement above the person's usual go
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.007 (n 5)
+  bdc393 depth 2 | not entered | delivered 0/6 | validation mean 0.004 P(mu>0) 0.516 sigma 0.02 P(new>0) 0.53 | Within late-start days, a shorter night than usual goes with
+         test: delivered None (n 0) | not delivered 0.014 (n 6) | everyone with condition 0.001 (n 9)
+  68d17b depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Rising earlier than the person's own usual time goes with hi
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  990e5c depth 2 | not entered | delivered 0/7 | validation mean 0.004 P(mu>0) 0.495 sigma 0.02 P(new>0) 0.51 | Recent sleep amount below the person's own usual goes with h
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  8804b0 depth 2 | entered     | delivered 5/7 | validation mean 0.038 P(mu>0) 0.812 sigma 0.04 P(new>0) 0.73 | On short-sleep nights, waking earlier than usual goes with h
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  b48124 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | More sedentary time than usual goes with higher stress, on d
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  da1d41 depth 2 | entered     | delivered 5/6 | validation mean 0.078 P(mu>0) 0.952 sigma 0.03 P(new>0) 0.896 | Nights no longer than the person's usual carry higher stress
+         test: delivered 0.045 (n 5) | not delivered -0.038 (n 1) | everyone with condition 0.031 (n 6)
+  0aa8db depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Waking earlier than the person's usual goes with higher repo
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  d38011 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | A lower resting heart rate than usual goes with higher stres
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  564aae depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days carry lower stress than weekdays
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  46eab1 depth 2 | not entered | delivered 0/10 | validation mean -0.002 P(mu>0) 0.414 sigma 0.02 P(new>0) 0.461 | A previous late evening spent still precedes a more stressfu
+         test: delivered None (n 0) | not delivered -0.035 (n 4) | everyone with condition -0.016 (n 6)
+  ff50a9 depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Within quiet mornings, Saturday and Sunday carry lower repor
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.022 (n 5)
+  ffcb54 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Waking later than usual goes with lower stress, on days with
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  da29ad depth 2 | entered     | delivered 4/6 | validation mean 0.08 P(mu>0) 0.912 sigma 0.09 P(new>0) 0.787 | A night whose centre sits later than the person's usual carr
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  6df2d9 depth 2 | undecidable | delivered 0/1 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend nights more broken up than the person's usual weeken
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  c2ab0c depth 2 | undecidable | delivered 0/2 | validation mean None P(mu>0) None sigma None P(new>0) None | Within late-start days, movement ending earlier in the eveni
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  018daf depth 2 | not entered | delivered 0/8 | validation mean -0.003 P(mu>0) 0.4 sigma 0.02 P(new>0) 0.453 | A previous day that ran at a lower average heart rate preced
+         test: delivered None (n 0) | not delivered -0.045 (n 3) | everyone with condition 0.026 (n 5)
+  0a3ed7 depth 2 | not entered | delivered 0/6 | validation mean 0.005 P(mu>0) 0.527 sigma 0.02 P(new>0) 0.537 | Sleeping less than usual goes with higher stress
+         test: delivered None (n 0) | not delivered -0.031 (n 5) | everyone with condition 0.025 (n 10)
+  3af1f9 depth 2 | not entered | delivered 0/5 | validation mean 0.008 P(mu>0) 0.562 sigma 0.05 P(new>0) 0.557 | A night spent below the person's usual heart-rate level goes
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  a14b43 depth 2 | not entered | delivered 0/5 | validation mean 0.021 P(mu>0) 0.63 sigma 0.07 P(new>0) 0.592 | Going to bed later than usual goes with lower stress, on day
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  a6abf7 depth 2 | not entered | delivered 0/7 | validation mean -0.001 P(mu>0) 0.422 sigma 0.02 P(new>0) 0.464 | A busier-than-usual morning that is front-loaded into its ea
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  552c5a depth 2 | not entered | delivered 0/5 | validation mean 0.011 P(mu>0) 0.586 sigma 0.02 P(new>0) 0.572 | Less slow-wave sleep than usual on the main night goes with 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f835e5 depth 2 | entered     | delivered 4/5 | validation mean 0.066 P(mu>0) 0.87 sigma 0.07 P(new>0) 0.766 | Waking at or before the usual hour on a later-than-usual nig
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  328175 depth 2 | not entered | delivered 0/5 | validation mean 0.004 P(mu>0) 0.512 sigma 0.02 P(new>0) 0.528 | Recent sedentary time above the person's own usual goes with
+         test: delivered None (n 0) | not delivered 0.016 (n 4) | everyone with condition -0.008 (n 6)
+  d4bb23 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Nights centred later than the person's own usual time go wit
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  bc7f75 depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days distinctly less mobile than the person's usual 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  af1070 depth 2 | not entered | delivered 0/8 | validation mean 0.023 P(mu>0) 0.769 sigma 0.03 P(new>0) 0.698 | A day that goes completely still for many hours after a busy
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  e07c95 depth 2 | entered     | delivered 3/5 | validation mean 0.041 P(mu>0) 0.82 sigma 0.05 P(new>0) 0.73 | Recent movement below the person's own usual goes with highe
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  6a6deb depth 2 | undecidable | delivered 0/4 | validation mean None P(mu>0) None sigma None P(new>0) None | Within late-start days, a still later start goes with even l
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition -0.023 (n 7)
+  3095ba depth 2 | undecidable | delivered 0/0 | validation mean None P(mu>0) None sigma None P(new>0) None | Weekend days with a resting heart rate distinctly above the 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  ea9863 depth 2 | not entered | delivered 0/6 | validation mean 0.021 P(mu>0) 0.683 sigma 0.04 P(new>0) 0.64 | On short-sleep nights, going to bed earlier than usual goes 
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  f45760 depth 2 | not entered | delivered 0/9 | validation mean -0.001 P(mu>0) 0.433 sigma 0.02 P(new>0) 0.471 | Less efficient sleep goes with higher stress on an early-sta
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  0a97ae depth 2 | not entered | delivered 0/10 | validation mean 0.005 P(mu>0) 0.533 sigma 0.01 P(new>0) 0.544 | On Monday-Friday, mornings whose main sleep ended earlier th
+         test: delivered None (n 0) | not delivered -0.022 (n 4) | everyone with condition 0.059 (n 7)
+  1a5999 depth 2 | undecidable | delivered 0/3 | validation mean None P(mu>0) None sigma None P(new>0) None | Late-start days that fall on a weekend carry lower stress
+         test: delivered None (n 0) | not delivered None (n 0) | everyone with condition None (n 0)
+  acc569 depth 2 | not entered | delivered 0/9 | validation mean -0.007 P(mu>0) 0.345 sigma 0.02 P(new>0) 0.415 | More minutes awake in the night goes with higher stress on a
+         test: delivered None (n 0) | not delivered 0.053 (n 3) | everyone with condition 0.061 (n 5)
+  25e00b depth 2 | entered     | delivered 4/6 | validation mean 0.061 P(mu>0) 0.88 sigma 0.06 P(new>0) 0.788 | Days with activity at or below the person's usual carry high
+         test: delivered 0.069 (n 4) | not delivered -0.031 (n 2) | everyone with condition 0.036 (n 6)
+  test nested: {'participants_answered': 11, 'participants_total': 16, 'positive': 6, 'negative': 4, 'mean_excess_over_answered': 0.0227, 'mean_excess_over_all': 0.0156, 'pooled_wins_ties_losses': [402, 816, 316], 'in_claim_accuracy': 0.528}
+  test flat: {'participants_answered': 11, 'participants_total': 16, 'positive': 6, 'negative': 4, 'mean_excess_over_answered': 0.0195, 'mean_excess_over_all': 0.0134, 'pooled_wins_ties_losses': [406, 850, 353], 'in_claim_accuracy': 0.516}
+== sweep (fitted cuts, nested reading on test)
+   T |      delivery | cards | answered | mean excess | pos/neg |            W/T/L |   acc | per entered card: delivered mean (n) vs not (n)
+ 0.0 | own_direction |    43 |       13 |     +0.0169 |   8/3   |  [437, 904, 319] | 0.536 | ee1bbd: +0.034 (9) vs +0.003 (3); e26eae: -0.016 (8) vs -0.022 (4); adf954: +0.048 (8) vs -0.040 (3); 939f67: -0.001 (6) vs -0.128 (3); c72c37: +0.071 (6) vs +0.039 (5); da05c0: +0.048 (7) vs -0.076 (6); 6ac640: +0.040 (3) vs +0.012 (9); f550d3: None (0) vs None (0); af52f2: +0.026 (2) vs -0.066 (7); edc558: +0.036 (5) vs +0.083 (1); 320aa4: +0.107 (1) vs -0.021 (2); 82bf92: None (0) vs None (0); 62e850: +0.000 (1) vs +0.031 (2); db431a: None (0) vs None (0); 25ea30: +0.147 (2) vs +0.115 (3); a20fba: +0.167 (2) vs -0.062 (2); b8735f: None (0) vs None (0); 41ac43: +0.102 (3) vs +0.005 (4); 42dc1e: None (0) vs None (0); e8e2f1: None (0) vs None (0); 880706: None (0) vs None (0); b07bc0: +0.042 (2) vs -0.015 (1); 5cf16d: None (0) vs None (0); bdc393: +0.089 (2) vs -0.024 (4); 990e5c: None (0) vs None (0); 8804b0: None (0) vs None (0); da1d41: +0.045 (5) vs -0.038 (1); 46eab1: +0.000 (1) vs -0.047 (3); da29ad: None (0) vs None (0); 018daf: None (0) vs -0.045 (3); 0a3ed7: -0.026 (2) vs -0.035 (3); 3af1f9: None (0) vs None (0); a14b43: None (0) vs None (0); a6abf7: None (0) vs None (0); f835e5: None (0) vs None (0); 328175: +0.058 (2) vs -0.025 (2); af1070: None (0) vs None (0); e07c95: None (0) vs None (0); ea9863: None (0) vs None (0); f45760: None (0) vs None (0); 0a97ae: +0.100 (3) vs -0.067 (3); acc569: +0.026 (1) vs +0.052 (3); 25e00b: +0.069 (4) vs -0.031 (2)
+ 0.0 |      everyone |    43 |       16 |     +0.0046 |   8/7   |  [405, 970, 372] | 0.509 | ee1bbd: +0.026 (12) vs None (0); e26eae: -0.018 (12) vs None (0); adf954: +0.024 (11) vs None (0); 939f67: -0.044 (9) vs None (0); c72c37: +0.057 (11) vs None (0); da05c0: -0.009 (13) vs None (0); 6ac640: +0.019 (12) vs None (0); f550d3: None (0) vs None (0); af52f2: -0.045 (9) vs None (0); edc558: +0.044 (6) vs None (0); 320aa4: +0.022 (3) vs None (0); 82bf92: None (0) vs None (0); 62e850: +0.021 (3) vs None (0); db431a: None (0) vs None (0); 25ea30: +0.128 (5) vs None (0); a20fba: +0.052 (4) vs None (0); b8735f: None (0) vs None (0); 41ac43: +0.046 (7) vs None (0); 42dc1e: None (0) vs None (0); e8e2f1: None (0) vs None (0); 880706: None (0) vs None (0); b07bc0: +0.023 (3) vs None (0); 5cf16d: None (0) vs None (0); bdc393: +0.014 (6) vs None (0); 990e5c: None (0) vs None (0); 8804b0: None (0) vs None (0); da1d41: +0.031 (6) vs None (0); 46eab1: -0.035 (4) vs None (0); da29ad: None (0) vs None (0); 018daf: -0.045 (3) vs None (0); 0a3ed7: -0.031 (5) vs None (0); 3af1f9: None (0) vs None (0); a14b43: None (0) vs None (0); a6abf7: None (0) vs None (0); f835e5: None (0) vs None (0); 328175: +0.016 (4) vs None (0); af1070: None (0) vs None (0); e07c95: None (0) vs None (0); ea9863: None (0) vs None (0); f45760: None (0) vs None (0); 0a97ae: +0.017 (6) vs None (0); acc569: +0.046 (4) vs None (0); 25e00b: +0.036 (6) vs None (0)
+ 0.5 | own_direction |    31 |       13 |     +0.0256 |   9/3   |  [498, 896, 312] | 0.555 | ee1bbd: +0.034 (9) vs +0.003 (3); e26eae: -0.016 (8) vs -0.022 (4); adf954: +0.048 (8) vs -0.040 (3); 939f67: -0.001 (6) vs -0.128 (3); c72c37: +0.071 (6) vs +0.039 (5); da05c0: +0.048 (7) vs -0.076 (6); edc558: +0.036 (5) vs +0.083 (1); db431a: None (0) vs None (0); a20fba: +0.167 (2) vs -0.062 (2); 41ac43: +0.102 (3) vs +0.005 (4); 42dc1e: None (0) vs None (0); e8e2f1: None (0) vs None (0); 880706: None (0) vs None (0); b07bc0: +0.042 (2) vs -0.015 (1); 5cf16d: None (0) vs None (0); bdc393: +0.089 (2) vs -0.024 (4); 8804b0: None (0) vs None (0); da1d41: +0.045 (5) vs -0.038 (1); da29ad: None (0) vs None (0); 0a3ed7: -0.026 (2) vs -0.035 (3); 3af1f9: None (0) vs None (0); a14b43: None (0) vs None (0); f835e5: None (0) vs None (0); 328175: +0.058 (2) vs -0.025 (2); af1070: None (0) vs None (0); e07c95: None (0) vs None (0); ea9863: None (0) vs None (0); f45760: None (0) vs None (0); 0a97ae: +0.100 (3) vs -0.067 (3); acc569: +0.026 (1) vs +0.052 (3); 25e00b: +0.069 (4) vs -0.031 (2)
+ 0.5 |      everyone |    31 |       16 |     +0.0104 |  10/5   | [483, 1129, 400] | 0.521 | ee1bbd: +0.026 (12) vs None (0); e26eae: -0.018 (12) vs None (0); adf954: +0.024 (11) vs None (0); 939f67: -0.044 (9) vs None (0); c72c37: +0.057 (11) vs None (0); da05c0: -0.009 (13) vs None (0); edc558: +0.044 (6) vs None (0); db431a: None (0) vs None (0); a20fba: +0.052 (4) vs None (0); 41ac43: +0.046 (7) vs None (0); 42dc1e: None (0) vs None (0); e8e2f1: None (0) vs None (0); 880706: None (0) vs None (0); b07bc0: +0.023 (3) vs None (0); 5cf16d: None (0) vs None (0); bdc393: +0.014 (6) vs None (0); 8804b0: None (0) vs None (0); da1d41: +0.031 (6) vs None (0); da29ad: None (0) vs None (0); 0a3ed7: -0.031 (5) vs None (0); 3af1f9: None (0) vs None (0); a14b43: None (0) vs None (0); f835e5: None (0) vs None (0); 328175: +0.016 (4) vs None (0); af1070: None (0) vs None (0); e07c95: None (0) vs None (0); ea9863: None (0) vs None (0); f45760: None (0) vs None (0); 0a97ae: +0.017 (6) vs None (0); acc569: +0.046 (4) vs None (0); 25e00b: +0.036 (6) vs None (0)
+ 0.6 | own_direction |    20 |       13 |     +0.0202 |   7/5   |  [480, 927, 335] | 0.542 | ee1bbd: +0.034 (9) vs +0.003 (3); e26eae: -0.016 (8) vs -0.022 (4); adf954: +0.048 (8) vs -0.040 (3); c72c37: +0.071 (6) vs +0.039 (5); da05c0: +0.048 (7) vs -0.076 (6); edc558: +0.036 (5) vs +0.083 (1); db431a: None (0) vs None (0); 42dc1e: None (0) vs None (0); e8e2f1: None (0) vs None (0); 880706: None (0) vs None (0); 8804b0: None (0) vs None (0); da1d41: +0.045 (5) vs -0.038 (1); da29ad: None (0) vs None (0); 3af1f9: None (0) vs None (0); a14b43: None (0) vs None (0); f835e5: None (0) vs None (0); af1070: None (0) vs None (0); e07c95: None (0) vs None (0); ea9863: None (0) vs None (0); 25e00b: +0.069 (4) vs -0.031 (2)
+ 0.6 |      everyone |    20 |       16 |     +0.0111 |   9/6   | [511, 1186, 417] | 0.522 | ee1bbd: +0.026 (12) vs None (0); e26eae: -0.018 (12) vs None (0); adf954: +0.024 (11) vs None (0); c72c37: +0.057 (11) vs None (0); da05c0: -0.009 (13) vs None (0); edc558: +0.044 (6) vs None (0); db431a: None (0) vs None (0); 42dc1e: None (0) vs None (0); e8e2f1: None (0) vs None (0); 880706: None (0) vs None (0); 8804b0: None (0) vs None (0); da1d41: +0.031 (6) vs None (0); da29ad: None (0) vs None (0); 3af1f9: None (0) vs None (0); a14b43: None (0) vs None (0); f835e5: None (0) vs None (0); af1070: None (0) vs None (0); e07c95: None (0) vs None (0); ea9863: None (0) vs None (0); 25e00b: +0.036 (6) vs None (0)
+ 0.7 | own_direction |    13 |       12 |     +0.0195 |   7/4   |  [455, 884, 345] | 0.533 | ee1bbd: +0.034 (9) vs +0.003 (3); e26eae: -0.016 (8) vs -0.022 (4); adf954: +0.048 (8) vs -0.040 (3); edc558: +0.036 (5) vs +0.083 (1); db431a: None (0) vs None (0); e8e2f1: None (0) vs None (0); 8804b0: None (0) vs None (0); da1d41: +0.045 (5) vs -0.038 (1); da29ad: None (0) vs None (0); 3af1f9: None (0) vs None (0); f835e5: None (0) vs None (0); e07c95: None (0) vs None (0); 25e00b: +0.069 (4) vs -0.031 (2)
+ 0.7 |      everyone |    13 |       15 |     +0.0116 |   9/5   | [503, 1147, 428] | 0.518 | ee1bbd: +0.026 (12) vs None (0); e26eae: -0.018 (12) vs None (0); adf954: +0.024 (11) vs None (0); edc558: +0.044 (6) vs None (0); db431a: None (0) vs None (0); e8e2f1: None (0) vs None (0); 8804b0: None (0) vs None (0); da1d41: +0.031 (6) vs None (0); da29ad: None (0) vs None (0); 3af1f9: None (0) vs None (0); f835e5: None (0) vs None (0); e07c95: None (0) vs None (0); 25e00b: +0.036 (6) vs None (0)
+ 0.8 | own_direction |    11 |       11 |     +0.0227 |   6/4   |  [402, 816, 316] | 0.528 | ee1bbd: +0.034 (9) vs +0.003 (3); e26eae: -0.016 (8) vs -0.022 (4); edc558: +0.036 (5) vs +0.083 (1); db431a: None (0) vs None (0); e8e2f1: None (0) vs None (0); 8804b0: None (0) vs None (0); da1d41: +0.045 (5) vs -0.038 (1); da29ad: None (0) vs None (0); f835e5: None (0) vs None (0); e07c95: None (0) vs None (0); 25e00b: +0.069 (4) vs -0.031 (2)
+ 0.8 |      everyone |    11 |       15 |     +0.0120 |   8/6   | [473, 1104, 418] | 0.514 | ee1bbd: +0.026 (12) vs None (0); e26eae: -0.018 (12) vs None (0); edc558: +0.044 (6) vs None (0); db431a: None (0) vs None (0); e8e2f1: None (0) vs None (0); 8804b0: None (0) vs None (0); da1d41: +0.031 (6) vs None (0); da29ad: None (0) vs None (0); f835e5: None (0) vs None (0); e07c95: None (0) vs None (0); 25e00b: +0.036 (6) vs None (0)
+ 0.9 | own_direction |     4 |       11 |     +0.0251 |   7/3   |  [402, 714, 281] | 0.543 | ee1bbd: +0.034 (9) vs +0.003 (3); edc558: +0.036 (5) vs +0.083 (1); da1d41: +0.045 (5) vs -0.038 (1); da29ad: None (0) vs None (0)
+ 0.9 |      everyone |     4 |       13 |     +0.0206 |   8/4   |  [493, 933, 356] | 0.538 | ee1bbd: +0.026 (12) vs None (0); edc558: +0.044 (6) vs None (0); da1d41: +0.031 (6) vs None (0); da29ad: None (0) vs None (0)

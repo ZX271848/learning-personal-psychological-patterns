@@ -1,0 +1,139 @@
+{
+  "dataset": "pmdata",
+  "target": "stress",
+  "results": [
+    {
+      "method": "ridge",
+      "objective": "regression",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 9,
+      "negative": 6,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5296765270611119,
+      "pooled_in_claim_accuracy": 0.5296162760751996,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.02972389348778868,
+      "pooled_wins_ties_losses": [
+        965,
+        2183,
+        735
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 0.40748230423147314,
+      "macro_mae": 0.4592662684161537
+    },
+    {
+      "method": "hierarchical_ridge",
+      "objective": "regression",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 11,
+      "negative": 4,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.537363725377447,
+      "pooled_in_claim_accuracy": 0.5319340715941282,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.03731635895077032,
+      "pooled_wins_ties_losses": [
+        974,
+        2183,
+        726
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 0.39086570592996783,
+      "macro_mae": 0.4500473652908389
+    },
+    {
+      "method": "apfl",
+      "objective": "regression",
+      "participants_total": 16,
+      "participants_answered": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero_answered": 0,
+      "macro_in_claim_accuracy": null,
+      "pooled_in_claim_accuracy": null,
+      "pair_coverage": 0.0,
+      "macro_pair_coverage": 0.0,
+      "mean_excess_over_all": 0.0,
+      "pooled_wins_ties_losses": [
+        0,
+        0,
+        0
+      ],
+      "possible_pairs": 3887,
+      "macro_mse": 0.42121028931709126,
+      "macro_mae": 0.46426810502673255
+    },
+    {
+      "method": "ridge",
+      "objective": "pairwise",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 7,
+      "negative": 7,
+      "zero_answered": 2,
+      "macro_in_claim_accuracy": 0.5104781607882753,
+      "pooled_in_claim_accuracy": 0.5177697656451198,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.01058868245052122,
+      "pooled_wins_ties_losses": [
+        919,
+        2183,
+        781
+      ],
+      "possible_pairs": 3887
+    },
+    {
+      "method": "hierarchical_ridge",
+      "objective": "pairwise",
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 9,
+      "negative": 6,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5212944133455469,
+      "pooled_in_claim_accuracy": 0.5265258820499614,
+      "pair_coverage": 0.998970928736815,
+      "macro_pair_coverage": 0.9972527472527473,
+      "mean_excess_over_all": 0.021373357390008268,
+      "pooled_wins_ties_losses": [
+        953,
+        2183,
+        747
+      ],
+      "possible_pairs": 3887
+    },
+    {
+      "method": "apfl",
+      "objective": "pairwise",
+      "participants_total": 16,
+      "participants_answered": 15,
+      "positive": 8,
+      "negative": 6,
+      "zero_answered": 1,
+      "macro_in_claim_accuracy": 0.5255792331005847,
+      "pooled_in_claim_accuracy": 0.5178621267094613,
+      "pair_coverage": 0.9217905839979419,
+      "macro_pair_coverage": 0.9347527472527473,
+      "mean_excess_over_all": 0.023933164605121342,
+      "pooled_wins_ties_losses": [
+        864,
+        1983,
+        736
+      ],
+      "possible_pairs": 3887
+    }
+  ],
+  "seconds": 10.528973899781704,
+  "test_label_sha256": "ed8f8c5f7ece3cf00490acb8bcd3f1d90d4e73421cf8cebab0ee246d71dc5302",
+  "test_matrix_sha256": "6adbe4832b4ccf2df7254777a1b9c3b57fe992d8330d8d72bdec583fdf44a2ae",
+  "checks": {
+    "source_CART_unchanged": true,
+    "test_labels_match_CART": true
+  }
+}

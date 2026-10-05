@@ -1,0 +1,773 @@
+{
+  "rule": {
+    "population_gate": false,
+    "individual_training_cross_fitted_excess_gt_zero": true,
+    "individual_validation_excess_gt_zero": true,
+    "reading": "nested",
+    "datasets": [
+      "PMData",
+      "LifeSnaps"
+    ]
+  },
+  "rows": [
+    {
+      "dataset": "PMData",
+      "target": "stress",
+      "method": "regression",
+      "macro_in_claim_accuracy": null,
+      "pooled_in_claim_accuracy": null,
+      "participants_total": 16,
+      "participants_answered": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero_answered": 0,
+      "mean_excess_over_all": 0,
+      "provenance": {
+        "evaluation": "pmdata-cohort/baselines/runs/cart-conventional-20261004-044712/stress/evaluation.json",
+        "evaluation_sha256": "e9a55e08282eeb42e63e1f8fdcd739662100c922ff6dd10f0fa5b4521e2e9154",
+        "feature_version": "常规特征（87维）"
+      }
+    },
+    {
+      "dataset": "PMData",
+      "target": "stress",
+      "method": "pairwise",
+      "macro_in_claim_accuracy": 0.5033230315077446,
+      "pooled_in_claim_accuracy": 0.5257580217839269,
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 9,
+      "negative": 5,
+      "zero_answered": 2,
+      "mean_excess_over_all": 0.01037245155702906,
+      "provenance": {
+        "evaluation": "pmdata-cohort/baselines/runs/cart-pairwise-20261004-051055/stress/evaluation.json",
+        "evaluation_sha256": "ccc518d6da84a36bcb6e8f80503e61776d31f740c86f784578808c6efef1b4a4",
+        "feature_version": "常规特征（87维）"
+      }
+    },
+    {
+      "dataset": "PMData",
+      "target": "stress",
+      "method": "agent_explanations_only",
+      "participants_total": 16,
+      "participants_answered": 13,
+      "positive": 9,
+      "negative": 3,
+      "zero_answered": 1,
+      "no_comparison": 3,
+      "pooled_wins_ties_losses": [
+        477,
+        864,
+        315
+      ],
+      "macro_in_claim_accuracy": 0.5534394129296246,
+      "pooled_in_claim_accuracy": 0.5489130434782609,
+      "mean_excess_over_all": 0.018568145522980316,
+      "mean_excess_over_answered": 0.02285310218212962,
+      "cards_entered": 41,
+      "cards_with_deliveries": 40,
+      "card_person_deliveries": 128,
+      "provenance": {
+        "run": "multi-20261003-232604",
+        "population_gate": false,
+        "training_cross_fitted_and_validation_excess_positive": true,
+        "reading": "nested",
+        "rescore": "stress-without-phenomenon.json"
+      }
+    },
+    {
+      "dataset": "PMData",
+      "target": "stress",
+      "method": "agent_including_phenomena",
+      "participants_total": 16,
+      "participants_answered": 13,
+      "positive": 9,
+      "negative": 3,
+      "zero_answered": 1,
+      "no_comparison": 3,
+      "pooled_wins_ties_losses": [
+        440,
+        874,
+        316
+      ],
+      "macro_in_claim_accuracy": 0.543021786217243,
+      "pooled_in_claim_accuracy": 0.5380368098159509,
+      "mean_excess_over_all": 0.015649145621221792,
+      "mean_excess_over_answered": 0.01926048691842682,
+      "cards_entered": 43,
+      "cards_with_deliveries": 42,
+      "card_person_deliveries": 133,
+      "provenance": {
+        "run": "multi-20261003-232604",
+        "population_gate": false,
+        "training_cross_fitted_and_validation_excess_positive": true,
+        "reading": "nested",
+        "rescore": "stress-with-phenomenon.json"
+      }
+    },
+    {
+      "dataset": "PMData",
+      "target": "mood",
+      "method": "regression",
+      "macro_in_claim_accuracy": null,
+      "pooled_in_claim_accuracy": null,
+      "participants_total": 16,
+      "participants_answered": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero_answered": 0,
+      "mean_excess_over_all": 0,
+      "provenance": {
+        "evaluation": "pmdata-cohort/baselines/runs/cart-conventional-20261004-044712/mood/evaluation.json",
+        "evaluation_sha256": "a733e4a040b432d1da79801b4c2c06eabfc86da75af3e95fa36682049f3daead",
+        "feature_version": "常规特征（87维）"
+      }
+    },
+    {
+      "dataset": "PMData",
+      "target": "mood",
+      "method": "pairwise",
+      "macro_in_claim_accuracy": 0.5119808901437713,
+      "pooled_in_claim_accuracy": 0.5126239855725879,
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 10,
+      "negative": 3,
+      "zero_answered": 3,
+      "mean_excess_over_all": 0.006074486638484585,
+      "provenance": {
+        "evaluation": "pmdata-cohort/baselines/runs/cart-pairwise-20261004-051055/mood/evaluation.json",
+        "evaluation_sha256": "1f577811cb820abc2553817de882b2c8fe63550c572e3a22b6809db96eca722b",
+        "feature_version": "常规特征（87维）"
+      }
+    },
+    {
+      "dataset": "PMData",
+      "target": "mood",
+      "method": "agent_explanations_only",
+      "participants_total": 16,
+      "participants_answered": 13,
+      "positive": 8,
+      "negative": 4,
+      "zero_answered": 1,
+      "no_comparison": 3,
+      "pooled_wins_ties_losses": [
+        254,
+        1129,
+        190
+      ],
+      "macro_in_claim_accuracy": 0.5395239986039028,
+      "pooled_in_claim_accuracy": 0.5203432930705658,
+      "mean_excess_over_all": 0.009902125128868617,
+      "mean_excess_over_answered": 0.012187230927838298,
+      "cards_entered": 46,
+      "cards_with_deliveries": 43,
+      "card_person_deliveries": 111,
+      "provenance": {
+        "run": "multi-mood-20261004-031417",
+        "population_gate": false,
+        "training_cross_fitted_and_validation_excess_positive": true,
+        "reading": "nested",
+        "rescore": "mood-without-phenomenon.json"
+      }
+    },
+    {
+      "dataset": "PMData",
+      "target": "mood",
+      "method": "agent_including_phenomena",
+      "participants_total": 16,
+      "participants_answered": 13,
+      "positive": 9,
+      "negative": 3,
+      "zero_answered": 1,
+      "no_comparison": 3,
+      "pooled_wins_ties_losses": [
+        249,
+        1121,
+        189
+      ],
+      "macro_in_claim_accuracy": 0.5348822195756975,
+      "pooled_in_claim_accuracy": 0.5192431045542014,
+      "mean_excess_over_all": 0.009250532676773069,
+      "mean_excess_over_answered": 0.011385270986797622,
+      "cards_entered": 48,
+      "cards_with_deliveries": 45,
+      "card_person_deliveries": 118,
+      "provenance": {
+        "run": "multi-mood-20261004-031417",
+        "population_gate": false,
+        "training_cross_fitted_and_validation_excess_positive": true,
+        "reading": "nested",
+        "rescore": "mood-with-phenomenon.json"
+      }
+    },
+    {
+      "dataset": "PMData",
+      "target": "readiness",
+      "method": "regression",
+      "macro_in_claim_accuracy": null,
+      "pooled_in_claim_accuracy": null,
+      "participants_total": 16,
+      "participants_answered": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero_answered": 0,
+      "mean_excess_over_all": 0,
+      "provenance": {
+        "evaluation": "pmdata-cohort/baselines/runs/cart-conventional-20261004-044712/readiness/evaluation.json",
+        "evaluation_sha256": "76d78300aafa06feb461174c51f6292e303f304cf2b7a34b73651081d26f7d84",
+        "feature_version": "常规特征（87维）"
+      }
+    },
+    {
+      "dataset": "PMData",
+      "target": "readiness",
+      "method": "pairwise",
+      "macro_in_claim_accuracy": 0.5506556762076052,
+      "pooled_in_claim_accuracy": 0.557183983250458,
+      "participants_total": 16,
+      "participants_answered": 16,
+      "positive": 11,
+      "negative": 4,
+      "zero_answered": 1,
+      "mean_excess_over_all": 0.05217462040270837,
+      "provenance": {
+        "evaluation": "pmdata-cohort/baselines/runs/cart-pairwise-20261004-051055/readiness/evaluation.json",
+        "evaluation_sha256": "2a59dc323d754e846237a5f192a8ed65940e43341b093f2279347141511f8f11",
+        "feature_version": "常规特征（87维）"
+      }
+    },
+    {
+      "dataset": "PMData",
+      "target": "readiness",
+      "method": "agent_explanations_only",
+      "participants_total": 16,
+      "participants_answered": 15,
+      "positive": 10,
+      "negative": 5,
+      "zero_answered": 0,
+      "no_comparison": 1,
+      "pooled_wins_ties_losses": [
+        724,
+        578,
+        461
+      ],
+      "macro_in_claim_accuracy": 0.5665983387418929,
+      "pooled_in_claim_accuracy": 0.5745887691435054,
+      "mean_excess_over_all": 0.029269667516287966,
+      "mean_excess_over_answered": 0.031220978684040498,
+      "cards_entered": 73,
+      "cards_with_deliveries": 72,
+      "card_person_deliveries": 312,
+      "provenance": {
+        "run": "multi-readiness-20261004-031419",
+        "population_gate": false,
+        "training_cross_fitted_and_validation_excess_positive": true,
+        "reading": "nested",
+        "rescore": "readiness-without-phenomenon.json"
+      }
+    },
+    {
+      "dataset": "PMData",
+      "target": "readiness",
+      "method": "agent_including_phenomena",
+      "participants_total": 16,
+      "participants_answered": 15,
+      "positive": 10,
+      "negative": 5,
+      "zero_answered": 0,
+      "no_comparison": 1,
+      "pooled_wins_ties_losses": [
+        724,
+        578,
+        461
+      ],
+      "macro_in_claim_accuracy": 0.5665983387418929,
+      "pooled_in_claim_accuracy": 0.5745887691435054,
+      "mean_excess_over_all": 0.029269667516287966,
+      "mean_excess_over_answered": 0.031220978684040498,
+      "cards_entered": 73,
+      "cards_with_deliveries": 72,
+      "card_person_deliveries": 312,
+      "provenance": {
+        "run": "multi-readiness-20261004-031419",
+        "population_gate": false,
+        "training_cross_fitted_and_validation_excess_positive": true,
+        "reading": "nested",
+        "rescore": "readiness-with-phenomenon.json"
+      }
+    },
+    {
+      "dataset": "LifeSnaps",
+      "target": "valence",
+      "method": "regression",
+      "macro_in_claim_accuracy": 0.586331507034632,
+      "pooled_in_claim_accuracy": 0.5570776255707762,
+      "participants_total": 33,
+      "participants_answered": 16,
+      "positive": 9,
+      "negative": 4,
+      "zero_answered": 3,
+      "mean_excess_over_all": 0.017051449738615516,
+      "provenance": {
+        "evaluation": "lifesnaps-cohort/baselines/runs/cart-comparison-20261004-054700/regression/valence/evaluation.json",
+        "evaluation_sha256": "9d2a273851696ca03f67ed62c5e64f8173b84b1a5707d18e64ef8ea3fb310a34",
+        "feature_version": "常规特征（113维）"
+      }
+    },
+    {
+      "dataset": "LifeSnaps",
+      "target": "valence",
+      "method": "pairwise",
+      "macro_in_claim_accuracy": 0.6105947082946924,
+      "pooled_in_claim_accuracy": 0.6178403755868545,
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 22,
+      "negative": 9,
+      "zero_answered": 2,
+      "mean_excess_over_all": 0.05105264115959302,
+      "provenance": {
+        "evaluation": "lifesnaps-cohort/baselines/runs/cart-comparison-20261004-054700/pairwise/valence/evaluation.json",
+        "evaluation_sha256": "293e1ffb823004c0ed5a2b528481c73af80ecfd72a3570fccc23039ecfaa943c",
+        "feature_version": "常规特征（113维）"
+      }
+    },
+    {
+      "dataset": "LifeSnaps",
+      "target": "valence",
+      "method": "agent_explanations_only",
+      "participants_total": 33,
+      "participants_answered": 17,
+      "positive": 13,
+      "negative": 3,
+      "zero_answered": 1,
+      "no_comparison": 16,
+      "pooled_wins_ties_losses": [
+        258,
+        287,
+        79
+      ],
+      "macro_in_claim_accuracy": 0.6070830473165768,
+      "pooled_in_claim_accuracy": 0.6434294871794872,
+      "mean_excess_over_all": 0.031272844307603666,
+      "mean_excess_over_answered": 0.06070610953828946,
+      "cards_entered": 10,
+      "cards_with_deliveries": 10,
+      "card_person_deliveries": 39,
+      "provenance": {
+        "run": "multi-valence-20261004-041807",
+        "population_gate": false,
+        "training_cross_fitted_and_validation_excess_positive": true,
+        "reading": "nested",
+        "rescore": "valence-without-phenomenon.json"
+      }
+    },
+    {
+      "dataset": "LifeSnaps",
+      "target": "valence",
+      "method": "agent_including_phenomena",
+      "participants_total": 33,
+      "participants_answered": 17,
+      "positive": 13,
+      "negative": 3,
+      "zero_answered": 1,
+      "no_comparison": 16,
+      "pooled_wins_ties_losses": [
+        258,
+        287,
+        79
+      ],
+      "macro_in_claim_accuracy": 0.6070830473165768,
+      "pooled_in_claim_accuracy": 0.6434294871794872,
+      "mean_excess_over_all": 0.031272844307603666,
+      "mean_excess_over_answered": 0.06070610953828946,
+      "cards_entered": 10,
+      "cards_with_deliveries": 10,
+      "card_person_deliveries": 39,
+      "provenance": {
+        "run": "multi-valence-20261004-041807",
+        "population_gate": false,
+        "training_cross_fitted_and_validation_excess_positive": true,
+        "reading": "nested",
+        "rescore": "valence-with-phenomenon.json"
+      }
+    },
+    {
+      "dataset": "LifeSnaps",
+      "target": "tiredness",
+      "method": "regression",
+      "macro_in_claim_accuracy": 0.40217460055550974,
+      "pooled_in_claim_accuracy": 0.4088050314465409,
+      "participants_total": 33,
+      "participants_answered": 17,
+      "positive": 5,
+      "negative": 12,
+      "zero_answered": 0,
+      "mean_excess_over_all": -0.01821507369635712,
+      "provenance": {
+        "evaluation": "lifesnaps-cohort/baselines/runs/cart-comparison-20261004-054700/regression/tiredness/evaluation.json",
+        "evaluation_sha256": "5df021c10c9dd428274598c7efa4a9322181cb856a5ad34d50e6cd4031f0aa4c",
+        "feature_version": "常规特征（113维）"
+      }
+    },
+    {
+      "dataset": "LifeSnaps",
+      "target": "tiredness",
+      "method": "pairwise",
+      "macro_in_claim_accuracy": 0.5167825997382272,
+      "pooled_in_claim_accuracy": 0.5112697220135237,
+      "participants_total": 33,
+      "participants_answered": 30,
+      "positive": 15,
+      "negative": 13,
+      "zero_answered": 2,
+      "mean_excess_over_all": 0.008508994471561317,
+      "provenance": {
+        "evaluation": "lifesnaps-cohort/baselines/runs/cart-comparison-20261004-054700/pairwise/tiredness/evaluation.json",
+        "evaluation_sha256": "dafdd25444494a46072f89ea100631f23c4b807912c5f4ecb14a856b926b90d1",
+        "feature_version": "常规特征（113维）"
+      }
+    },
+    {
+      "dataset": "LifeSnaps",
+      "target": "tiredness",
+      "method": "agent_explanations_only",
+      "participants_total": 33,
+      "participants_answered": 19,
+      "positive": 9,
+      "negative": 7,
+      "zero_answered": 3,
+      "no_comparison": 14,
+      "pooled_wins_ties_losses": [
+        134,
+        409,
+        126
+      ],
+      "macro_in_claim_accuracy": 0.5197035686763773,
+      "pooled_in_claim_accuracy": 0.5059790732436472,
+      "mean_excess_over_all": 0.002438134256316075,
+      "mean_excess_over_answered": 0.004234654234654235,
+      "cards_entered": 15,
+      "cards_with_deliveries": 15,
+      "card_person_deliveries": 62,
+      "provenance": {
+        "run": "multi-tiredness-20261004-041809",
+        "population_gate": false,
+        "training_cross_fitted_and_validation_excess_positive": true,
+        "reading": "nested",
+        "rescore": "tiredness-without-phenomenon.json"
+      }
+    },
+    {
+      "dataset": "LifeSnaps",
+      "target": "tiredness",
+      "method": "agent_including_phenomena",
+      "participants_total": 33,
+      "participants_answered": 20,
+      "positive": 11,
+      "negative": 6,
+      "zero_answered": 3,
+      "no_comparison": 13,
+      "pooled_wins_ties_losses": [
+        178,
+        462,
+        145
+      ],
+      "macro_in_claim_accuracy": 0.5197473671508656,
+      "pooled_in_claim_accuracy": 0.5210191082802548,
+      "mean_excess_over_all": 0.006383127171897225,
+      "mean_excess_over_answered": 0.010532159833630423,
+      "cards_entered": 16,
+      "cards_with_deliveries": 16,
+      "card_person_deliveries": 68,
+      "provenance": {
+        "run": "multi-tiredness-20261004-041809",
+        "population_gate": false,
+        "training_cross_fitted_and_validation_excess_positive": true,
+        "reading": "nested",
+        "rescore": "tiredness-with-phenomenon.json"
+      }
+    }
+  ],
+  "phenomenon_comparisons": [
+    {
+      "dataset": "PMData",
+      "target": "stress",
+      "eligible_phenomena": 2,
+      "delivered_phenomena": 2,
+      "phenomenon_card_person_deliveries": 5,
+      "macro_accuracy_change_in_percentage_points": -1.0417626712381667,
+      "without_phenomena": {
+        "participants_total": 16,
+        "participants_answered": 13,
+        "positive": 9,
+        "negative": 3,
+        "zero_answered": 1,
+        "no_comparison": 3,
+        "pooled_wins_ties_losses": [
+          477,
+          864,
+          315
+        ],
+        "macro_in_claim_accuracy": 0.5534394129296246,
+        "pooled_in_claim_accuracy": 0.5489130434782609,
+        "mean_excess_over_all": 0.018568145522980316,
+        "mean_excess_over_answered": 0.02285310218212962
+      },
+      "with_phenomena": {
+        "participants_total": 16,
+        "participants_answered": 13,
+        "positive": 9,
+        "negative": 3,
+        "zero_answered": 1,
+        "no_comparison": 3,
+        "pooled_wins_ties_losses": [
+          440,
+          874,
+          316
+        ],
+        "macro_in_claim_accuracy": 0.543021786217243,
+        "pooled_in_claim_accuracy": 0.5380368098159509,
+        "mean_excess_over_all": 0.015649145621221792,
+        "mean_excess_over_answered": 0.01926048691842682
+      }
+    },
+    {
+      "dataset": "PMData",
+      "target": "mood",
+      "eligible_phenomena": 2,
+      "delivered_phenomena": 2,
+      "phenomenon_card_person_deliveries": 7,
+      "macro_accuracy_change_in_percentage_points": -0.4641779028205284,
+      "without_phenomena": {
+        "participants_total": 16,
+        "participants_answered": 13,
+        "positive": 8,
+        "negative": 4,
+        "zero_answered": 1,
+        "no_comparison": 3,
+        "pooled_wins_ties_losses": [
+          254,
+          1129,
+          190
+        ],
+        "macro_in_claim_accuracy": 0.5395239986039028,
+        "pooled_in_claim_accuracy": 0.5203432930705658,
+        "mean_excess_over_all": 0.009902125128868617,
+        "mean_excess_over_answered": 0.012187230927838298
+      },
+      "with_phenomena": {
+        "participants_total": 16,
+        "participants_answered": 13,
+        "positive": 9,
+        "negative": 3,
+        "zero_answered": 1,
+        "no_comparison": 3,
+        "pooled_wins_ties_losses": [
+          249,
+          1121,
+          189
+        ],
+        "macro_in_claim_accuracy": 0.5348822195756975,
+        "pooled_in_claim_accuracy": 0.5192431045542014,
+        "mean_excess_over_all": 0.009250532676773069,
+        "mean_excess_over_answered": 0.011385270986797622
+      }
+    },
+    {
+      "dataset": "PMData",
+      "target": "readiness",
+      "eligible_phenomena": 0,
+      "delivered_phenomena": 0,
+      "phenomenon_card_person_deliveries": 0,
+      "macro_accuracy_change_in_percentage_points": 0.0,
+      "without_phenomena": {
+        "participants_total": 16,
+        "participants_answered": 15,
+        "positive": 10,
+        "negative": 5,
+        "zero_answered": 0,
+        "no_comparison": 1,
+        "pooled_wins_ties_losses": [
+          724,
+          578,
+          461
+        ],
+        "macro_in_claim_accuracy": 0.5665983387418929,
+        "pooled_in_claim_accuracy": 0.5745887691435054,
+        "mean_excess_over_all": 0.029269667516287966,
+        "mean_excess_over_answered": 0.031220978684040498
+      },
+      "with_phenomena": {
+        "participants_total": 16,
+        "participants_answered": 15,
+        "positive": 10,
+        "negative": 5,
+        "zero_answered": 0,
+        "no_comparison": 1,
+        "pooled_wins_ties_losses": [
+          724,
+          578,
+          461
+        ],
+        "macro_in_claim_accuracy": 0.5665983387418929,
+        "pooled_in_claim_accuracy": 0.5745887691435054,
+        "mean_excess_over_all": 0.029269667516287966,
+        "mean_excess_over_answered": 0.031220978684040498
+      }
+    },
+    {
+      "dataset": "LifeSnaps",
+      "target": "valence",
+      "eligible_phenomena": 0,
+      "delivered_phenomena": 0,
+      "phenomenon_card_person_deliveries": 0,
+      "macro_accuracy_change_in_percentage_points": 0.0,
+      "without_phenomena": {
+        "participants_total": 33,
+        "participants_answered": 17,
+        "positive": 13,
+        "negative": 3,
+        "zero_answered": 1,
+        "no_comparison": 16,
+        "pooled_wins_ties_losses": [
+          258,
+          287,
+          79
+        ],
+        "macro_in_claim_accuracy": 0.6070830473165768,
+        "pooled_in_claim_accuracy": 0.6434294871794872,
+        "mean_excess_over_all": 0.031272844307603666,
+        "mean_excess_over_answered": 0.06070610953828946
+      },
+      "with_phenomena": {
+        "participants_total": 33,
+        "participants_answered": 17,
+        "positive": 13,
+        "negative": 3,
+        "zero_answered": 1,
+        "no_comparison": 16,
+        "pooled_wins_ties_losses": [
+          258,
+          287,
+          79
+        ],
+        "macro_in_claim_accuracy": 0.6070830473165768,
+        "pooled_in_claim_accuracy": 0.6434294871794872,
+        "mean_excess_over_all": 0.031272844307603666,
+        "mean_excess_over_answered": 0.06070610953828946
+      }
+    },
+    {
+      "dataset": "LifeSnaps",
+      "target": "tiredness",
+      "eligible_phenomena": 1,
+      "delivered_phenomena": 1,
+      "phenomenon_card_person_deliveries": 6,
+      "macro_accuracy_change_in_percentage_points": 0.004379847448821028,
+      "without_phenomena": {
+        "participants_total": 33,
+        "participants_answered": 19,
+        "positive": 9,
+        "negative": 7,
+        "zero_answered": 3,
+        "no_comparison": 14,
+        "pooled_wins_ties_losses": [
+          134,
+          409,
+          126
+        ],
+        "macro_in_claim_accuracy": 0.5197035686763773,
+        "pooled_in_claim_accuracy": 0.5059790732436472,
+        "mean_excess_over_all": 0.002438134256316075,
+        "mean_excess_over_answered": 0.004234654234654235
+      },
+      "with_phenomena": {
+        "participants_total": 33,
+        "participants_answered": 20,
+        "positive": 11,
+        "negative": 6,
+        "zero_answered": 3,
+        "no_comparison": 13,
+        "pooled_wins_ties_losses": [
+          178,
+          462,
+          145
+        ],
+        "macro_in_claim_accuracy": 0.5197473671508656,
+        "pooled_in_claim_accuracy": 0.5210191082802548,
+        "mean_excess_over_all": 0.006383127171897225,
+        "mean_excess_over_answered": 0.010532159833630423
+      }
+    }
+  ],
+  "audits": [
+    {
+      "target": "stress",
+      "matches_saved_threshold_sweep": true,
+      "original_artifacts_unchanged": true,
+      "cached_measurements_only": true,
+      "new_fits": 0,
+      "new_model_calls": 0,
+      "same_frozen_sources_as_explanation_only": true,
+      "identical_delivery_evidence_for_natural_cards": true,
+      "frozen_training_evidence_verified": true,
+      "macro_accuracy_and_signs_recomputed": true,
+      "CART_file_hashes_unchanged": true
+    },
+    {
+      "target": "mood",
+      "matches_saved_threshold_sweep": true,
+      "original_artifacts_unchanged": true,
+      "cached_measurements_only": true,
+      "new_fits": 0,
+      "new_model_calls": 0,
+      "same_frozen_sources_as_explanation_only": true,
+      "identical_delivery_evidence_for_natural_cards": true,
+      "frozen_training_evidence_verified": true,
+      "macro_accuracy_and_signs_recomputed": true,
+      "CART_file_hashes_unchanged": true
+    },
+    {
+      "target": "readiness",
+      "matches_saved_threshold_sweep": true,
+      "original_artifacts_unchanged": true,
+      "cached_measurements_only": true,
+      "new_fits": 0,
+      "new_model_calls": 0,
+      "same_frozen_sources_as_explanation_only": true,
+      "identical_delivery_evidence_for_natural_cards": true,
+      "frozen_training_evidence_verified": true,
+      "macro_accuracy_and_signs_recomputed": true,
+      "CART_file_hashes_unchanged": true
+    },
+    {
+      "target": "valence",
+      "matches_saved_threshold_sweep": true,
+      "original_artifacts_unchanged": true,
+      "cached_measurements_only": true,
+      "new_fits": 0,
+      "new_model_calls": 0,
+      "same_frozen_sources_as_explanation_only": true,
+      "identical_delivery_evidence_for_natural_cards": true,
+      "frozen_training_evidence_verified": true,
+      "macro_accuracy_and_signs_recomputed": true,
+      "CART_file_hashes_unchanged": true
+    },
+    {
+      "target": "tiredness",
+      "matches_saved_threshold_sweep": true,
+      "original_artifacts_unchanged": true,
+      "cached_measurements_only": true,
+      "new_fits": 0,
+      "new_model_calls": 0,
+      "same_frozen_sources_as_explanation_only": true,
+      "identical_delivery_evidence_for_natural_cards": true,
+      "frozen_training_evidence_verified": true,
+      "macro_accuracy_and_signs_recomputed": true,
+      "CART_file_hashes_unchanged": true
+    }
+  ]
+}

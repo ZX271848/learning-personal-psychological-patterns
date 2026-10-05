@@ -1,0 +1,139 @@
+{
+  "dataset": "lifesnaps",
+  "target": "tiredness",
+  "results": [
+    {
+      "method": "ridge",
+      "objective": "regression",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 19,
+      "negative": 9,
+      "zero_answered": 5,
+      "macro_in_claim_accuracy": 0.526098092575717,
+      "pooled_in_claim_accuracy": 0.528110599078341,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.025553937051263256,
+      "pooled_wins_ties_losses": [
+        528,
+        1236,
+        406
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.23162998214429076,
+      "macro_mae": 0.476218811080433
+    },
+    {
+      "method": "hierarchical_ridge",
+      "objective": "regression",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 16,
+      "negative": 14,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.4995404418891613,
+      "pooled_in_claim_accuracy": 0.5064516129032258,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": -0.0009856651567881523,
+      "pooled_wins_ties_losses": [
+        481,
+        1236,
+        453
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.2290736414337626,
+      "macro_mae": 0.47135521570588146
+    },
+    {
+      "method": "apfl",
+      "objective": "regression",
+      "participants_total": 33,
+      "participants_answered": 0,
+      "positive": 0,
+      "negative": 0,
+      "zero_answered": 0,
+      "macro_in_claim_accuracy": null,
+      "pooled_in_claim_accuracy": null,
+      "pair_coverage": 0.0,
+      "macro_pair_coverage": 0.0,
+      "mean_excess_over_all": 0.0,
+      "pooled_wins_ties_losses": [
+        0,
+        0,
+        0
+      ],
+      "possible_pairs": 2182,
+      "macro_mse": 0.23550484309890804,
+      "macro_mae": 0.48105078971086185
+    },
+    {
+      "method": "ridge",
+      "objective": "pairwise",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 20,
+      "negative": 10,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.5336870578004831,
+      "pooled_in_claim_accuracy": 0.5341013824884793,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.03305156914782583,
+      "pooled_wins_ties_losses": [
+        541,
+        1236,
+        393
+      ],
+      "possible_pairs": 2182
+    },
+    {
+      "method": "hierarchical_ridge",
+      "objective": "pairwise",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 16,
+      "negative": 14,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.5082628652372531,
+      "pooled_in_claim_accuracy": 0.5138248847926268,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.007671190959961012,
+      "pooled_wins_ties_losses": [
+        497,
+        1236,
+        437
+      ],
+      "possible_pairs": 2182
+    },
+    {
+      "method": "apfl",
+      "objective": "pairwise",
+      "participants_total": 33,
+      "participants_answered": 33,
+      "positive": 19,
+      "negative": 11,
+      "zero_answered": 3,
+      "macro_in_claim_accuracy": 0.5033386514247759,
+      "pooled_in_claim_accuracy": 0.5129032258064516,
+      "pair_coverage": 0.9945004582951421,
+      "macro_pair_coverage": 0.9938334392879847,
+      "mean_excess_over_all": 0.0031302773281382886,
+      "pooled_wins_ties_losses": [
+        495,
+        1236,
+        439
+      ],
+      "possible_pairs": 2182
+    }
+  ],
+  "seconds": 12.512922799913213,
+  "test_label_sha256": "b1ffade26a15d835459efb90d4734a10303e69a66252dd5a7df2f0bacc6fd240",
+  "test_matrix_sha256": "f032f0aef6d3a8527fc13a4836ca86492dcd79a7ee115e9151d9ee116b7dc06a",
+  "checks": {
+    "source_CART_unchanged": true,
+    "test_labels_match_CART": true
+  }
+}

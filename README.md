@@ -1,11 +1,11 @@
-# Learning Personal Psychological Patterns with Privacy-Preserving LLM Agents
+# Learning Personal Psychological Patterns with Privacy-Aware LLM Agents
 
 Code and experiment records for the paper of the same title (Zimu Xu, Eric Samikwa, Torsten Braun; University of
 Bern).
 
 LLM researcher agents learn which everyday situations go with a better or worse psychological state for each person.
 Each rule they produce compares two kinds of the person's days and carries an explanation of the difference. The
-agents work through a privacy-preserving interface, *Private Adaptation through Shared Programs* (PASP):
+agents work through a privacy-aware interface, *Private Adaptation through Shared Programs* (PASP):
 - **Agents write shared programs.** A program is a measurement with an optional fitting procedure and a cut.
 - **Clients adapt the programs locally.** The programs run on each person's data, which fits that person's
   parameters there.
